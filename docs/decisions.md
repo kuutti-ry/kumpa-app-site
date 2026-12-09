@@ -542,3 +542,13 @@ The maintainer's word of 24/11/2026: put the association's postal address on Abo
 - **Once.** The line written twice of 19 ("22 E" and "22E") was for the footer and "Contact", which no longer carry it; a sentence of prose has the register's form only.
 - **Swedish.** The sentence is an agent's, so the Swedish page says `machine: true` until a native speaker has read it again (rule 4, as in 55).
 - **Unchanged.** The footer, "Contact" and the legal texts.
+
+Set aside by 57 (09/12/2026): the address is off About Us; the legal texts keep it.
+
+## 57. Laura on the team, and the postal address off About Us (2026-12-09)
+
+The maintainer's word of 09/12/2026, in two parts: Laura joins the team as Marketing Advisor, by name after him and Olli, with her LinkedIn and `laura@kumpa.fi`; and the postal address leaves About Us again. It stays in the legal texts, where it must be: the terms and the privacy policy name the controller at its address (29).
+
+- **Laura.** Twelve people now. Her role is "Markkinoinnin neuvonantaja" in Finnish and "Rådgivare i marknadsföring" in Swedish, an agent's words, as "Tekninen neuvonantaja" was; the one word "Marknadsföringsrådgivare" ran past a 320 px screen. Her face is cut as 25 says, but her photo is a close portrait: its whole width holds 1.48 times the face's height where the others have 1.85, so her face is a little larger in its circle. It sits a little lower (0.55 of the way down, not 0.5), so that her eyes are on the others' line. A looser photo would match exactly.
+- **The address.** The paragraph on the association ends with the business ID in each language and says only that the association is in Espoo. No ordinary page carries the address; the legal texts keep it, their versions unchanged.
+- **Unchanged.** The rows of faces: 42's counts were picked for a team of eleven or twelve.
