@@ -25,6 +25,8 @@ Kaikki alkoi keskustelusta, joka tiivistyi yhteen kysymykseen: jos deittailu on 
 
 **Helsingin Sanomat**, 23.11.2026. Artikkeli: [Suomalaismies turhautui Tinderiin ja päätti kehittää oman](https://www.hs.fi/suomi/art-2000012418768.html)
 
+**Etelä-Saimaa**, 13.12.2026. Artikkeli: [Lappeenrantalainen Mihhail Tsaika väsyi Tinderiin ja rakentaa nyt uudenlaista deittisovellusta](https://www.esaimaa.fi/paikalliset/10036132)
+
 ## Kuvia ja taustaa
 
 [Tekijät](/about/people/) · [Sovelluksen lähdekoodi](https://github.com/kuutti-ry/kumpa-app) · [Logot](https://github.com/kuutti-ry/kumpa-app/tree/main/docs/design/logo)

@@ -24,6 +24,8 @@ It started with a conversation that came down to one question: if dating is brok
 
 **Helsingin Sanomat**, 23 November 2026. Article, in Finnish: [Suomalaismies turhautui Tinderiin ja päätti kehittää oman](https://www.hs.fi/suomi/art-2000012418768.html)
 
+**Etelä-Saimaa**, 13 December 2026. Article, in Finnish: [Lappeenrantalainen Mihhail Tsaika väsyi Tinderiin ja rakentaa nyt uudenlaista deittisovellusta](https://www.esaimaa.fi/paikalliset/10036132)
+
 ## Source material
 
 [Meet the team](/about/people/) · [App source code](https://github.com/kuutti-ry/kumpa-app) · [Logo artwork](https://github.com/kuutti-ry/kumpa-app/tree/main/docs/design/logo)
