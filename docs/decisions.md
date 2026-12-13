@@ -552,3 +552,10 @@ The maintainer's word of 09/12/2026, in two parts: Laura joins the team as Marke
 - **Laura.** Twelve people now. Her role is "Markkinoinnin neuvonantaja" in Finnish and "Rådgivare i marknadsföring" in Swedish, an agent's words, as "Tekninen neuvonantaja" was; the one word "Marknadsföringsrådgivare" ran past a 320 px screen. Her face is cut as 25 says, but her photo is a close portrait: its whole width holds 1.48 times the face's height where the others have 1.85, so her face is a little larger in its circle. It sits a little lower (0.55 of the way down, not 0.5), so that her eyes are on the others' line. A looser photo would match exactly.
 - **The address.** The paragraph on the association ends with the business ID in each language and says only that the association is in Espoo. No ordinary page carries the address; the legal texts keep it, their versions unchanged.
 - **Unchanged.** The rows of faces: 42's counts were picked for a team of eleven or twelve.
+
+## 58. Etelä-Saimaa under Helsingin Sanomat (2026-12-13)
+
+The maintainer's word of 13/12/2026: add Etelä-Saimaa's piece of that day to "Kumpa in the media", under Helsingin Sanomat's. It is an entry of 55 in every way but its place: it was published later, so 55's "newest first" would have put it on top, and his word puts it second.
+
+- **The headline as printed.** Like Helsingin Sanomat's, the piece is about Pihka.app and Kumpa, and its headline names Pihka.app's maker. The link quotes it as the paper printed it. That cites the piece; it doesn't name him as one of us (rule 5).
+
