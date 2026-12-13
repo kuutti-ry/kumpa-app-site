@@ -36,8 +36,8 @@ export const SITE = {
     { name: "Instagram", href: "https://www.instagram.com/kumpa_fi/", mark: "instagram" },
   ] as { name: string; href: string; mark: Mark }[],
   /**
-   * Code from Finland (Koodia Suomesta ry), whose community member Kuutti ry
-   * is: the footer shows its badge and links here (docs/decisions.md, 24).
+   * Code from Finland (Koodia Suomesta ry), whose member Kuutti ry is: the
+   * footer shows its badge and links here (docs/decisions.md, 24 and 59).
    */
   codeFromFinland: "https://koodiasuomesta.fi/en/",
   /**
