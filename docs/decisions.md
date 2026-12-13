@@ -213,6 +213,8 @@ Kuutti ry is a community member of Code from Finland (Koodia Suomesta ry). The m
 - **In the footer, at the end of the line.** The badge is two blues, #009bc6 and #003da5, on transparency; the footer's wash, the water under the ice (20), is the blue on the site nearest to them, and every page has it. It comes right after the channels' marks, on their line at every width, so that it does not make the page longer: 96 px wide, down to 84 px where the line is short (88 px on a 320 px screen). The footer keeps its height on a laptop. Only with larger text on a narrow screen does the badge take a line of its own. The maintainer's word, on seeing it under the marks on a phone.
 - **A link to them, named by its image.** It leads to Code from Finland's English site, in the same tab as the channels' links. The image's alternative text, "Code from Finland community member", is the link's name. The badge's own lettering is a logo's, which WCAG's contrast rule leaves out; the words a screen reader hears are the meaning.
 
+Set aside in part by 59 (13/12/2026): Kuutti ry is a full member, and the badge is the members' round one in each language.
+
 ## 25. The team on About Us, by face, and their own addresses (2026-11-15)
 
 The maintainer's word of 15/11/2026: show the people of Kuutti on "About Us", each a face in a circle with a name, a role, and their LinkedIn and GitHub as small marks; him first, Olli second, the others by name; first names only. He gathered the photos and the links, and named the roles and the mailboxes.
@@ -558,4 +560,12 @@ The maintainer's word of 09/12/2026, in two parts: Laura joins the team as Marke
 The maintainer's word of 13/12/2026: add Etelä-Saimaa's piece of that day to "Kumpa in the media", under Helsingin Sanomat's. It is an entry of 55 in every way but its place: it was published later, so 55's "newest first" would have put it on top, and his word puts it second.
 
 - **The headline as printed.** Like Helsingin Sanomat's, the piece is about Pihka.app and Kumpa, and its headline names Pihka.app's maker. The link quotes it as the paper printed it. That cites the piece; it doesn't name him as one of us (rule 5).
+
+## 59. Code from Finland's member badge (2026-12-13)
+
+The maintainer's word of 13/12/2026: Kuutti ry is now a full member of Code from Finland. The footer shows the members' round badge: the English one on the English and Swedish pages, and the Finnish one on the Finnish pages.
+
+- **The files.** In Code from Finland's media bank, the round badge without a member line is in the folder "YRITYSJÄSEN Koodia Suomesta -merkki". The others are for community members (24), supporting members, and the carbon-neutral mark. `public/badges/code-from-finland.png` is that folder's `codefromfinland_blue.png`, and `public/badges/koodia-suomesta.png` is its `koodiasuomesta_blue.png`. Both are drawn as they are, in their single blue, scaled from 1000 to 300 px (the badge is 60 px, larger only with larger text). They are written fresh without metadata, about 35 kB each. The folder has no SVG, only PNG, PDF and EPS, so each is a picture and not shapes. The community member badges of 24 are removed.
+- **The words.** The alternative text is "Code from Finland member", "Koodia Suomesta – jäsen" and "Code from Finland – medlem". The badge itself says only the association's name.
+- **Unchanged.** Its place at the end of the footer's line, its size, and where it leads (24).
 
