@@ -25,6 +25,8 @@ Det började med ett samtal som kokade ner till en fråga: om dejtandet inte fun
 
 **Helsingin Sanomat**, 23 november 2026. Artikel, på finska: [Suomalaismies turhautui Tinderiin ja päätti kehittää oman](https://www.hs.fi/suomi/art-2000012418768.html)
 
+**Etelä-Saimaa**, 13 december 2026. Artikel, på finska: [Lappeenrantalainen Mihhail Tsaika väsyi Tinderiin ja rakentaa nyt uudenlaista deittisovellusta](https://www.esaimaa.fi/paikalliset/10036132)
+
 ## Källmaterial
 
 [Möt teamet](/about/people/) · [Appens källkod](https://github.com/kuutti-ry/kumpa-app) · [Logotypen](https://github.com/kuutti-ry/kumpa-app/tree/main/docs/design/logo)
