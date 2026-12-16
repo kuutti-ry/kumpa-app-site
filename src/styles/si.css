@@ -696,9 +696,10 @@ html.si .si-step > :last-child {
  * and six where About Us gives the list the page's whole width. Each step up
  * waits until a column holds the longest role in one piece, and where the text
  * is large a row takes fewer faces instead of narrower columns. The counts were
- * picked for a team of twelve, whose rows they fill; a team of thirteen has one
- * face on its last row at every count but seven, which no width here holds
- * (docs/decisions.md, 42 and 60).
+ * picked for a team of twelve, whose rows they fill; a team of fourteen fills
+ * the phone's rows of two and leaves two faces on the last row of three, four
+ * or six. Only seven to a row would fill them all, and no width here holds
+ * seven (docs/decisions.md, 42, 60 and 61).
  */
 html.si .team {
   --team-row: 2;
