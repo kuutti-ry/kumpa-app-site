@@ -692,12 +692,13 @@ html.si .si-step > :last-child {
 }
 
 /*
- * The team's faces in circles, in rows that differ by one at most, for a team
- * of eleven or twelve: two to a row on a phone, then three, then four, and six
- * where About Us gives the list the page's whole width. Each step up waits
- * until a column holds the longest role in one piece, and where the text is
- * large a row takes fewer faces instead of narrower columns. Five or seven to
- * a row would leave a short last row, so no step has them.
+ * The team's faces in circles: two to a row on a phone, then three, then four,
+ * and six where About Us gives the list the page's whole width. Each step up
+ * waits until a column holds the longest role in one piece, and where the text
+ * is large a row takes fewer faces instead of narrower columns. The counts were
+ * picked for a team of twelve, whose rows they fill; a team of thirteen has one
+ * face on its last row at every count but seven, which no width here holds
+ * (docs/decisions.md, 42 and 60).
  */
 html.si .team {
   --team-row: 2;

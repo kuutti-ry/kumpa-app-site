@@ -226,7 +226,7 @@ The maintainer's word of 15/11/2026: show the people of Kuutti on "About Us", ea
 - **Their own addresses.** Nikolai, Olli, Gaiane, Hilal, Ilya, Nanna and Sini have mailboxes at the association's Google Workspace: users and not aliases, on his word, so Google for Nonprofits' rule of 22 holds. They are on "About Us", in the team; `hello@kuutti.app` stays the association's address everywhere else. This sets aside 22's "one address".
 - **Three to a line** at most, two on a 320 px screen, and one at large text there.
 
-Set aside in part by 39 (22/11/2026): Hilal's role, and the team's addresses at `kumpa.fi`, aliases of their users.
+Set aside in part by 39 (22/11/2026): Hilal's role, and the team's addresses at `kumpa.fi`, aliases of their users. Set aside in part by 60 (16/12/2026): two people named Laura are told apart by an initial.
 
 ## 26. The same site at kumpa.fi (2026-11-16)
 
@@ -555,6 +555,8 @@ The maintainer's word of 09/12/2026, in two parts: Laura joins the team as Marke
 - **The address.** The paragraph on the association ends with the business ID in each language and says only that the association is in Espoo. No ordinary page carries the address; the legal texts keep it, their versions unchanged.
 - **Unchanged.** The rows of faces: 42's counts were picked for a team of eleven or twelve.
 
+Set aside in part by 60 (16/12/2026): Laura is "Laura P", and her face is `public/team/laura-p.jpg`.
+
 ## 58. Etelä-Saimaa under Helsingin Sanomat (2026-12-13)
 
 The maintainer's word of 13/12/2026: add Etelä-Saimaa's piece of that day to "Kumpa in the media", under Helsingin Sanomat's. It is an entry of 55 in every way but its place: it was published later, so 55's "newest first" would have put it on top, and his word puts it second.
@@ -568,4 +570,14 @@ The maintainer's word of 13/12/2026: Kuutti ry is now a full member of Code from
 - **The files.** In Code from Finland's media bank, the round badge without a member line is in the folder "YRITYSJÄSEN Koodia Suomesta -merkki". The others are for community members (24), supporting members, and the carbon-neutral mark. `public/badges/code-from-finland.png` is that folder's `codefromfinland_blue.png`, and `public/badges/koodia-suomesta.png` is its `koodiasuomesta_blue.png`. Both are drawn as they are, in their single blue, scaled from 1000 to 300 px (the badge is 60 px, larger only with larger text). They are written fresh without metadata, about 35 kB each. The folder has no SVG, only PNG, PDF and EPS, so each is a picture and not shapes. The community member badges of 24 are removed.
 - **The words.** The alternative text is "Code from Finland member", "Koodia Suomesta – jäsen" and "Code from Finland – medlem". The badge itself says only the association's name.
 - **Unchanged.** Its place at the end of the footer's line, its size, and where it leads (24).
+
+## 60. Laura E on the team as Ambassador, and Laura P (2026-12-16)
+
+The maintainer's word of 16/12/2026: Laura of 57 becomes "Laura P", and a second Laura joins the team as "Laura E", an Ambassador, with her face centred as the others' are, her Instagram and `laura.elomaa@kumpa.fi`. She has no LinkedIn.
+
+- **The names.** Two first names alike are told apart by the family name's initial, on his word. Everybody else keeps a first name only (25). By name, "Laura E" comes before "Laura P", after Jaakko and before Nanna.
+- **Laura E.** Her role is "Lähettiläs" in Finnish and "Ambassadör" in Swedish, an agent's words. Her face is cut as 25 says from the photo she gave, a square portrait of 1,147 px: its whole width holds 1.71 times her face's height where the others have 1.85, so her face is a little larger in its circle, as Laura P's is.
+- **Instagram, a person's mark.** It is the footer's Instagram mark (Simple Icons, CC0), after GitHub and before the e-mail, with words for a screen reader ("Laura E on Instagram", "Laura E Instagramissa", "Laura E på Instagram"). Only somebody with an Instagram address in `TEAM` has it.
+- **Laura P.** Her face moves to `public/team/laura-p.jpg`. Nothing else of 57 changes.
+- **The rows of faces.** Thirteen faces leave one alone on the last row at every count of 42, where twelve filled every row. Only seven to a row would avoid it, and a row of seven does not fit at any width: a column must stay 9rem wide. The counts stay as they are.
 
