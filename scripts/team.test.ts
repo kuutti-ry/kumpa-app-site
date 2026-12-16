@@ -62,6 +62,30 @@ test("each way to reach a person is a mark with its words for a screen reader, a
   assert.equal(html.match(/class="channels team-links"/g)?.length, 1);
 });
 
+test("an Instagram mark comes before the e-mail, named in the reader's language", () => {
+  const cy: Person = {
+    name: "Cy",
+    roles: ["Ambassador"],
+    photo: null,
+    instagram: "https://www.instagram.com/cy_/",
+    email: "cy.c@kumpa.fi",
+  };
+  for (const [locale, words] of [
+    ["en", "Cy on Instagram"],
+    ["fi", "Cy Instagramissa"],
+    ["sv", "Cy på Instagram"],
+  ] as const) {
+    const html = drawTeam("<p>@team</p>", locale, [cy]);
+    assert.match(
+      html,
+      new RegExp(
+        `<ul class="channels team-links"><li><a href="https://www\\.instagram\\.com/cy_/" aria-label="${words}" title="${words}" target="_blank" rel="noopener noreferrer">.*?</a></li><li><a href="mailto:cy\\.c@kumpa\\.fi" `,
+      ),
+    );
+    assert.equal(html.match(/<a /g)?.length, 2);
+  }
+});
+
 test("somebody without a photo has their initials in the circle, and names are escaped", () => {
   const html = drawTeam("<p>@team</p>", "en", [bo]);
   assert.match(html, /<span class="team-face team-initials" aria-hidden="true">B&lt;<\/span>/);
@@ -177,6 +201,8 @@ test("everybody has a role, every face is in the site, and every way to reach a 
     if (person.linkedin)
       assert.match(person.linkedin, /^https:\/\/www\.linkedin\.com\/in\/[^/]+\/$/);
     if (person.github) assert.match(person.github, /^https:\/\/github\.com\/[A-Za-z0-9-]+$/);
-    if (person.email) assert.match(person.email, /^[a-z]+@kumpa\.fi$/);
+    if (person.instagram)
+      assert.match(person.instagram, /^https:\/\/www\.instagram\.com\/[A-Za-z0-9._]+\/$/);
+    if (person.email) assert.match(person.email, /^[a-z]+(\.[a-z]+)?@kumpa\.fi$/);
   }
 });
