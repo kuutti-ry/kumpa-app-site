@@ -581,10 +581,10 @@ The maintainer's word of 16/12/2026: Laura of 57 becomes "Laura P", and a second
 - **Laura P.** Her face moves to `public/team/laura-p.jpg`. Nothing else of 57 changes.
 - **The rows of faces.** Thirteen faces leave one alone on the last row at every count of 42, where twelve filled every row. Only seven to a row would avoid it, and a row of seven does not fit at any width: a column must stay 9rem wide. The counts stay as they are.
 
-## 61. Lisa on the team, in Marketing (2026-12-16)
+## 61. Lisa on the team, in Social Media & Content (2026-12-16)
 
-The maintainer's word of 16/12/2026: Lisa joins the team, with her face in focus as the others' are, her LinkedIn and `lisa@kumpa.fi`. Her role is "Marketing". He wrote "Markering", read here as "Marketing".
+The maintainer's word of 16/12/2026: Lisa joins the team, with her face in focus as the others' are, her LinkedIn and `lisa@kumpa.fi`. Her role is "Social Media & Content", his words after a first "Markering".
 
-- **Lisa.** Fourteen people now, Lisa after Laura P and before Nanna. Her role is "Markkinointi" in Finnish and "Marknadsföring" in Swedish, an agent's words. Her face is cut as 25 says, from a studio portrait with room round her face, so it takes 1.85 times her face's height as most of the others do.
+- **Lisa.** Fourteen people now, Lisa after Laura P and before Nanna. Her role is "Sosiaalinen media ja sisältö" in Finnish and "Sociala medier och innehåll" in Swedish, an agent's words. Her face is cut as 25 says, from a studio portrait with room round her face, so it takes 1.85 times her face's height as most of the others do.
 - **The rows of faces.** Fourteen fill every row of two on a phone, and leave two faces on the last row of three, four or six. Only seven to a row would fill every row, and no width holds seven (60). The counts stay.
 
