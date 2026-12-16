@@ -11,6 +11,7 @@ export interface Person {
   photo: string | null;
   linkedin?: string;
   github?: string;
+  instagram?: string;
   /** At kumpa.fi: an alias of the person's user at the association's Google Workspace (decision 39). */
   email?: string;
 }
@@ -90,9 +91,16 @@ export const TEAM: readonly Person[] = [
     github: "https://github.com/jaakkonakaza",
   },
   {
-    name: "Laura",
+    name: "Laura E",
+    roles: ["Ambassador"],
+    photo: "/team/laura-e.jpg",
+    instagram: "https://www.instagram.com/lauraelinae_/",
+    email: "laura.elomaa@kumpa.fi",
+  },
+  {
+    name: "Laura P",
     roles: ["Marketing Advisor"],
-    photo: "/team/laura.jpg",
+    photo: "/team/laura-p.jpg",
     linkedin: "https://www.linkedin.com/in/laura-paukkonen/",
     email: "laura@kumpa.fi",
   },
@@ -144,13 +152,18 @@ const icon = (href: string, label: string, path: string, evenodd = false): strin
   '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">' +
   `<path${evenodd ? ' fill-rule="evenodd"' : ""} d="${path}"></path></svg></a>`;
 
-/** The marks that lead to a person, in the team's order: LinkedIn, GitHub, e-mail. */
-const marksOf = (person: Credited & Pick<Person, "email">, locale: Locale): string[] =>
+/** The marks that lead to a person, in the team's order: LinkedIn, GitHub, Instagram, e-mail. */
+const marksOf = (
+  person: Credited & Pick<Person, "instagram" | "email">,
+  locale: Locale,
+): string[] =>
   [
     person.linkedin &&
       icon(person.linkedin, t(locale, "team.linkedin", { name: person.name }), MARKS.linkedin),
     person.github &&
       icon(person.github, t(locale, "team.github", { name: person.name }), MARKS.github),
+    person.instagram &&
+      icon(person.instagram, t(locale, "team.instagram", { name: person.name }), MARKS.instagram),
     person.email &&
       icon(`mailto:${person.email}`, t(locale, "team.mail", { name: person.name }), ENVELOPE, true),
   ].filter((mark): mark is string => Boolean(mark));
@@ -186,6 +199,7 @@ const ROLE_IN: Record<Exclude<Locale, "en">, Record<string, string>> = {
     Advisor: "Neuvonantaja",
     "Tech Advisor": "Tekninen neuvonantaja",
     "Marketing Advisor": "Markkinoinnin neuvonantaja",
+    Ambassador: "Lähettiläs",
     "CX Lead": "Asiakaskokemus",
     "Operations & Partnerships": "Toiminta ja kumppanuudet",
   },
@@ -199,6 +213,7 @@ const ROLE_IN: Record<Exclude<Locale, "en">, Record<string, string>> = {
     Advisor: "Rådgivare",
     "Tech Advisor": "Teknisk rådgivare",
     "Marketing Advisor": "Rådgivare i marknadsföring",
+    Ambassador: "Ambassadör",
     "CX Lead": "Kundupplevelse",
     "Operations & Partnerships": "Verksamhet och partnerskap",
   },
