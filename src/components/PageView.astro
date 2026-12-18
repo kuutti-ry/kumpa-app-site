@@ -2,10 +2,13 @@
 import type { Locale } from "../i18n/locales.ts";
 import { t } from "../i18n/ui.ts";
 import type { Page } from "../lib/content.ts";
+import { fingerprinted } from "../lib/fingerprint.ts";
 import { opened } from "../lib/home.ts";
+import { drawLinks, LINKS } from "../lib/links.ts";
 import { pageHtml } from "../lib/page-html.ts";
 import { stepped } from "../lib/si.ts";
 import AboutCalm from "./AboutCalm.astro";
+import LanguageSwitch from "./LanguageSwitch.astro";
 import PageBody from "./PageBody.astro";
 import SiArt from "./SiArt.astro";
 import StoreBadges from "./StoreBadges.astro";
@@ -21,14 +24,16 @@ const { locale, slug, page } = Astro.props;
 // Us stands without the trail above it.
 const siApp = slug === "app";
 const siAbout = slug === "about";
-const html = siApp ? stepped(pageHtml(page, locale)) : pageHtml(page, locale);
+const links = slug === LINKS;
+const text = pageHtml(page, locale);
+const html = siApp ? stepped(text) : links ? drawLinks(text) : text;
 const home = slug === "";
 const aboutChild = slug.startsWith("about/");
 const appChild = ["help", "child-safety", "delete-account"].includes(slug);
 const { opening, rest } = home ? opened(html) : { opening: "", rest: "" };
 ---
 
-{!home && !siAbout && <nav class="breadcrumbs" aria-label={t(locale, "nav.breadcrumbs")}>
+{!home && !siAbout && !links && <nav class="breadcrumbs" aria-label={t(locale, "nav.breadcrumbs")}>
   <a href="/">{t(locale, "nav.home")}</a>
   {aboutChild && <><span aria-hidden="true"> / </span><a href="/about/">{t(locale, "nav.about")}</a></>}
   {appChild && <><span aria-hidden="true"> / </span><a href="/app/">{t(locale, "nav.app")}</a></>}
@@ -51,6 +56,30 @@ const { opening, rest } = home ? opened(html) : { opening: "", rest: "" };
   </>
 ) : siAbout ? (
   <AboutCalm locale={locale} page={page} />
+) : links ? (
+  // Drawn as a link service draws a profile's page (src/lib/links.ts): the
+  // switch, the mark, the name, the page's own text, the site's small print,
+  // and for a wide screen the page's own address as a QR code.
+  <>
+    <article class="links">
+      <div class="links-top"><LanguageSwitch locale={locale} /></div>
+      <img class="links-mark" src={fingerprinted("/favicon.svg")} alt="" width="96" height="96" />
+      <h1>{t(locale, "site.name")}</h1>
+      <Fragment set:html={html} />
+      <footer class="links-foot">
+        <a class="links-home" href="/">kumpa.fi</a>
+        <ul>
+          <li><a href="/about/contact/">{t(locale, "menu.contact")}</a></li>
+          <li><a href="/legal/privacy/">{t(locale, "footer.privacy")}</a></li>
+          <li><a href="/legal/terms/">{t(locale, "footer.terms")}</a></li>
+        </ul>
+      </footer>
+    </article>
+    <aside class="links-qr">
+      <p>{t(locale, "links.mobile")}</p>
+      <img src={fingerprinted("/links/qr.svg")} alt={t(locale, "links.qr")} width="120" height="120" />
+    </aside>
+  </>
 ) : (
   <article class="prose">
     {siApp ? (

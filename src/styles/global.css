@@ -1001,6 +1001,210 @@ h1 + .waitlist {
   display: inline-block;
 }
 
+/* --- The links page (src/lib/links.ts) ---------------------------------- */
+
+/*
+ * Laid out as a link service lays a profile's page out. The column is the
+ * whole screen on a phone. Where there is room round it, it is a card that
+ * starts a little under the window's top, and from 62rem the page's own
+ * address stands as a QR code in the window's corner, for taking the page to
+ * a phone.
+ */
+html[data-page="linktree"] main {
+  max-width: none;
+  padding: 0;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 36.25rem;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding: 1.625rem 0.875rem 1.5rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.links-top {
+  display: flex;
+  justify-content: flex-end;
+  align-self: stretch;
+}
+
+.links-mark {
+  width: 6rem;
+  height: 6rem;
+  margin-top: 1.5rem;
+  border-radius: 50%;
+}
+
+.links h1 {
+  margin: 1rem 0 0;
+}
+
+.links > p {
+  max-width: 29rem;
+  margin: 0.25rem 0 0;
+}
+
+/* The channels: each mark a target of 3rem. */
+.links > .links-channels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.links-channels a {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  color: inherit;
+}
+
+.links-channels svg {
+  width: 2rem;
+  height: 2rem;
+  fill: currentColor;
+}
+
+.links > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.875rem;
+  width: 100%;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*
+ * A link: a pill of one height, its words in the middle. Its picture stands
+ * at its start, round, and the same room is kept free at its end, so the
+ * words are in the middle with a picture or without one. On a narrow screen
+ * with large text the picture and that room give way, and a long word breaks.
+ */
+.links > ul > li > a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 4rem;
+  padding: 0.5rem min(4rem, 18vw);
+  border-radius: 2rem;
+  color: inherit;
+  line-height: 1.3;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.links > ul img {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0.5rem;
+  width: min(3rem, 14vw);
+  height: min(3rem, 14vw);
+  margin-block: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* The small print: the way to the site, then the pages every page's foot names. */
+.links-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 4rem;
+}
+
+.links-home {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.links-foot ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.25rem;
+  margin: 0;
+  padding: 0;
+  font-size: var(--step--1);
+  list-style: none;
+}
+
+.links-foot li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: inherit;
+}
+
+.links-qr {
+  display: none;
+}
+
+@media (min-width: 40rem) {
+  html[data-page="linktree"] main {
+    padding-top: 2.5rem;
+  }
+
+  .links {
+    min-height: calc(100dvh - 2.5rem);
+    padding-inline: 1.75rem;
+    border-start-start-radius: 1.5rem;
+    border-start-end-radius: 1.5rem;
+  }
+}
+
+/*
+ * The code stands in the room beside the card and never over it. Its widest
+ * is the room that is left over, made huge: all of its width where it fits
+ * and none where it does not, whatever has made the card wider than the
+ * window's width foretold.
+ */
+@media (min-width: 62rem) {
+  .links-qr {
+    position: fixed;
+    inset-block-end: 2rem;
+    inset-inline-end: 2rem;
+    display: block;
+    width: 8.5rem;
+    max-width: clamp(0px, ((100vw - 36.25rem) / 2 - 12.5rem) * 9999, 8.5rem);
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .links-qr p {
+    margin: 0 0 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+
+  .links-qr img {
+    display: block;
+    width: 7.5rem;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+  }
+}
+
 /* --- Footer ------------------------------------------------------------- */
 
 .site-footer {

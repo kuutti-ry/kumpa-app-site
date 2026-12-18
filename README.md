@@ -44,7 +44,7 @@ scripts/                                  the checks, the tests, and the fetch o
 docs/                                     decisions, open questions, what waits for a native reader
 ```
 
-Each ordinary page has a Markdown file under both `src/content/pages/fi/` and `src/content/pages/en/`, at matching paths. `home.md` supplies the opening paragraph at `/`. The top-level navigation leads to Home, App and About. On desktop, About displays People, Contact, Technical details and For the media as sections of one page. The mobile menu links to their individual pages under `/about/`. App support remains available at `/help/`, `/delete-account/` and `/child-safety/`.
+Each ordinary page has a Markdown file under both `src/content/pages/fi/` and `src/content/pages/en/`, at matching paths. `home.md` supplies the opening paragraph at `/`. The top-level navigation leads to Home, App and About. On desktop, About displays People, Contact, Technical details and For the media as sections of one page. The mobile menu links to their individual pages under `/about/`. App support remains available at `/help/`, `/delete-account/` and `/child-safety/`. `/linktree/` is the page of links for profiles on other services: its `linktree.md` holds a line about the app, the channels and a list of links.
 
 ## Languages and legal versions
 
