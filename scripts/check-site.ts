@@ -13,7 +13,8 @@
  * - The home page, made of several pages' texts, has no id twice, so that an
  *   anchor leads to one place.
  * - The sitemap names every page search engines may index and no other, and
- *   robots.txt names the sitemap.
+ *   robots.txt names the sitemap. The page of links is one they leave alone
+ *   (docs/decisions.md, 62).
  * - /legal/versions.json names every kind of the app's, and each address
  *   leads to a page of the site and to the anchor of its version there. A
  *   consent read on another text's page says there which of its wordings
@@ -50,6 +51,7 @@ import {
   TEXT_OF,
 } from "../src/lib/consent.ts";
 import { fingerprinted } from "../src/lib/fingerprint.ts";
+import { LINKS } from "../src/lib/links.ts";
 import { redirects } from "../src/lib/redirects.ts";
 import { fontsAskedFirst, SAIGA_DIR, SAIGA_FILES } from "../src/lib/saiga.ts";
 import {
@@ -400,6 +402,11 @@ for (const path of pages) {
     problems.push(`/sitemap.xml names ${address}, which says noindex`);
   if (!leftAlone && !listed.has(address)) problems.push(`/sitemap.xml does not name ${address}`);
 }
+// The page of links is for a profile's link, not for a search (docs/decisions.md, 62).
+const linksPage = fileOf(`/${LINKS}/`);
+if (!linksPage) problems.push(`/${LINKS}/ is not there`);
+else if (!/<meta name="robots" content="noindex"/.test(readFileSync(linksPage, "utf8")))
+  problems.push(`/${LINKS}/ does not say noindex`);
 const robots = existsSync(join(dist, "robots.txt"))
   ? readFileSync(join(dist, "robots.txt"), "utf8")
   : "";

@@ -2,6 +2,7 @@ import { byLocale, DEFAULT_LOCALE, LOCALES, type Locale } from "../i18n/locales.
 import { t } from "../i18n/ui.ts";
 import { EARLIER } from "./consent.ts";
 import { allLegal, allPages, legalShelf, type Page, placeOf, writtenIn } from "./content.ts";
+import { LINKS } from "./links.ts";
 
 type PageInfo = { title: string; description: string };
 
@@ -28,6 +29,8 @@ export async function routes() {
       slug: slug === "home" ? "" : slug,
       head: byLocale((locale) => versions[locale].data),
       pages: versions,
+      // The links page is for a profile's link, not for a search.
+      noindex: slug === LINKS,
     });
   }
 

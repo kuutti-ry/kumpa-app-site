@@ -682,7 +682,7 @@ html.si .si-step > :last-child {
 /* --- About Us, and the pages the design has not drawn ---------------------- */
 
 @media (min-width: 72rem) {
-  html.si:not([data-page="home"], [data-page="app"]) main {
+  html.si:not([data-page="home"], [data-page="app"], [data-page="linktree"]) main {
     background: url("/si-art/corner.svg") right var(--gap) top 1rem / 17rem auto no-repeat;
   }
 
@@ -885,6 +885,52 @@ html.si .calm-band > :is(h3, p) {
 @media (min-width: 72rem) {
   html.si .calm .team {
     --team-row: 6;
+  }
+}
+
+/* --- The links page: the look's colours on a link service's layout --------- */
+
+html.si .links {
+  background: var(--si-cream);
+}
+
+html.si .links-mark {
+  border: var(--si-line);
+}
+
+html.si .links h1 {
+  font-size: 1.5rem;
+}
+
+html.si .links > ul > li > a {
+  border: var(--si-line);
+  background: hsl(var(--card));
+  box-shadow: var(--si-drop);
+  color: var(--si-ink);
+  font-weight: 600;
+}
+
+/* The first link is what the page is for. */
+html.si .links > ul > li:first-child > a {
+  background: var(--si-lime);
+}
+
+html.si .links > ul > li > a:hover {
+  background: var(--si-lavender-soft);
+}
+
+html.si .links > ul img {
+  background: var(--si-cream);
+}
+
+html.si .links-home {
+  background: var(--si-ink);
+  color: var(--si-cream);
+}
+
+@media (min-width: 40rem) {
+  html.si[data-page="linktree"] body {
+    background: var(--si-lavender-soft);
   }
 }
 

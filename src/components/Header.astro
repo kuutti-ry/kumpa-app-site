@@ -1,6 +1,7 @@
 ---
-import { LOCALES, type Locale } from "../i18n/locales.ts";
-import { LANGUAGE_NAME, t } from "../i18n/ui.ts";
+import type { Locale } from "../i18n/locales.ts";
+import { t } from "../i18n/ui.ts";
+import LanguageSwitch from "./LanguageSwitch.astro";
 
 interface Props {
   locale: Locale;
@@ -62,11 +63,7 @@ const current = (page: string) => (page === slug ? "page" : undefined);
       </ul>
     </nav>
 
-    <div class="language-switch" role="group" aria-label={t(locale, "nav.language")}>
-      {LOCALES.map((language) => (
-        <label for={`lang-${language}`} lang={language} title={LANGUAGE_NAME[language]}>{language.toUpperCase()}</label>
-      ))}
-    </div>
+    <LanguageSwitch locale={locale} />
 
     <details class="site-menu">
       <summary>

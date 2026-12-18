@@ -6,6 +6,7 @@ import Header from "../components/Header.astro";
 import { DEFAULT_LOCALE, HIDDEN_LOCALES, LOCALES, type Locale, pathOf } from "../i18n/locales.ts";
 import { LANGUAGE_NAME, t } from "../i18n/ui.ts";
 import { fingerprinted } from "../lib/fingerprint.ts";
+import { LINKS } from "../lib/links.ts";
 import { fontsAskedFirst, hasSaiga } from "../lib/saiga.ts";
 import { languageIntegrity, statusIntegrity, waitlistIntegrity } from "../lib/script-integrity.ts";
 import { LOOK } from "../lib/si.ts";
@@ -55,8 +56,9 @@ const each = (value: (locale: Locale) => string) =>
   <body>
     {LOCALES.map(locale => <div data-lang={locale} lang={locale}><a class="skip" href="#content">{t(locale, "skip")}</a></div>)}
     {LOCALES.map(locale => <input class="visually-hidden" id={`lang-${locale}`} type="radio" name="language" value={locale} aria-label={LANGUAGE_NAME[locale]} lang={locale} checked={locale === DEFAULT_LOCALE} hidden={HIDDEN_LOCALES.has(locale)} autocomplete="off" />)}
-    {LOCALES.map(locale => <div data-lang={locale} lang={locale}><Header locale={locale} slug={slug} /></div>)}
+    {/* The links page has the switch in its card and small print of its own (src/lib/links.ts). */}
+    {slug !== LINKS && LOCALES.map(locale => <div data-lang={locale} lang={locale}><Header locale={locale} slug={slug} /></div>)}
     <main id="content" tabindex="-1"><slot /></main>
-    {LOCALES.map(locale => <div data-lang={locale} lang={locale}><Footer locale={locale} slug={slug}/></div>)}
+    {slug !== LINKS && LOCALES.map(locale => <div data-lang={locale} lang={locale}><Footer locale={locale} slug={slug}/></div>)}
   </body>
 </html>
