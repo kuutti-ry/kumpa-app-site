@@ -293,8 +293,8 @@ for (const path of pages) {
         continue;
       }
       file = target.endsWith("/") ? join(dist, target, "index.html") : join(dist, target);
-      // A page reached by its address only is linked from no other page (docs/decisions.md, 63).
-      if (file !== path && ADDRESS_ONLY.some((slug) => target === `/${slug}/`)) {
+      // No page links to one that is reached by its address only (docs/decisions.md, 63).
+      if (ADDRESS_ONLY.some((slug) => target === `/${slug}/`)) {
         problems.push(`${page}: a link to ${target}, which is reached by its address only`);
       }
       if (!existsSync(file) || statSync(file).isDirectory()) {
