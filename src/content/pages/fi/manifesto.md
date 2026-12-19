@@ -17,7 +17,7 @@ Nämä ovat Kuutti ry:n periaatteet. Kuutti ry on yhdistys, joka tekee Kumpa-sov
 - **Ei mainoksia.** Emme myy mainostilaa emmekä näytä kolmansien osapuolten mainoksia.
 - **Ei tietojen luovuttamista yrityksille.** Emme koskaan myy emmekä anna käyttäjien tietoja muille yrityksille kaupallisiin tarkoituksiin.
 - **Tutkimuksen puolella, yksityisyys edellä.** Tuemme ihmissuhteita ja yksinäisyyttä koskevaa tieteellistä tutkimusta ja teemme mielellämme yhteistyötä yliopistojen kanssa. Osallistuminen on aina vapaaehtoista: tietoja luovutetaan tutkimukseen vain henkilön omalla suostumuksella ja silloinkin vain pseudonymisoituina. Käyttäjien yksityisyydestä ei tingitä.
-- **Riippumaton deittialasta.** Emme ota vastaan rahoitusta tai lainoja emmekä tee yhteistyötä yritysten kanssa, joiden pääasiallinen liiketoiminta on kaupallinen deitti- tai parinvälityspalvelu. Paikallinen yhteistyö on tervetullutta, esimerkiksi pubin järjestämä deitti-ilta.
+- **Riippumaton deittialusta.** Emme ota vastaan rahoitusta tai lainoja emmekä tee yhteistyötä yritysten kanssa, joiden pääasiallinen liiketoiminta on kaupallinen deitti- tai parinvälityspalvelu. Paikallinen yhteistyö on tervetullutta, esimerkiksi pubin järjestämä deitti-ilta.
 - **Varat pysyvät tarkoituksessaan.** Yhdistyksen varoja, myös aineettomia oikeuksia ja verkkotunnuksia, saa käyttää vain yhdistyksen tarkoituksen edistämiseen, myös silloin, kun yhdistys puretaan. Jos yhdistys lopettaa toimintansa, käyttäjien tiedot hävitetään eikä niitä luovuteta kenellekään.
 
 [Yhdistyksen säännöt](/legal/bylaws/) · [Lähdekoodi](https://github.com/kuutti-ry/kumpa-app)

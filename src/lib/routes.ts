@@ -1,8 +1,8 @@
 import { byLocale, DEFAULT_LOCALE, LOCALES, type Locale } from "../i18n/locales.ts";
 import { t } from "../i18n/ui.ts";
+import { ADDRESS_ONLY } from "./address-only.ts";
 import { EARLIER } from "./consent.ts";
 import { allLegal, allPages, legalShelf, type Page, placeOf, writtenIn } from "./content.ts";
-import { LINKS } from "./links.ts";
 
 type PageInfo = { title: string; description: string };
 
@@ -29,8 +29,8 @@ export async function routes() {
       slug: slug === "home" ? "" : slug,
       head: byLocale((locale) => versions[locale].data),
       pages: versions,
-      // The links page is for a profile's link, not for a search.
-      noindex: slug === LINKS,
+      // A page reached by its address only is not for a search.
+      noindex: ADDRESS_ONLY.includes(slug),
     });
   }
 

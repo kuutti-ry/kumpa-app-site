@@ -13,8 +13,9 @@
  * - The home page, made of several pages' texts, has no id twice, so that an
  *   anchor leads to one place.
  * - The sitemap names every page search engines may index and no other, and
- *   robots.txt names the sitemap. The page of links is one they leave alone
- *   (docs/decisions.md, 62).
+ *   robots.txt names the sitemap. A page reached by its address only (the
+ *   page of links and the manifesto, docs/decisions.md 62 and 63) is one
+ *   they leave alone, and no other page of the site links to it.
  * - /legal/versions.json names every kind of the app's, and each address
  *   leads to a page of the site and to the anchor of its version there. A
  *   consent read on another text's page says there which of its wordings
@@ -42,6 +43,7 @@ import {
   pathOf,
 } from "../src/i18n/locales.ts";
 import { LANGUAGE_IN, t } from "../src/i18n/ui.ts";
+import { ADDRESS_ONLY } from "../src/lib/address-only.ts";
 import {
   anchorOf,
   CONSENT_KINDS,
@@ -51,7 +53,6 @@ import {
   TEXT_OF,
 } from "../src/lib/consent.ts";
 import { fingerprinted } from "../src/lib/fingerprint.ts";
-import { LINKS } from "../src/lib/links.ts";
 import { redirects } from "../src/lib/redirects.ts";
 import { fontsAskedFirst, SAIGA_DIR, SAIGA_FILES } from "../src/lib/saiga.ts";
 import {
@@ -292,6 +293,10 @@ for (const path of pages) {
         continue;
       }
       file = target.endsWith("/") ? join(dist, target, "index.html") : join(dist, target);
+      // No page links to one that is reached by its address only (docs/decisions.md, 63).
+      if (ADDRESS_ONLY.some((slug) => target === `/${slug}/`)) {
+        problems.push(`${page}: a link to ${target}, which is reached by its address only`);
+      }
       if (!existsSync(file) || statSync(file).isDirectory()) {
         problems.push(`${page}: ${href} leads nowhere`);
         continue;
@@ -402,11 +407,13 @@ for (const path of pages) {
     problems.push(`/sitemap.xml names ${address}, which says noindex`);
   if (!leftAlone && !listed.has(address)) problems.push(`/sitemap.xml does not name ${address}`);
 }
-// The page of links is for a profile's link, not for a search (docs/decisions.md, 62).
-const linksPage = fileOf(`/${LINKS}/`);
-if (!linksPage) problems.push(`/${LINKS}/ is not there`);
-else if (!/<meta name="robots" content="noindex"/.test(readFileSync(linksPage, "utf8")))
-  problems.push(`/${LINKS}/ does not say noindex`);
+// A page reached by its address only is not for a search (docs/decisions.md, 62 and 63).
+for (const slug of ADDRESS_ONLY) {
+  const file = fileOf(`/${slug}/`);
+  if (!file) problems.push(`/${slug}/ is not there`);
+  else if (!/<meta name="robots" content="noindex"/.test(readFileSync(file, "utf8")))
+    problems.push(`/${slug}/ does not say noindex`);
+}
 const robots = existsSync(join(dist, "robots.txt"))
   ? readFileSync(join(dist, "robots.txt"), "utf8")
   : "";
