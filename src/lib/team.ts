@@ -39,6 +39,13 @@ export const TEAM: readonly Person[] = [
     email: "olli@kumpa.fi",
   },
   {
+    name: "Antonina",
+    roles: ["Volunteer"],
+    photo: "/team/antonina.jpg",
+    linkedin: "https://www.linkedin.com/in/antonina-khablo-57bbaa301/",
+    email: "antonina@kumpa.fi",
+  },
+  {
     name: "Denis",
     roles: ["Developer"],
     photo: "/team/denis.jpg",
