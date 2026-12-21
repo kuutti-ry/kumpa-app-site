@@ -3,7 +3,7 @@ title: "People"
 description: "Meet the volunteers who build Kumpa and the designers behind its look."
 ---
 
-Around fifteen volunteers work on Kumpa. Many of us met at Aalto University, and we run the project independently.
+Nearly twenty volunteers work on Kumpa. Many of us met at Aalto University, and we run the project independently.
 
 @team
 
