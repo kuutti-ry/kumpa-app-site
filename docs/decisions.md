@@ -618,8 +618,8 @@ The maintainer's word of 21/12/2026: Antonina joins the team as a Volunteer, wit
 
 ## 65. Nearly twenty volunteers (2026-12-21)
 
-The maintainer's word of 21/12/2026, on the People page's "about fifteen volunteers": besides the fifteen on the page, three or four more people work on Kumpa, one of whom does not want to be named. That is eighteen or nineteen people.
+The maintainer's word of 21/12/2026, on the People page's "about fifteen volunteers": the team is at least the faces on the site plus three. With fifteen faces that is eighteen or more.
 
 - **The words.** People and For the media say "nearly twenty" where they said "about fifteen": "lähes kaksikymmentä", "nästan tjugo". The Finnish and the Swedish are an agent's words, so the Swedish People page, read by a native speaker on 22/11/2026, says `machine: true` again (rule 4).
-- **Nobody new is named**, here or on the page: a person joins the team's faces on their own word, with the photo and links the maintainer sends (rule 5).
+- **When the faces change**, the number is looked at again by the same rule.
 
