@@ -616,3 +616,10 @@ The maintainer's word of 21/12/2026: Antonina joins the team as a Volunteer, wit
 - **Antonina.** Fifteen people now. By name she comes first after him and Olli, before Denis. Her role is "Volunteer", his word after a first "Marketing". Her face is cut as 25 says, at 1.85 times her face's height, from a square portrait of 1,254 px.
 - **The rows of faces.** Fifteen fill every row of three, leave one face on the phone's last row of two, and three on the last row of four or six. The counts stay.
 
+## 65. Nearly twenty volunteers (2026-12-21)
+
+The maintainer's word of 21/12/2026, on the People page's "about fifteen volunteers": besides the fifteen on the page, three or four more people work on Kumpa, one of whom does not want to be named. That is eighteen or nineteen people.
+
+- **The words.** People and For the media say "nearly twenty" where they said "about fifteen": "lähes kaksikymmentä", "nästan tjugo". The Finnish and the Swedish are an agent's words, so the Swedish People page, read by a native speaker on 22/11/2026, says `machine: true` again (rule 4).
+- **Nobody new is named**, here or on the page: a person joins the team's faces on their own word, with the photo and links the maintainer sends (rule 5).
+

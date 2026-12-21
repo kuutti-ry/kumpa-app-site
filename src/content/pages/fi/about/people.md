@@ -4,7 +4,7 @@ description: "Tutustu sovelluksen tekijöihin."
 machine: true
 ---
 
-Meitä on noin viisitoista vapaaehtoista. Moni meistä tutustui Aalto-yliopistossa. Kumpa on porukan oma projekti.
+Meitä on lähes kaksikymmentä vapaaehtoista. Moni meistä tutustui Aalto-yliopistossa. Kumpa on porukan oma projekti.
 
 @team
 

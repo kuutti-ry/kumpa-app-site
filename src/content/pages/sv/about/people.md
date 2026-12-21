@@ -1,10 +1,10 @@
 ---
 title: "Teamet"
 description: "Möt de frivilliga som bygger Kumpa och formgivarna bakom appens utseende."
-reviewedBy: "native speaker"
+machine: true
 ---
 
-Ungefär femton frivilliga arbetar med Kumpa. Många av oss träffades vid Aalto-universitetet, och vi driver projektet självständigt.
+Nästan tjugo frivilliga arbetar med Kumpa. Många av oss träffades vid Aalto-universitetet, och vi driver projektet självständigt.
 
 @team
 
