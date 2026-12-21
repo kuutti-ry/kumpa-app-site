@@ -608,3 +608,11 @@ The maintainer's word of 19/12/2026: the association's core principles, its mani
 - **Research, as it is** (rule 6, and 31). His text said the association collaborates with universities. It has no research partner, so the page says what section 2 of the bylaws says, that it supports such research, and that it is open to working on it with universities. An agent's reading, his to change.
 - **The Finnish and the Swedish** are an agent's words (rule 4), in the bylaws' own terms where a principle repeats them.
 - **Where it is found.** By its address only, the maintainer's word of the same evening: "it's a separate page available only via direct link". No page of the site links to it, the sitemap does not name it and it tells search engines to leave it alone, as the page of links does (62); `src/lib/address-only.ts` names the two and `pnpm check:site` holds all three. For an hour About Us linked to it beside the bylaws and the sitemap named it, an agent's additions, taken out on that word.
+
+## 64. Antonina on the team (2026-12-21)
+
+The maintainer's word of 21/12/2026: Antonina joins the team as a Volunteer, with her face cut for the site and for Google Workspace, her LinkedIn and `antonina@kumpa.fi`. She has no GitHub.
+
+- **Antonina.** Fifteen people now. By name she comes first after him and Olli, before Denis. Her role is "Volunteer", his word after a first "Marketing". Her face is cut as 25 says, at 1.85 times her face's height, from a square portrait of 1,254 px.
+- **The rows of faces.** Fifteen fill every row of three, leave one face on the phone's last row of two, and three on the last row of four or six. The counts stay.
+
