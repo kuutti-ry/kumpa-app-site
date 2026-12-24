@@ -19,6 +19,16 @@ minimumReleaseAge: 1440
 # Patched within its major; drop the floor once unifont asks for it itself.
 overrides:
   "undici@8": ">=8.12.2 <9"
+  # css-select 6 under Astro's svgo, across a major, for what it brings with
+  # it: domutils 3 (GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr, failing the
+  # audit gate since 2026-12-22) is fixed in 4.1.0 alone, the major css-select 7
+  # asks for. svgo's newest release still asks for css-select 6; it calls
+  # selectAll, selectOne and is, with an adapter of its own, and works on 7. The
+  # site never runs svgo: Astro loads it only for the SVG optimiser, which
+  # astro.config.ts does not switch on. The app's repository overrides
+  # css-select 5 onto 7 for the same advisories. Remove this when svgo asks for
+  # css-select 7.
+  "css-select@6": ">=7.0.0 <8"
 
 # @astrojs/check's astro2tsx 0.1.2 brings @emnapi/core 1.11.3 but takes
 # @emnapi/runtime as a peer of @napi-rs/wasm-runtime, and since Astro 7.4.7's
