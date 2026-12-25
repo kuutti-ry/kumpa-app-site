@@ -3,8 +3,8 @@ title: Tietosuojaseloste
 description: Miten Kuutti ry käsittelee henkilötietoja Kumpa-sovelluksessa ja tällä verkkosivustolla.
 order: 3
 status: in_force
-consent_version: "2026-11-2"
-dated: 2026-11-26
+consent_version: "2026-12-1"
+dated: 2026-12-25
 binding: false
 machine: true
 ---
@@ -21,6 +21,8 @@ Rekisterinpitäjä on Kuutti ry (Y-tunnus 3659478-7, Tontunmäentie 22 E, 02200 
 
 **Sovelluksen käytöstä saatavat tiedot.** Sinulle esitellyt käyttäjät ja heitä koskevat päätöksesi, osumasi, muihin käyttäjiin lisäämäsi merkinnät, kutsut ja niistä saadut palkkiot, lokit sinulle näytetyistä profiileista ja laitteellesi toimitetuista valokuvista sekä istuntosi ja laitteesi. Laitetietoihin kuuluvat ilmoitustunniste ja iPhonessa sovellusasennuksen yksilöivä avain. Käytöstä saadaan myös suostumuksesi ja asetuksesi, valokuviesi automaattisen tarkastuksen tulos ja jokaisesta kuvasta sen perusteella tuotettu kuvaus, sinua koskevat ilmoitukset, estot, varoitukset ja rajoitukset, palvelinlokin merkinnät, virheraportit ja verkko-osoitteesi.
 
+**Sähköpostipalvelusta saatavat tiedot.** Amazon Web Services (AWS) ilmoittaa viestien toimitusvirheistä ja viestejä koskevista valituksista. Ilmoituksissa voi olla vastaanottajan osoite ja viestin otsaketietoja. Salattuun jonoon siirtyvät vain tapahtuman tyyppi ja osoitteesta laskettu digitaalinen sormenjälki eli tiiviste.
+
 **Tämän verkkosivuston käytöstä saatavat tiedot.** Verkko-osoitteesi ja sivut, jotka pyydät nähtäväksi.
 
 Kumpa-sovelluksen käyttö edellyttää tunnistautumista sekä tietoja sukupuolestasi, asuinpaikastasi ja siitä, kenen ja minkä ikäisten seuraa etsit. Ennen kuin sinut esitellään muille käyttäjille, sinun on annettava näyttönimi, valokuvia ja kuvaus itsestäsi. Muut tiedot ovat vapaaehtoisia.
@@ -35,11 +37,23 @@ Kumpa-sovelluksen käyttö edellyttää tunnistautumista sekä tietoja sukupuole
 | Väärinkäytön estäminen ja sisällön moderointi, mukaan lukien kuvien tarkastus, käyttäjien tekemät ilmoitukset, käyttörajoitukset, lokit ja virheraportit | Oikeutettu etu, joka on käyttäjien ja palvelun turvallisuus |
 | Tilastot palvelun käytöstä | Oikeutettu etu ylläpitää ja kehittää palvelua |
 | Palvelua koskevat tiedotteet sovelluksessa, ilmoituksina ja sähköpostitse | Oikeutettu etu tiedottaa käyttäjille palvelusta |
+| Yksi vapaaehtoinen sähköpostimuistutus, kun et ole käyttänyt sovellusta | Suostumuksesi (6 artiklan 1 kohdan a alakohta) |
+| Sähköpostin lähettämisen lopettaminen pysyvän toimitusvirheen tai valituksen jälkeen | Yhdistyksen oikeutettu etu estää ei-toivottujen sähköpostien lähettäminen (6 artiklan 1 kohdan f alakohta) |
 | Viimeisimmän tunnistautumisesi viitetunnisteiden säilyttäminen, jotta tiedonsaantiin lain nojalla oikeutetulla viranomaisella on mahdollisuus tunnistaa käyttäjä | Oikeutettu etu mahdollistaa palvelun välityksellä tehtyjen rikosten tutkinta |
 | Tietojen luovuttaminen viranomaiselle | Lakisääteinen velvoite (6 artiklan 1 kohdan c alakohta) |
 | Tämän verkkosivuston tarjoaminen | Oikeutettu etu julkaista tietoa yhdistyksestä ja Kumpa-sovelluksesta |
 
 Henkilötunnusta käsitellään sinun yksiselitteiseksi yksilöimiseksesi tietosuojalain (1050/2018) 29 §:n mukaisesti.
+
+**Sähköposti.** Voit pyytää vahvistuskoodin lisäämääsi sähköpostiosoitteeseen. Vahvistettuun osoitteeseen saat tiliäsi koskevat moderointipäätökset. Alla olevat valinnat eivät vaikuta näihin viesteihin.
+
+Asetusten kohdassa Ilmoitukset voit valita, saatko Kumpa-tiedotteet sähköpostitse ja puhelimen ilmoituksina. Valinta on oletuksena päällä. Vaikka kytket sen pois päältä, voit yhä lukea tiedotteet sovelluksessa.
+
+Asetusten kohdassa Sähköposti valinta ”Yksi muistutus” on oletuksena pois päältä. Jos otat sen käyttöön, Kumpa-sovellus yrittää lähettää muistutuksen vahvistettuun osoitteeseesi kerran tiliä kohden. Sovellus odottaa 90 päivää siitä, kun otit muistutuksen käyttöön, vahvistit osoitteesi tai käytit sovellusta millä tahansa laitteella. Aika lasketaan viimeisimmästä näistä tapahtumista. Voit peruuttaa suostumuksesi kytkemällä muistutuksen pois päältä.
+
+Voit perua tiedotteet tai muistutuksen myös sähköpostisovelluksessasi. Peruutus kytkee pois päältä vain kyseistä viestiä koskevan valinnan.
+
+Pysyvän toimitusvirheen tai valituksen jälkeen Kumpa-sovellus lopettaa kaiken sähköpostin lähettämisen kyseiseen osoitteeseen. Tämä koskee myös pyytämiäsi vahvistuskoodeja. Ennen lähetystä sovellus laskee osoitteesta tiivisteen ja vertaa sitä estolistaan. Esto toimii myös silloin, kun sama osoite lisätään toiselle tilille.
 
 **Automaattiset päätökset.** Profiilikuva hylätään automaattisesti, jos kuva-analyysi toteaa suurella varmuudella, että kuvassa on alastomuutta, väkivaltaa tai muuta kiellettyä sisältöä, että siinä ei ole kasvoja tai että siinä näkyy useammat kuin yhdet kasvot. Epävarmoissa tapauksissa moderaattori päättää asiasta. Jos kuva on odottanut päätöstä 14 päivää, se hylätään. Näet hylkäyksen syyn ja voit pyytää moderaattoria arvioimaan automaattisen hylkäyksen uudelleen, paitsi jos tarkastus on tunnistanut alastomuutta erittäin suurella varmuudella. Keskustelussa lähetettyä kuvaa ei toimiteta vastaanottajalle, jos analyysi tunnistaa siitä kiellettyä sisältöä suurella varmuudella.
 
@@ -75,7 +89,7 @@ Siirrot perustuvat Euroopan komission päätökseen tietosuojan riittävyydestä
 
 | Tiedot | Säilytysaika |
 |---|---|
-| Tili, profiili, toiveet, valokuvat ja niiden tarkastustulokset, tallennetut yhteystiedot, sähköpostiosoite, suostumukset, merkinnät, kutsut, palaute sekä päättyneet varoitukset ja rajoitukset | Kunnes poistat tilisi tai poistat tiedot itse sitä ennen |
+| Tili, profiili, toiveet, valokuvat ja niiden tarkastustulokset, tallennetut yhteystiedot, tilille lisäämäsi sähköpostiosoite, suostumukset, merkinnät, kutsut, palaute sekä päättyneet varoitukset ja rajoitukset | Kunnes poistat tilisi tai poistat tiedot itse sitä ennen |
 | Viestit | Kunnes keskustelun molempien osapuolten tilit on poistettu |
 | Tiedot sinulle esitellyistä käyttäjistä ja heitä koskevista päätöksistäsi | 1 vuosi |
 | Tiedot laitteellesi toimitetuista valokuvista | 1 vuosi |
@@ -88,7 +102,11 @@ Siirrot perustuvat Euroopan komission päätökseen tietosuojan riittävyydestä
 | Tietokannan varmuuskopiot | 35 päivää |
 | Tiedot moderaattorien ja ylläpitäjien toimista | 5 vuotta |
 | Henkilötunnuksestasi laskettu tunniste, viimeisimmän tunnistautumisesi tiedot, voimassa olevat määräaikaiset ja pysyvät tilisulut, estot, tiliesi luonti- ja poistopäivät sekä tilin poistojen ja evättyjen kirjautumisten lukumäärät | Niin kauan kuin palvelua tarjotaan |
-| Sähköpostiosoite, johon viestin toimitus on epäonnistunut | Niin kauan kuin palvelua tarjotaan |
+| Sähköpostiasetukset, muistutusvalinnan muutosaika, mahdollisen lähetysyrityksen ajankohta ja tilauksen perumiseen käytettävät tunnisteet | Kunnes poistat tilisi |
+| Muistutusta varten säilytetty viimeisin käyttöajankohta, kun istunnon tiedot poistetaan | Tieto poistetaan heti, kun kytket muistutuksen pois päältä, sovellus yrittää lähettää sen tai poistat tilisi |
+| Tapahtuman tyyppi ja osoitteen tiiviste salatussa jonossa | Käsittelyyn asti, enintään 14 päivää |
+| Osoitteen tiiviste Kumpa-sovelluksen estolistalla ilman yhteyttä käyttäjätiliin | Toistaiseksi, myös tilin poistamisen jälkeen |
+| Sähköpostiosoite Amazon Simple Email Service (SES) -palvelun erillisellä estolistalla | Kunnes osoite poistetaan listalta. Tilin poistaminen ei poista osoitetta listalta |
 | Tämän verkkosivuston käyttöloki | Niin kauan kuin yhdistys käyttää samaa palvelintilan tarjoajaa |
 
 ## 7. Oikeutesi

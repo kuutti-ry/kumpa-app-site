@@ -426,6 +426,13 @@ html.si .waitlist-privacy summary {
   }
 }
 
+/* Keep the archive title’s three strokes inside the page margin on a phone. */
+@media (max-width: 24rem) {
+  html.si[data-page="legal/earlier"] h1::after {
+    font-size: var(--gap);
+  }
+}
+
 /* A long text reads calmer with upright headings under its title. */
 html.si[data-page^="legal/"] .prose h2 {
   font-style: normal;

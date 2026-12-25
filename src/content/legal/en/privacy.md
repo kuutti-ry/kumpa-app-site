@@ -3,8 +3,8 @@ title: Privacy policy
 description: How Kuutti ry processes personal data in the Kumpa app and on this website.
 order: 3
 status: in_force
-consent_version: "2026-11-2"
-dated: 2026-11-26
+consent_version: "2026-12-1"
+dated: 2026-12-25
 binding: true
 ---
 
@@ -20,6 +20,8 @@ The controller is Kuutti ry (business ID 3659478-7), Tontunmäentie 22 E, 02200 
 
 **From your use of Kumpa.** The users presented to you and your decisions on them; your matches; the marks you put on other users; invitations and the rewards from them; records of the profiles shown to you and of the photos delivered to your device; your sessions and devices, including a notification token and, on an iPhone, a key that identifies the installation of the app; your consents and settings; the result of the automated check of your photos and a description of each photo generated from it; reports about you, blocks, warnings and restrictions; entries in the server log; error reports; and your network address.
 
+**From the e-mail service.** Amazon Web Services (AWS) reports delivery failures and complaints. These reports can include the recipient’s address and message headers. Only the event type and a digital fingerprint of the address (a hash) enter the encrypted queue.
+
 **From your use of this website.** Your network address and the pages you request.
 
 Identification, your gender, your place of residence, whom you seek and the ages you seek are required for using Kumpa. A display name, photos and a description of yourself are required before you are presented to other users. All other data is optional.
@@ -34,11 +36,23 @@ Identification, your gender, your place of residence, whom you seek and the ages
 | Preventing misuse and moderating content: the check of photos, reports, limits on use, logs and error reports | Legitimate interest: the safety of the users and of the service |
 | Statistics on the use of the service | Legitimate interest: maintaining and developing the service |
 | Notices about the service, in Kumpa, by notification and by e-mail | Legitimate interest: informing users about the service |
+| Sending one optional e-mail reminder after inactivity | Your consent (Article 6(1)(a)) |
+| Stopping further e-mail after a permanent delivery failure or a complaint | The association’s legitimate interest in preventing unwanted e-mail (Article 6(1)(f)) |
 | Keeping the reference identifiers of your latest identification, so that an authority with a legal right to the information can identify a user | Legitimate interest: making the investigation of offences committed through the service possible |
 | Disclosing data to an authority | Legal obligation (Article 6(1)(c)) |
 | Delivering this website | Legitimate interest: publishing information about the association and Kumpa |
 
 The personal identity code is processed to identify you unambiguously, as section 29 of the Data Protection Act (1050/2018) permits.
+
+**E-mail.** You can request a code to confirm the e-mail address you add. Once you confirm the address, Kumpa sends you moderation decisions about your account. Neither switch below stops these messages.
+
+In Settings under Notifications, “Announcements from Kumpa” is on by default. Turning it off stops announcement e-mails and push notifications. You can still read announcements in the app.
+
+In Settings under E-mail, “E-mail reminder” is off by default. If you turn it on, Kumpa makes one attempt per account to send a reminder to your confirmed address. It waits 90 days after you turn on the reminder, confirm your address or use Kumpa on any device, whichever happens last. You can withdraw your consent by turning the reminder off.
+
+You can also unsubscribe from announcements or the reminder in your mail app. This turns off only the switch for that message.
+
+After a permanent delivery failure or a complaint, Kumpa stops all e-mail to that address, including confirmation codes you request. Before sending, Kumpa calculates the address fingerprint and checks it against its list. This works even if someone adds the same address to another account.
 
 **Automated decisions.** A profile photo is rejected automatically if an automated image analysis finds in it, with high confidence, nudity, violence or other prohibited content, no face, or more than one face. In uncertain cases a moderator decides, and a photo that has waited 14 days for that decision is rejected. You are shown the reason for a rejection and can ask a moderator to review an automatic one, except where nudity has been found with very high confidence. A photo sent in a conversation is not delivered if the analysis finds prohibited content in it with high confidence.
 
@@ -74,7 +88,7 @@ The transfers are based on an adequacy decision of the European Commission, whic
 
 | Data | Retention period |
 |---|---|
-| Account, profile, preferences, photos and the results of their check, stored contact details, e-mail address, consents, marks, invitations, feedback, and warnings and restrictions that have ended | Until you delete your account, or earlier where you delete the data yourself |
+| Account, profile, preferences, photos and the results of their check, stored contact details, e-mail address in your account, consents, marks, invitations, feedback, and warnings and restrictions that have ended | Until you delete your account, or earlier where you delete the data yourself |
 | Messages | Until the accounts of both participants have been deleted |
 | Records of the users presented to you and of your decisions on them | 1 year |
 | Record of the photos delivered to your device | 1 year |
@@ -87,7 +101,11 @@ The transfers are based on an adequacy decision of the European Commission, whic
 | Backup copies of the database | 35 days |
 | Record of the actions of moderators and administrators | 5 years |
 | The identifier computed from your identity code; the data of your latest identification; suspensions and permanent closures in force; blocks; the dates on which your accounts were created and deleted; the number of your deletions and of your refused sign-ins | For as long as the service is provided |
-| An e-mail address to which delivery has failed | For as long as the service is provided |
+| E-mail preferences, when the reminder choice changed, the time of any reminder attempt and the identifiers used to unsubscribe | Until you delete your account |
+| Latest use kept for the reminder when a session is deleted | Until you turn off the reminder, Kumpa tries to send it or you delete your account, whichever comes first |
+| Event type and address fingerprint in the encrypted queue | Until processed, at most 14 days |
+| Address fingerprint on Kumpa’s list, with no link to an account | Indefinitely, including after account deletion |
+| E-mail address on the separate suppression list kept by Amazon Simple Email Service (SES) | Until the address is removed from the list. Deleting your account does not remove it |
 | Access log of this website | For as long as the association uses the same hosting provider |
 
 ## 7. Your rights

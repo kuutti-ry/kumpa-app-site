@@ -31,6 +31,7 @@ export const PINNED: Pinned = {
     "2026-10-draft-3": "abf9ef52d956699c",
     "2026-11-1": "f36ec6f61ad90862",
     "2026-11-2": "c7647047e8a2542b",
+    "2026-12-1": "6d04b16295528429",
   },
   special_category: {
     "2026-10-draft-2": "bb0b1aa5f3054f7e",
