@@ -3,8 +3,8 @@ title: Dataskyddsbeskrivning
 description: Hur Kuutti ry behandlar personuppgifter i appen Kumpa och på den här webbplatsen.
 order: 3
 status: in_force
-consent_version: "2026-11-2"
-dated: 2026-11-26
+consent_version: "2026-12-1"
+dated: 2026-12-25
 binding: false
 machine: true
 ---
@@ -21,6 +21,8 @@ Personuppgiftsansvarig är Kuutti ry (FO-nummer 3659478-7), Tontunmäentie 22 E,
 
 **Från din användning av Kumpa.** De användare som visas för dig och dina beslut om dem; dina matchningar; de markeringar som du sätter på andra användare; inbjudningar och belöningarna för dem; uppgifter om de profiler som har visats för dig och om de bilder som har levererats till din enhet; dina sessioner och enheter, inklusive en aviseringstoken och, på en iPhone, en nyckel som identifierar installationen av appen; dina samtycken och inställningar; resultatet av den automatiska kontrollen av dina bilder och en beskrivning av varje bild som har skapats utifrån resultatet; anmälningar om dig, blockeringar, varningar och begränsningar; poster i serverloggen; felrapporter; samt din nätverksadress.
 
+**Från e-posttjänsten.** Amazon Web Services (AWS) rapporterar leveransfel och klagomål. Rapporterna kan innehålla mottagarens adress och uppgifter ur meddelandets rubrikfält. Endast typen av händelse och ett digitalt fingeravtryck av adressen (ett hashvärde) förs till den krypterade kön.
+
 **Från din användning av den här webbplatsen.** Din nätverksadress och de sidor som du hämtar.
 
 Identifiering, ditt kön, din bostadsort, vem du söker och de åldrar du söker krävs för att använda Kumpa. Ett visningsnamn, bilder och en beskrivning av dig själv krävs innan du visas för andra användare. Alla andra uppgifter är frivilliga.
@@ -35,11 +37,23 @@ Identifiering, ditt kön, din bostadsort, vem du söker och de åldrar du söker
 | Att förebygga missbruk och moderera innehåll: kontrollen av bilder, anmälningar, begränsningar av användningen, loggar och felrapporter | Berättigat intresse: användarnas och tjänstens säkerhet |
 | Statistik om användningen av tjänsten | Berättigat intresse: att upprätthålla och utveckla tjänsten |
 | Meddelanden om tjänsten, i Kumpa, som avisering och per e-post | Berättigat intresse: att informera användarna om tjänsten |
+| Att skicka en frivillig påminnelse per e-post efter en tids inaktivitet | Ditt samtycke (artikel 6.1 a) |
+| Att stoppa ytterligare e-post efter ett permanent leveransfel eller ett klagomål | Föreningens berättigade intresse av att förhindra oönskad e-post (artikel 6.1 f) |
 | Att spara referensidentifierarna för din senaste identifiering, så att en myndighet med lagstadgad rätt till uppgifterna kan identifiera en användare | Berättigat intresse: att möjliggöra utredning av brott som har begåtts via tjänsten |
 | Att lämna ut uppgifter till en myndighet | Rättslig förpliktelse (artikel 6.1 c) |
 | Att tillhandahålla den här webbplatsen | Berättigat intresse: att publicera information om föreningen och Kumpa |
 
 Personbeteckningen behandlas för att entydigt identifiera dig, så som 29 § i dataskyddslagen (1050/2018) tillåter.
+
+**E-post.** Du kan begära en bekräftelsekod för den e-postadress du lägger till. När du har bekräftat adressen får du modereringsbeslut som gäller ditt konto per e-post. Inställningarna nedan påverkar inte dessa meddelanden.
+
+Under Aviseringar i Inställningar är ”Meddelanden från Kumpa” på som standard. Om du stänger av funktionen får du inte längre dessa meddelanden via e-post eller som pushnotiser. Du kan fortfarande läsa dem i appen.
+
+Under E-post i Inställningar är ”Påminnelse via e-post” avstängd som standard. Om du aktiverar den gör Kumpa ett försök per konto att skicka en påminnelse till din bekräftade adress. Kumpa väntar 90 dagar från det att du aktiverade påminnelsen, bekräftade din adress eller använde Kumpa på någon av dina enheter, beroende på vad som hände senast. Du kan återkalla ditt samtycke genom att stänga av påminnelsen.
+
+Du kan också avbeställa meddelanden från Kumpa eller påminnelsen i din e-postapp. Då stängs bara motsvarande inställning av.
+
+Efter ett permanent leveransfel eller ett klagomål stoppar Kumpa all e-post till adressen, även bekräftelsekoder som du begär. Innan Kumpa skickar e-post beräknar appen adressens hashvärde och jämför det med spärrlistan. Spärren gäller även om någon lägger till samma adress på ett annat konto.
 
 **Automatiserade beslut.** En profilbild avvisas automatiskt om en automatisk bildanalys med hög säkerhet hittar nakenhet, våld eller annat förbjudet innehåll i den, inget ansikte eller fler än ett ansikte. I osäkra fall avgör en moderator, och en bild som har väntat 14 dagar på det beslutet avvisas. Du får se orsaken till ett avvisande och kan be en moderator att granska ett automatiskt avvisande, utom när nakenhet har hittats med mycket hög säkerhet. En bild som skickas i en konversation levereras inte om analysen med hög säkerhet hittar förbjudet innehåll i den.
 
@@ -75,7 +89,7 @@ Föreningens servrar, databas och bildlagring finns i Tyskland, och felrapporter
 
 | Uppgifter | Lagringstid |
 |---|---|
-| Konto, profil, preferenser, bilder och resultaten av deras kontroll, sparade kontaktuppgifter, e-postadress, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
+| Konto, profil, preferenser, bilder och resultaten av deras kontroll, sparade kontaktuppgifter, e-postadressen på kontot, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
 | Meddelanden | Tills båda deltagarnas konton har tagits bort |
 | Uppgifter om de användare som har visats för dig och om dina beslut om dem | 1 år |
 | Uppgifter om de bilder som har levererats till din enhet | 1 år |
@@ -88,7 +102,11 @@ Föreningens servrar, databas och bildlagring finns i Tyskland, och felrapporter
 | Säkerhetskopior av databasen | 35 dagar |
 | Uppgifter om moderatorernas och administratörernas åtgärder | 5 år |
 | Den identifierare som har beräknats utifrån din personbeteckning; uppgifterna om din senaste identifiering; gällande tidsbegränsade och permanenta avstängningar; blockeringar; datumen då dina konton skapades och togs bort; antalet borttagningar av dina konton och antalet nekade inloggningar | Så länge tjänsten tillhandahålls |
-| En e-postadress till vilken leveransen har misslyckats | Så länge tjänsten tillhandahålls |
+| E-postinställningar, när du ändrade ditt val av påminnelse, tidpunkten för ett eventuellt försök att skicka påminnelsen och de identifierare som används för att avsluta prenumerationen | Tills du tar bort ditt konto |
+| Senaste användningstid som sparas för påminnelsen när en session raderas | Tills du stänger av påminnelsen, Kumpa försöker skicka den eller du tar bort ditt konto, beroende på vad som sker först |
+| Typ av händelse och adressens hashvärde i den krypterade kön | Tills uppgifterna har behandlats, högst 14 dagar |
+| Adressens hashvärde i Kumpas spärrlista, utan koppling till något konto | På obestämd tid, även efter att kontot har tagits bort |
+| E-postadressen i den separata spärrlistan hos Amazon Simple Email Service (SES) | Tills adressen tas bort från listan. Adressen finns kvar på listan även om du tar bort kontot |
 | Åtkomstlogg för den här webbplatsen | Så länge föreningen använder samma leverantör av webbhotell |
 
 ## 7. Dina rättigheter
