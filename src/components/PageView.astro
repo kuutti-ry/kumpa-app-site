@@ -29,7 +29,8 @@ const text = pageHtml(page, locale);
 const html = siApp ? stepped(text) : links ? drawLinks(text) : text;
 const home = slug === "";
 const aboutChild = slug.startsWith("about/");
-const appChild = ["help", "child-safety", "delete-account"].includes(slug);
+const appChild =
+  ["help", "child-safety", "delete-account"].includes(slug) || slug.startsWith("app/");
 const { opening, rest } = home ? opened(html) : { opening: "", rest: "" };
 ---
 
