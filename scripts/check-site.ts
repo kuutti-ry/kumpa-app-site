@@ -28,6 +28,9 @@
  *   files, and on no page of a build that has not (docs/decisions.md, 28).
  * - A link to an anchor lands where it points and stays there: no style sheet
  *   scrolls smoothly or measures a length on the font (scripts/landing.ts).
+ * - A page cannot be dragged sideways: the style sheet that draws the look
+ *   clips what leaves the window on the root and on the body
+ *   (scripts/sideways.ts).
  * - A page is painted once, as it stays (docs/decisions.md, 44): it asks in
  *   its head for the fonts its first screen draws and no other, and the
  *   waiting list's script holds the first paint until it has run.
@@ -62,6 +65,7 @@ import {
 } from "../src/lib/script-integrity.ts";
 import { LOOK } from "../src/lib/si.ts";
 import { landingProblems } from "./landing.ts";
+import { sidewaysProblems } from "./sideways.ts";
 
 const dist = join(import.meta.dirname, "..", "dist");
 if (!existsSync(dist)) {
@@ -505,8 +509,8 @@ for (const kind of CONSENT_KINDS) {
 }
 
 // A style sheet fetches only files of the site (Saiga's own, only in a build
-// that has them), and a link to an anchor lands where it points and stays
-// there when the fonts arrive.
+// that has them), a link to an anchor lands where it points and stays there
+// when the fonts arrive, and a page cannot be dragged sideways.
 for (const path of styleSheets) {
   const sheet = `/${relative(dist, path)}`;
   const css = readFileSync(path, "utf8");
@@ -515,7 +519,9 @@ for (const path of styleSheets) {
       if (!fileOf(address)) problems.push(`${sheet}: ${address} is not in the site`);
     }
   }
-  for (const problem of landingProblems(css)) problems.push(`${sheet}: ${problem}`);
+  for (const problem of [...landingProblems(css), ...sidewaysProblems(css)]) {
+    problems.push(`${sheet}: ${problem}`);
+  }
 }
 
 if (problems.length > 0) {
@@ -523,5 +529,5 @@ if (problems.length > 0) {
   process.exit(1);
 }
 console.log(
-  `the site holds: ${pages.length} pages, only pinned first-party scripts, nothing from elsewhere, no dead link, every translated legal text names its original's language, the sitemap names what may be indexed, /legal/versions.json leads to every version, every pinned version has its anchor (the newest on its text's page, the rest on the page of earlier versions), ${styleSheets.length} style sheets that let a link land where it points, and ${saiga ? "every page links Saiga" : "no page asks for Saiga, which this build has not"}`,
+  `the site holds: ${pages.length} pages, only pinned first-party scripts, nothing from elsewhere, no dead link, every translated legal text names its original's language, the sitemap names what may be indexed, /legal/versions.json leads to every version, every pinned version has its anchor (the newest on its text's page, the rest on the page of earlier versions), ${styleSheets.length} style sheets that let a link land where it points and no page be dragged sideways, and ${saiga ? "every page links Saiga" : "no page asks for Saiga, which this build has not"}`,
 );

@@ -949,8 +949,15 @@ h1 + .waitlist {
   font-size: var(--step--1);
 }
 
+/* A name of one long word ("Databasuppdateringar") breaks where the row ends,
+   as large text on a narrow window needs: a flex item is otherwise never
+   narrower than its longest word. With a hyphen where the browser knows the
+   language's, anywhere where it does not. */
 .service-status-components dt {
   font-weight: 500;
+  overflow-wrap: anywhere;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 .service-status-components dd,
