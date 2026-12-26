@@ -38,7 +38,7 @@ export function sidewaysProblems(css: string): string[] {
   return problems;
 }
 
-/** The rules that hold whatever the window is: those outside every at-rule. */
+/** The rules that hold whatever the window is: those inside no other block. */
 function standingRules(css: string): { selectors: string[]; body: string }[] {
   // Comments, strings and addresses can hold any braces: what is left is rules.
   const text = css.replace(
@@ -61,13 +61,16 @@ function standingRules(css: string): { selectors: string[]; body: string }[] {
       }
       depth--;
       if (depth > 0) continue;
-      const prelude = text.slice(start, open).trim();
-      if (!prelude.startsWith("@")) {
-        rules.push({
-          selectors: prelude.split(",").map((selector) => selector.trim().replace(/\s+/g, " ")),
-          body: text.slice(open + 1, at),
-        });
-      }
+      // An @import or @charset before a rule ends at its semicolon. An at-rule
+      // with a block stays in the list under its own name, which is nobody's.
+      const prelude = text.slice(start, open);
+      rules.push({
+        selectors: prelude
+          .slice(prelude.lastIndexOf(";") + 1)
+          .split(",")
+          .map((selector) => selector.trim().replace(/\s+/g, " ")),
+        body: text.slice(open + 1, at),
+      });
       start = at + 1;
     }
   }

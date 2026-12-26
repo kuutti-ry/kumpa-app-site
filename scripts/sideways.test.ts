@@ -74,19 +74,27 @@ test("a clip under a condition, on another element or only named is none", () =>
     "html.si:not(.x){overflow-x:clip}html.si body.x{overflow-x:clip}",
     "/* html.si{overflow-x:clip} html.si body{overflow-x:clip} */html.si h1{color:red}",
     'html.si h1::after{content:"html.si{overflow-x:clip}html.si body{overflow-x:clip}"}',
+    "html.si h1{color:red;html.si{overflow-x:clip}html.si body{overflow-x:clip}}",
   ]) {
     assert.equal(sidewaysProblems(css).length, 2, css);
   }
 });
 
-test("a rule after a condition still counts, and a stray brace does not hide one", () => {
-  assert.deepEqual(
-    sidewaysProblems(
-      "@media print{html.si{color:#000}}html.si{overflow-x:clip}html.si body{overflow-x:clip}",
-    ),
-    [],
-  );
-  assert.deepEqual(sidewaysProblems("}html.si{overflow-x:clip}html.si body{overflow-x:clip}"), []);
+test("a clip nested in the root's rule is not the body's own", () => {
+  const problems = sidewaysProblems("html.si{overflow-x:clip;body{overflow-x:clip}}");
+  assert.equal(problems.length, 1);
+  assert.match(problems[0] ?? "", BODY);
+});
+
+test("what stands before a rule does not hide it: a condition, an import, a stray brace", () => {
+  for (const css of [
+    "@media print{html.si{color:#000}}html.si{overflow-x:clip}html.si body{overflow-x:clip}",
+    '@charset "utf-8";html.si{overflow-x:clip}html.si body{overflow-x:clip}',
+    "@import url(/fonts/saiga.css);\n@layer a, b;\nhtml.si, html.si body { overflow-x: clip }",
+    "}html.si{overflow-x:clip}html.si body{overflow-x:clip}",
+  ]) {
+    assert.deepEqual(sidewaysProblems(css), [], css);
+  }
 });
 
 test("the look's own style sheet clips sideways on the root and on the body", () => {
