@@ -171,9 +171,13 @@ html.si .site-menu > nav {
 
 /* --- Pills, cards and chips, as the app draws them ------------------------- */
 
+/* A pill's sides are 1.4rem, and never more than 7 % of the window: what
+   1.4rem is on the narrowest window (320 px) at ordinary text size. With large
+   text on a narrow window the sides would otherwise push a pill whose longest
+   word fills the line ("sovellukseen") past the window's edge. */
 html.si .explore-app,
 html.si .service-status-actions button {
-  padding: 0.45rem 1.4rem;
+  padding: 0.45rem min(1.4rem, 7vw);
   border: var(--si-line);
   border-radius: 3rem;
   background: var(--si-cream);
