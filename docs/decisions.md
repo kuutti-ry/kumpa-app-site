@@ -623,3 +623,14 @@ The maintainer's word of 21/12/2026, on the People page's "about fifteen volunte
 - **The words.** People and For the media say "nearly twenty" where they said "about fifteen": "lähes kaksikymmentä", "nästan tjugo". The Finnish and the Swedish are an agent's words, so the Swedish People page, read by a native speaker on 22/11/2026, says `machine: true` again (rule 4).
 - **When the faces change**, the number is looked at again by the same rule.
 
+## 66. What Kumpa knows about you, in plain words (2026-12-26)
+
+The maintainer's word of 26/12/2026: what the app does with a person's identity, and what happens when the rules are broken, is explained on the website in plain words, beside the terms and the privacy policy. He chose questions and answers, the address `/app/how-it-works/`, a shorter text than the first draft, and one line on Help leading to it.
+
+- **What it is.** An ordinary page in three languages, `src/content/pages/{fi,sv,en}/app/how-it-works.md`: nine questions a person might ask, each a heading, so each has an address of its own. It is not a legal text. It has no consent version, and its first lines say that the privacy policy and the terms are the ones that count.
+- **What it may say.** Only what the legal texts and the app already say. Each answer was checked on the day against the app's specifications and records (`features/safety/sanctions.feature`, `features/safety/automatic-shadow-bans.feature`, `features/identity/re-registration.feature`, ADR-024, ADR-033). Its numbers are the legal texts' own, except "within a week" for a moderator's look at an automatic hiding, which is the app's `auto_shadow_ban_review_hours`. A change to any of these in the app changes this page.
+- **The words.** English says "fingerprint" for the identifier computed from the identity code, with "of your identity code" wherever it stands alone, since Help says "fingerprint" of the phone's lock. Finnish and Swedish say "tunniste" and "identifierare", as the privacy policy does. A hidden profile is described in the app's own words for it.
+- **Where it is linked.** From Help only, his word. The App page does not link to it. Its trail is Home / App, as Help's is: `PageView.astro` gives that trail to any page under `app/`.
+- **Machine-written.** The Finnish and the Swedish are an agent's words. The Swedish Help page, read by a native speaker on 22/11/2026, says `machine: true` again for its new line (rule 4).
+- **Left out.** How long a hiding lasts beyond "until a moderator lifts it", and the thresholds of the automatic rules, which are public in the app's repository and can change in its panel.
+

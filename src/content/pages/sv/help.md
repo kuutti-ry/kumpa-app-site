@@ -1,7 +1,7 @@
 ---
 title: "Hjälp"
 description: "Hjälp med registreringen, med att anmäla ett problem och med ditt Kumpa-konto."
-reviewedBy: "native speaker"
+machine: true
 ---
 
 Om något går fel i Kumpa, skriv till [hello@kumpa.fi](mailto:hello@kumpa.fi).
@@ -19,3 +19,7 @@ Du kan anmäla en profil, en bild eller en konversation i appen. Moderatorerna g
 ## Jag vill ha en kopia av mina uppgifter
 
 Öppna **Inställningar**, välj **Ditt konto** och sedan **Ladda ner mina uppgifter**. Där kan du också [ta bort ditt konto](/delete-account/).
+
+## Jag vill veta hur det fungerar
+
+På sidan [Vad Kumpa vet om dig](/app/how-it-works/) står hur identifieringen fungerar och vad som händer om någon bryter mot reglerna.

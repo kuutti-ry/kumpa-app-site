@@ -18,3 +18,7 @@ You can report a profile, photo or conversation in the app. Moderators review re
 ## I want a copy of my data
 
 Open **Settings**, choose **Your account**, then **Download my data**. You can also [delete your account](/delete-account/) there.
+
+## I want to know how it works
+
+[What Kumpa knows about you](/app/how-it-works/) explains how identification works and what happens if someone breaks the rules.

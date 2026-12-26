@@ -19,3 +19,7 @@ Voit tehdä ilmoituksen profiilista, kuvasta tai keskustelusta suoraan sovelluks
 ## Haluan kopion tiedoistani
 
 Avaa **Asetukset**, valitse **Tilisi** ja sitten **Lataa tietoni**. Voit myös [poistaa tilisi](/delete-account/) samasta paikasta.
+
+## Haluan tietää, miten sovellus toimii
+
+Sivulla [Mitä Kumpa tietää sinusta](/app/how-it-works/) kerrotaan, miten tunnistautuminen toimii ja mitä tapahtuu, jos joku rikkoo sääntöjä.
