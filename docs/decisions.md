@@ -623,3 +623,19 @@ The maintainer's word of 21/12/2026, on the People page's "about fifteen volunte
 - **The words.** People and For the media say "nearly twenty" where they said "about fifteen": "lähes kaksikymmentä", "nästan tjugo". The Finnish and the Swedish are an agent's words, so the Swedish People page, read by a native speaker on 22/11/2026, says `machine: true` again (rule 4).
 - **When the faces change**, the number is looked at again by the same rule.
 
+## 67. A page is not dragged sideways in Safari either (2026-12-26)
+
+The maintainer's word of 26/12/2026: do the fix that the check of the plain-words page proposed (site PR #107, which holds 66).
+
+- **What was wrong.** The strokes beside a headline hang 0.86em past its last word and take no room in the line. Where a heading's last line ends near the window's edge they reach past it. The look meant them to be cut off there, with `overflow-x: clip` on the body, and Chromium did cut them. Safari on an iPhone let the page be dragged sideways to them: `/delete-account/` in English on a window 402 points wide, by 13 points.
+- **How much.** Main's pages were measured in Chromium: 18 pages, three languages, text at 100 % and at 200 %, every sixth width from 320 to 1,700 px. Of 24,948 measurements 573 had something past the window, by up to 55 px, on 25 of the 54 pages and languages at ordinary text size.
+- **Why.** A browser gives the body's overflow to the window when the root says nothing of its own. The window then keeps what was cut within reach of a drag in Safari.
+- **The fix.** `html.si` says `overflow-x: clip` too, so the body's clip stays with the body. Nothing is drawn differently: a heading wraps where it did, and the strokes end where the window ends, as they already did in Chromium. Measured again, none of the 24,948 has anything past the window. In the iPhone simulator (iOS 27) the same drag leaves the page where it is, and the page still scrolls up and down with its header in place.
+- **What is cut.** Only the strokes. The right edge of every element was compared with the window's, at both text sizes and every width measured: after this change none reaches past it. The privacy policy's tables scroll inside their own box.
+- **Two places fixed with it** (the maintainer's word of 26/12/2026: both in this change). Each showed only with the text at 200 % on a narrow window.
+  - The names in the service status. "Databasuppdateringar" and "Databasanslutning" ran up to 55 px past their card on a window narrower than 375 px, and the card cut them off, in every browser. A name now breaks where its row ends, with a hyphen where the browser knows the language's: `overflow-wrap: anywhere` and `hyphens: auto` on the name.
+  - The home page's button in Finnish. Its text was already on two lines, and the pill around "sovellukseen" was 14 px wider than a window of 320 px. A pill's sides are now `min(1.4rem, 7vw)`: 1.4rem at ordinary text size on any window of 320 px or wider, and less only where the text is large and the window narrow. The status's "check again" is the same pill and follows.
+- **What moved.** Nothing at ordinary text size: on the three pages that have a pill or the status, the box of every element is the same before and after at every width measured. With the text at 200 % the pills' sides are narrower on a window under 640 px, a long name takes two lines, and what stands below them moves with that.
+- **Held by** `scripts/sideways.ts`, run by `pnpm check:site` over a build's style sheets: the one that draws the look says the clip for the root and for the body, each outside any condition. CI measures nothing in a browser.
+- **Not looked at.** Firefox, Safari on a Mac, and a real iPhone.
+

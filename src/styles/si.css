@@ -41,6 +41,18 @@ html.si {
   font-family: var(--display, var(--font));
 }
 
+/*
+ * What leaves the window sideways is cut off, never scrolled to: the strokes
+ * beside a headline hang past its last word. A browser gives the body's
+ * overflow to the window when the root says nothing of its own, and Safari on
+ * an iPhone then lets the page be dragged across to what was cut. So the root
+ * says it too, and the body's clip stays with the body
+ * (scripts/sideways.ts).
+ */
+html.si {
+  overflow-x: clip;
+}
+
 html.si body {
   background-image: none;
   overflow-x: clip;
@@ -159,9 +171,13 @@ html.si .site-menu > nav {
 
 /* --- Pills, cards and chips, as the app draws them ------------------------- */
 
+/* A pill's sides are 1.4rem, and never more than 7 % of the window: what
+   1.4rem is on the narrowest window (320 px) at ordinary text size. With large
+   text on a narrow window the sides would otherwise push a pill whose longest
+   word fills the line ("sovellukseen") past the window's edge. */
 html.si .explore-app,
 html.si .service-status-actions button {
-  padding: 0.45rem 1.4rem;
+  padding: 0.45rem min(1.4rem, 7vw);
   border: var(--si-line);
   border-radius: 3rem;
   background: var(--si-cream);
