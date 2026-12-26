@@ -41,6 +41,18 @@ html.si {
   font-family: var(--display, var(--font));
 }
 
+/*
+ * What leaves the window sideways is cut off, never scrolled to: the strokes
+ * beside a headline hang past its last word. A browser gives the body's
+ * overflow to the window when the root says nothing of its own, and Safari on
+ * an iPhone then lets the page be dragged across to what was cut. So the root
+ * says it too, and the body's clip stays with the body
+ * (scripts/sideways.ts).
+ */
+html.si {
+  overflow-x: clip;
+}
+
 html.si body {
   background-image: none;
   overflow-x: clip;
