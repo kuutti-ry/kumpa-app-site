@@ -3,8 +3,8 @@ title: Privacy policy
 description: How Kuutti ry processes personal data in the Kumpa app and on this website.
 order: 3
 status: in_force
-consent_version: "2026-12-1"
-dated: 2026-12-25
+consent_version: "2026-12-2"
+dated: 2026-12-28
 binding: true
 ---
 
@@ -24,7 +24,7 @@ The controller is Kuutti ry (business ID 3659478-7), Tontunmäentie 22 E, 02200 
 
 **From your use of this website.** Your network address and the pages you request.
 
-Identification, your gender, your place of residence, whom you seek and the ages you seek are required for using Kumpa. A display name, photos and a description of yourself are required before you are presented to other users. All other data is optional.
+To use Kumpa, you must identify yourself and give a display name, your gender, your height, your place of residence, your education level, the languages you speak, whom you seek, the ages you seek and what you are looking for on Kumpa. You must also add photos and answer a few questions of your choice. All other data is optional.
 
 ## 3. Purposes and legal bases
 
@@ -88,6 +88,7 @@ The transfers are based on an adequacy decision of the European Commission, whic
 
 | Data | Retention period |
 |---|---|
+| Answers and photos that you give before you identify yourself, stored on your device and not sent to the association | Until you identify yourself and they are moved to your account, or until you start over. After 30 days without a new answer, Kumpa deletes them the next time you open it |
 | Account, profile, preferences, photos and the results of their check, stored contact details, e-mail address in your account, consents, marks, invitations, feedback, and warnings and restrictions that have ended | Until you delete your account, or earlier where you delete the data yourself |
 | Messages | Until the accounts of both participants have been deleted |
 | Records of the users presented to you and of your decisions on them | 1 year |
