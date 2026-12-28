@@ -3,8 +3,8 @@ title: Tietosuojaseloste
 description: Miten Kuutti ry käsittelee henkilötietoja Kumpa-sovelluksessa ja tällä verkkosivustolla.
 order: 3
 status: in_force
-consent_version: "2026-12-1"
-dated: 2026-12-25
+consent_version: "2026-12-2"
+dated: 2026-12-28
 binding: false
 machine: true
 ---
@@ -25,7 +25,7 @@ Rekisterinpitäjä on Kuutti ry (Y-tunnus 3659478-7, Tontunmäentie 22 E, 02200 
 
 **Tämän verkkosivuston käytöstä saatavat tiedot.** Verkko-osoitteesi ja sivut, jotka pyydät nähtäväksi.
 
-Kumpa-sovelluksen käyttö edellyttää tunnistautumista sekä tietoja sukupuolestasi, asuinpaikastasi ja siitä, kenen ja minkä ikäisten seuraa etsit. Ennen kuin sinut esitellään muille käyttäjille, sinun on annettava näyttönimi, valokuvia ja kuvaus itsestäsi. Muut tiedot ovat vapaaehtoisia.
+Kumpa-sovelluksen käyttö edellyttää, että tunnistaudut ja kerrot näyttönimesi, sukupuolesi, pituutesi, asuinpaikkasi, koulutustasosi, puhumasi kielet, kenen ja minkä ikäisten seuraa etsit sekä mitä etsit sovelluksesta. Sinun on myös lisättävä valokuvia ja vastattava muutamaan valitsemaasi kysymykseen. Muut tiedot ovat vapaaehtoisia.
 
 ## 3. Käyttötarkoitukset ja oikeusperusteet
 
@@ -89,6 +89,7 @@ Siirrot perustuvat Euroopan komission päätökseen tietosuojan riittävyydestä
 
 | Tiedot | Säilytysaika |
 |---|---|
+| Ennen tunnistautumista antamasi vastaukset ja valokuvat, jotka tallennetaan laitteellesi ja joita ei lähetetä yhdistykselle | Kunnes tunnistaudut ja ne siirretään tilillesi tai kunnes aloitat alusta. Jos et anna uusia vastauksia 30 päivään, sovellus poistaa ne, kun seuraavan kerran avaat sen |
 | Tili, profiili, toiveet, valokuvat ja niiden tarkastustulokset, tallennetut yhteystiedot, tilille lisäämäsi sähköpostiosoite, suostumukset, merkinnät, kutsut, palaute sekä päättyneet varoitukset ja rajoitukset | Kunnes poistat tilisi tai poistat tiedot itse sitä ennen |
 | Viestit | Kunnes keskustelun molempien osapuolten tilit on poistettu |
 | Tiedot sinulle esitellyistä käyttäjistä ja heitä koskevista päätöksistäsi | 1 vuosi |

@@ -3,8 +3,8 @@ title: Dataskyddsbeskrivning
 description: Hur Kuutti ry behandlar personuppgifter i appen Kumpa och på den här webbplatsen.
 order: 3
 status: in_force
-consent_version: "2026-12-1"
-dated: 2026-12-25
+consent_version: "2026-12-2"
+dated: 2026-12-28
 binding: false
 machine: true
 ---
@@ -25,7 +25,7 @@ Personuppgiftsansvarig är Kuutti ry (FO-nummer 3659478-7), Tontunmäentie 22 E,
 
 **Från din användning av den här webbplatsen.** Din nätverksadress och de sidor som du hämtar.
 
-Identifiering, ditt kön, din bostadsort, vem du söker och de åldrar du söker krävs för att använda Kumpa. Ett visningsnamn, bilder och en beskrivning av dig själv krävs innan du visas för andra användare. Alla andra uppgifter är frivilliga.
+För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, ditt kön, din längd, din bostadsort, din utbildningsnivå, de språk du talar, vem du söker, de åldrar du söker och vad du söker i Kumpa. Du måste också lägga till bilder och svara på några frågor som du själv väljer. Alla andra uppgifter är frivilliga.
 
 ## 3. Ändamål och rättsliga grunder
 
@@ -89,6 +89,7 @@ Föreningens servrar, databas och bildlagring finns i Tyskland, och felrapporter
 
 | Uppgifter | Lagringstid |
 |---|---|
+| Svar och bilder som du lämnar innan du identifierar dig, lagrade på din enhet och inte skickade till föreningen | Tills du identifierar dig och de flyttas till ditt konto, eller tills du börjar om. Om du inte lämnar något nytt svar på 30 dagar raderar Kumpa dem nästa gång du öppnar appen |
 | Konto, profil, preferenser, bilder och resultaten av deras kontroll, sparade kontaktuppgifter, e-postadressen på kontot, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
 | Meddelanden | Tills båda deltagarnas konton har tagits bort |
 | Uppgifter om de användare som har visats för dig och om dina beslut om dem | 1 år |
