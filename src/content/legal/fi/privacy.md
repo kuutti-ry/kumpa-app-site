@@ -3,8 +3,8 @@ title: Tietosuojaseloste
 description: Miten Kuutti ry käsittelee henkilötietoja Kumpa-sovelluksessa ja tällä verkkosivustolla.
 order: 3
 status: in_force
-consent_version: "2026-12-2"
-dated: 2026-12-28
+consent_version: "2026-12-3"
+dated: 2026-12-29
 binding: false
 machine: true
 ---
@@ -17,9 +17,9 @@ Rekisterinpitäjä on Kuutti ry (Y-tunnus 3659478-7, Tontunmäentie 22 E, 02200 
 
 **Tunnistuspalvelusta saatavat tiedot.** Kun tunnistaudut, Telia Finland Oyj:n tunnistusvälityspalvelu toimittaa yhdistykselle henkilötunnuksesi, nimesi ja syntymäaikasi sekä tunnistautumisen ajankohdan, menetelmän, varmuustason ja viitetunnisteet. Yhdistys tallentaa henkilötunnuksesta salaisella avaimella lasketun tunnisteen, josta henkilötunnusta ei voi palauttaa ilman tätä avainta, syntymävuotesi ja -kuukautesi sekä viimeisimmän tunnistautumisesi ajankohdan, menetelmän, varmuustason ja viitetunnisteet. Yhdistys ei tallenna henkilötunnustasi, nimeäsi eikä tarkkaa syntymäaikaasi.
 
-**Sinun antamasi tiedot.** Sukupuolesi, asuinpaikkasi postinumeroalueen tai kunnan tarkkuudella, kenen seuraa etsit, minkä ikäisten seuraa etsit ja muut toiveesi. Näihin tietoihin kuuluvat myös näyttönimesi, profiilisi tekstit ja vastaukset (esimerkiksi mitä puolueita voisit äänestää ja mikä on uskontosi), valokuvasi ja niiden kuvatekstit, lähettämäsi viestit ja valokuvat, jaettavaksi tallentamasi yhteystiedot, sähköpostiosoitteesi jos annat sen sekä lähettämäsi ilmoitukset ja palaute.
+**Sinun antamasi tiedot.** Sukupuolesi, asuinpaikkasi postinumeroalueen tai kunnan tarkkuudella, kenen seuraa etsit, minkä ikäisten seuraa etsit ja muut toiveesi. Näihin tietoihin kuuluvat myös näyttönimesi, profiilisi tekstit ja vastaukset (esimerkiksi mitä puolueita voisit äänestää ja mikä on uskontosi), valokuvasi ja niiden kuvatekstit, äänivastauksesi eli enintään 30 sekunnin äänitys, jos teet sellaisen, lähettämäsi viestit ja valokuvat, jaettavaksi tallentamasi yhteystiedot, sähköpostiosoitteesi jos annat sen sekä lähettämäsi ilmoitukset ja palaute.
 
-**Sovelluksen käytöstä saatavat tiedot.** Sinulle esitellyt käyttäjät ja heitä koskevat päätöksesi, osumasi, muihin käyttäjiin lisäämäsi merkinnät, kutsut ja niistä saadut palkkiot, lokit sinulle näytetyistä profiileista ja laitteellesi toimitetuista valokuvista sekä istuntosi ja laitteesi. Laitetietoihin kuuluvat ilmoitustunniste ja iPhonessa sovellusasennuksen yksilöivä avain. Käytöstä saadaan myös suostumuksesi ja asetuksesi, valokuviesi automaattisen tarkastuksen tulos ja jokaisesta kuvasta sen perusteella tuotettu kuvaus, sinua koskevat ilmoitukset, estot, varoitukset ja rajoitukset, palvelinlokin merkinnät, virheraportit ja verkko-osoitteesi.
+**Sovelluksen käytöstä saatavat tiedot.** Sinulle esitellyt käyttäjät ja heitä koskevat päätöksesi, osumasi, muihin käyttäjiin lisäämäsi merkinnät, kutsut ja niistä saadut palkkiot, lokit sinulle näytetyistä profiileista ja laitteellesi toimitetuista valokuvista ja äänivastauksista sekä istuntosi ja laitteesi. Laitetietoihin kuuluvat ilmoitustunniste ja iPhonessa sovellusasennuksen yksilöivä avain. Käytöstä saadaan myös suostumuksesi ja asetuksesi, valokuviesi automaattisen tarkastuksen tulos ja jokaisesta kuvasta sen perusteella tuotettu kuvaus, äänivastauksesi automaattisen tarkastuksen tulos, sinua koskevat ilmoitukset, estot, varoitukset ja rajoitukset, palvelinlokin merkinnät, virheraportit ja verkko-osoitteesi.
 
 **Sähköpostipalvelusta saatavat tiedot.** Amazon Web Services (AWS) ilmoittaa viestien toimitusvirheistä ja viestejä koskevista valituksista. Ilmoituksissa voi olla vastaanottajan osoite ja viestin otsaketietoja. Salattuun jonoon siirtyvät vain tapahtuman tyyppi ja osoitteesta laskettu digitaalinen sormenjälki eli tiiviste.
 
@@ -34,7 +34,7 @@ Kumpa-sovelluksen käyttö edellyttää, että tunnistaudut ja kerrot näyttöni
 | Palvelun tarjoaminen, johon kuuluvat tili ja profiili, käyttäjien esitteleminen toisilleen, keskustelut ja ilmoitukset | Sinun ja yhdistyksen välisen sopimuksen täytäntöönpano (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta) |
 | Sen käyttäminen, kenen seuraa etsit, sopivien käyttäjien etsimiseen ja sovelluksessa näytettäviin tilastoihin, joista ketään ei voi tunnistaa. Puolueiden ja uskonnon näyttäminen profiilissasi | Nimenomainen suostumuksesi (6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta) |
 | Sen varmistaminen, että jokainen käyttäjä on yksi täysi-ikäinen henkilö. Määräaikaisten ja pysyvien tilisulkujen sekä tilin poistamisen jälkeisen odotusajan toteuttaminen | Oikeutettu etu (6 artiklan 1 kohdan f alakohta), jotta jokainen palvelun tili kuuluu yhdelle tunnistetulle täysi-ikäiselle |
-| Väärinkäytön estäminen ja sisällön moderointi, mukaan lukien kuvien tarkastus, käyttäjien tekemät ilmoitukset, käyttörajoitukset, lokit ja virheraportit | Oikeutettu etu, joka on käyttäjien ja palvelun turvallisuus |
+| Väärinkäytön estäminen ja sisällön moderointi, mukaan lukien kuvien ja äänivastausten tarkastus, käyttäjien tekemät ilmoitukset, käyttörajoitukset, lokit ja virheraportit | Oikeutettu etu, joka on käyttäjien ja palvelun turvallisuus |
 | Tilastot palvelun käytöstä | Oikeutettu etu ylläpitää ja kehittää palvelua |
 | Palvelua koskevat tiedotteet sovelluksessa, ilmoituksina ja sähköpostitse | Oikeutettu etu tiedottaa käyttäjille palvelusta |
 | Yksi vapaaehtoinen sähköpostimuistutus, kun et ole käyttänyt sovellusta | Suostumuksesi (6 artiklan 1 kohdan a alakohta) |
@@ -57,13 +57,15 @@ Pysyvän toimitusvirheen tai valituksen jälkeen Kumpa-sovellus lopettaa kaiken 
 
 **Automaattiset päätökset.** Profiilikuva hylätään automaattisesti, jos kuva-analyysi toteaa suurella varmuudella, että kuvassa on alastomuutta, väkivaltaa tai muuta kiellettyä sisältöä, että siinä ei ole kasvoja tai että siinä näkyy useammat kuin yhdet kasvot. Epävarmoissa tapauksissa moderaattori päättää asiasta. Jos kuva on odottanut päätöstä 14 päivää, se hylätään. Näet hylkäyksen syyn ja voit pyytää moderaattoria arvioimaan automaattisen hylkäyksen uudelleen, paitsi jos tarkastus on tunnistanut alastomuutta erittäin suurella varmuudella. Keskustelussa lähetettyä kuvaa ei toimiteta vastaanottajalle, jos analyysi tunnistaa siitä kiellettyä sisältöä suurella varmuudella.
 
+Äänivastaus muunnetaan tarkastusta varten automaattisesti tekstiksi. Se hyväksytään ilman, että kukaan kuuntelee sitä, vain jos puhe tunnistetaan riittävän selvästi eikä tekstissä ole yhteystietoja tai kiellettyyn sisältöön viittaavia sanoja. Muussa tapauksessa moderaattori kuuntelee vastauksen ja päättää asiasta. Jos vastaus on odottanut päätöstä 14 päivää, se hylätään. Näet hylkäyksen syyn ja voit äänittää uuden vastauksen. Tekstiä ei tallenneta.
+
 Tilin näkyvyyttä muille käyttäjille rajoitetaan automaattisesti ilman ilmoitusta tilin käyttäjälle, jos useat käyttäjät tekevät tilistä ilmoituksen lyhyen ajan sisällä tai jos tililtä lähetetään viestejä tai pyydetään kuvia tai profiileja väärinkäyttöön viittaavalla tahdilla. Rajoitus pysyy voimassa, kunnes moderaattori on tarkastanut tilin.
 
 ## 4. Vastaanottajat
 
 Seuraavat yritykset käsittelevät henkilötietoja yhdistyksen puolesta.
 
-- Amazon Web Services EMEA SARL ylläpitää palvelimia ja tietokantaa, tallentaa ja toimittaa valokuvia sekä huolehtii automaattisesta kuva-analyysistä, lokeista, sähköposteista ja tämän verkkosivuston ylläpidosta.
+- Amazon Web Services EMEA SARL ylläpitää palvelimia ja tietokantaa, tallentaa ja toimittaa valokuvia ja äänivastauksia sekä huolehtii automaattisesta kuva-analyysistä, äänivastausten muuntamisesta tekstiksi (Amazon Transcribe), lokeista, sähköposteista ja tämän verkkosivuston ylläpidosta.
 - Functional Software, Inc. (Sentry) käsittelee virheraportteja.
 - 650 Industries, Inc. (Expo) toimittaa sovelluspäivityksiä ja ilmoituksia.
 
@@ -72,13 +74,13 @@ Seuraavat tahot saavat henkilötietoja itsenäisinä rekisterinpitäjinä.
 - Telia Finland Oyj ja käyttämäsi tunnistusvälineen tarjoaja saavat tietoja tunnistautumistasi varten.
 - Apple ja Google saavat tietoja sovelluksen jakelua ja laitteellesi toimitettavia ilmoituksia varten.
 
-Muut käyttäjät näkevät profiilisi, ikäsi, valokuvasi ja niistä tuotetut kuvaukset, alueesi nimen, summittaisen etäisyytesi heistä sekä heille lähettämäsi viestit ja yhteystiedot.
+Muut käyttäjät näkevät profiilisi, ikäsi, valokuvasi ja niistä tuotetut kuvaukset, alueesi nimen, summittaisen etäisyytesi heistä sekä heille lähettämäsi viestit ja yhteystiedot. He voivat kuunnella äänivastauksesi, kun se on hyväksytty.
 
 Henkilötietoja luovutetaan poliisille tai muulle viranomaiselle lain niin edellyttäessä.
 
 ## 5. Siirrot Euroopan unionin ja Euroopan talousalueen ulkopuolelle
 
-Yhdistyksen palvelimet, tietokanta ja valokuvien tallennustila sijaitsevat Saksassa. Myös virheraportit säilytetään Saksassa. Henkilötietoja siirretään Euroopan unionin ja Euroopan talousalueen ulkopuolelle seuraavasti.
+Yhdistyksen palvelimet, tietokanta sekä valokuvien ja äänivastausten tallennustila sijaitsevat Saksassa. Äänivastaukset muunnetaan tekstiksi Saksassa, ja myös virheraportit säilytetään siellä. Henkilötietoja siirretään Euroopan unionin ja Euroopan talousalueen ulkopuolelle seuraavasti.
 
 - Sovelluspäivitykset ja ilmoitukset toimitetaan 650 Industries, Inc:n, Applen ja Googlen Yhdysvalloissa sijaitsevien palvelujen kautta.
 - Laitteesi ja Kumpa-sovelluksen välinen liikenne kulkee Amazon Web Servicesin sisällönjakeluverkon lähimmän solmupisteen kautta. Jos olet Euroopan talousalueen ulkopuolella, myös solmupiste sijaitsee sen ulkopuolella.
@@ -89,11 +91,11 @@ Siirrot perustuvat Euroopan komission päätökseen tietosuojan riittävyydestä
 
 | Tiedot | Säilytysaika |
 |---|---|
-| Ennen tunnistautumista antamasi vastaukset ja valokuvat, jotka tallennetaan laitteellesi ja joita ei lähetetä yhdistykselle | Kunnes tunnistaudut ja ne siirretään tilillesi tai kunnes aloitat alusta. Jos et anna uusia vastauksia 30 päivään, sovellus poistaa ne, kun seuraavan kerran avaat sen |
-| Tili, profiili, toiveet, valokuvat ja niiden tarkastustulokset, tallennetut yhteystiedot, tilille lisäämäsi sähköpostiosoite, suostumukset, merkinnät, kutsut, palaute sekä päättyneet varoitukset ja rajoitukset | Kunnes poistat tilisi tai poistat tiedot itse sitä ennen |
+| Ennen tunnistautumista antamasi vastaukset, valokuvat ja äänivastaus, jotka tallennetaan laitteellesi ja joita ei lähetetä yhdistykselle | Kunnes tunnistaudut ja ne siirretään tilillesi tai kunnes aloitat alusta. Jos et anna uusia vastauksia 30 päivään, sovellus poistaa ne, kun seuraavan kerran avaat sen |
+| Tili, profiili, toiveet, valokuvat, äänivastaus ja niiden tarkastustulokset, tallennetut yhteystiedot, tilille lisäämäsi sähköpostiosoite, suostumukset, merkinnät, kutsut, palaute sekä päättyneet varoitukset ja rajoitukset | Kunnes poistat tilisi tai poistat tiedot itse sitä ennen |
 | Viestit | Kunnes keskustelun molempien osapuolten tilit on poistettu |
 | Tiedot sinulle esitellyistä käyttäjistä ja heitä koskevista päätöksistäsi | 1 vuosi |
-| Tiedot laitteellesi toimitetuista valokuvista | 1 vuosi |
+| Tiedot laitteellesi toimitetuista valokuvista ja äänivastauksista | 1 vuosi |
 | Tiedot sinulle näytetyistä profiileista | Kunnes tilisi tai näytetty valokuva poistetaan |
 | Ilmoitukset sekä jäljennökset ilmoitetuista viesteistä ja valokuvista | 1 vuosi ilmoituksesta, myös silloin, kun jommankumman osapuolen tili on poistettu |
 | Tiedot automaattisesti hylätyistä valokuvista | 1 vuosi |
