@@ -3,8 +3,8 @@ title: Käyttöehdot
 description: Kuutti ry:n ja Kumpa-sovelluksen käyttäjän välinen sopimus.
 order: 2
 status: in_force
-consent_version: "2026-11-1"
-dated: 2026-11-16
+consent_version: "2026-12-1"
+dated: 2026-12-29
 binding: false
 machine: true
 ---
@@ -27,23 +27,26 @@ Sinun on
 
 - annettava itsestäsi totuudenmukaisia tietoja
 - ladattava vain valokuvia, joissa itse esiinnyt ja joiden käyttöön sinulla on oikeus
+- äänitettävä vain omaa ääntäsi
 - käytettävä palvelua ainoastaan sovelluksen kautta. Automaattisten menetelmien käyttö ja käyttö kaupallisiin tarkoituksiin on kielletty.
 
 Et saa
 
 - uhkailla, häiritä tai painostaa ketään etkä pyytää keneltäkään rahaa
 - lisätä profiiliisi osoitetta, puhelinnumeroa tai toisen palvelun käyttäjätunnusta
-- kopioida, tallentaa tai välittää toisen käyttäjän valokuvia tai profiilia kuvakaappauksella tai millään muullakaan tavalla
+- kopioida, tallentaa tai välittää toisen käyttäjän valokuvia, äänityksiä tai profiilia kuvakaappauksella tai millään muullakaan tavalla
 - pyrkiä yhteyteen alle 18-vuotiaan kanssa
 - julkaista tai lähettää lainvastaista tai toisen oikeuksia loukkaavaa sisältöä.
 
 ## 5. Oma sisältösi
 
-Säilytät oikeudet sovellukseen lisäämiisi teksteihin ja valokuviin. Annat yhdistykselle oikeuden tallentaa niitä ja näyttää niitä muille käyttäjille yksinomaan palvelun tarjoamiseksi ja vain niin kauan kuin sisältö on sovelluksessa.
+Säilytät oikeudet sovellukseen lisäämiisi teksteihin, valokuviin ja äänityksiin. Annat yhdistykselle oikeuden tallentaa niitä sekä näyttää ja toistaa niitä muille käyttäjille yksinomaan palvelun tarjoamiseksi ja vain niin kauan kuin sisältö on sovelluksessa.
 
 ## 6. Moderointi
 
 Valokuvat tarkastetaan automaattisesti ennen kuin ne näytetään muille käyttäjille ja kun niitä lähetetään keskustelussa. Profiilikuvan voi hylätä automaattinen tarkastus tai moderaattori. Näet hylkäyksen syyn. Voit pyytää moderaattoria arvioimaan automaattisen hylkäyksen uudelleen, paitsi jos tarkastus on tunnistanut alastomuutta erittäin suurella varmuudella. Keskustelussa lähetettyä valokuvaa ei toimiteta vastaanottajalle, jos tarkastus hylkää sen.
+
+Profiiliin lisätty äänitys tarkastetaan automaattisesti, ennen kuin muut käyttäjät voivat kuunnella sen. Jos tarkastus ei hyväksy äänitystä, moderaattori päättää asiasta. Näet hylkäyksen syyn.
 
 Automaattiset säännöt voivat ilman erillistä ilmoitusta rajoittaa sitä, mitä muut käyttäjät näkevät tilistä, kunnes moderaattori on tarkastanut sen.
 

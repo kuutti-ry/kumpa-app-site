@@ -3,8 +3,8 @@ title: Dataskyddsbeskrivning
 description: Hur Kuutti ry behandlar personuppgifter i appen Kumpa och på den här webbplatsen.
 order: 3
 status: in_force
-consent_version: "2026-12-2"
-dated: 2026-12-28
+consent_version: "2026-12-3"
+dated: 2026-12-29
 binding: false
 machine: true
 ---
@@ -17,9 +17,9 @@ Personuppgiftsansvarig är Kuutti ry (FO-nummer 3659478-7), Tontunmäentie 22 E,
 
 **Från identifieringstjänsten.** När du identifierar dig skickar Telia Finland Oyj:s förmedlingstjänst för identifiering din personbeteckning, ditt namn och ditt födelsedatum till föreningen, samt tidpunkten, metoden, tillitsnivån och referensidentifierarna för identifieringen. Föreningen lagrar en identifierare som har beräknats utifrån personbeteckningen med en hemlig nyckel och från vilken beteckningen inte kan återställas utan den nyckeln; ditt födelseår och din födelsemånad; samt tidpunkten, metoden, tillitsnivån och referensidentifierarna för din senaste identifiering. Den lagrar inte personbeteckningen, namnet eller födelsedatumet.
 
-**Från dig.** Ditt kön; din bostadsort, som ett postnummerområde eller en kommun; vem du söker, de åldrar du söker och dina övriga preferenser; ditt visningsnamn samt texterna och svaren i din profil, som kan omfatta de politiska partier som du skulle kunna rösta på och din religion; dina bilder och deras bildtexter; de meddelanden och bilder som du skickar; kontaktuppgifter som du sparar för att dela dem; din e-postadress, om du uppger en; samt de anmälningar och den respons som du skickar.
+**Från dig.** Ditt kön; din bostadsort, som ett postnummerområde eller en kommun; vem du söker, de åldrar du söker och dina övriga preferenser; ditt visningsnamn samt texterna och svaren i din profil, som kan omfatta de politiska partier som du skulle kunna rösta på och din religion; dina bilder och deras bildtexter; ditt röstsvar, en inspelning på högst 30 sekunder, om du gör en; de meddelanden och bilder som du skickar; kontaktuppgifter som du sparar för att dela dem; din e-postadress, om du uppger en; samt de anmälningar och den respons som du skickar.
 
-**Från din användning av Kumpa.** De användare som visas för dig och dina beslut om dem; dina matchningar; de markeringar som du sätter på andra användare; inbjudningar och belöningarna för dem; uppgifter om de profiler som har visats för dig och om de bilder som har levererats till din enhet; dina sessioner och enheter, inklusive en aviseringstoken och, på en iPhone, en nyckel som identifierar installationen av appen; dina samtycken och inställningar; resultatet av den automatiska kontrollen av dina bilder och en beskrivning av varje bild som har skapats utifrån resultatet; anmälningar om dig, blockeringar, varningar och begränsningar; poster i serverloggen; felrapporter; samt din nätverksadress.
+**Från din användning av Kumpa.** De användare som visas för dig och dina beslut om dem; dina matchningar; de markeringar som du sätter på andra användare; inbjudningar och belöningarna för dem; uppgifter om de profiler som har visats för dig och om de bilder och röstsvar som har levererats till din enhet; dina sessioner och enheter, inklusive en aviseringstoken och, på en iPhone, en nyckel som identifierar installationen av appen; dina samtycken och inställningar; resultatet av den automatiska kontrollen av dina bilder och en beskrivning av varje bild som har skapats utifrån resultatet; resultatet av den automatiska kontrollen av ditt röstsvar; anmälningar om dig, blockeringar, varningar och begränsningar; poster i serverloggen; felrapporter; samt din nätverksadress.
 
 **Från e-posttjänsten.** Amazon Web Services (AWS) rapporterar leveransfel och klagomål. Rapporterna kan innehålla mottagarens adress och uppgifter ur meddelandets rubrikfält. Endast typen av händelse och ett digitalt fingeravtryck av adressen (ett hashvärde) förs till den krypterade kön.
 
@@ -34,7 +34,7 @@ För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, di
 | Att tillhandahålla tjänsten: kontot och profilen, att visa användare för varandra, konversationer och aviseringar | Fullgörande av avtalet mellan dig och föreningen (artikel 6.1 b i den allmänna dataskyddsförordningen) |
 | Att använda vem du söker för matchning och för statistik som visas i Kumpa och där ingen person kan identifieras; att visa partierna och religionen i din profil | Ditt uttryckliga samtycke (artiklarna 6.1 a och 9.2 a) |
 | Att säkerställa att varje användare är en enda vuxen person; att verkställa tidsbegränsade och permanenta avstängningar samt väntetiden efter borttagning | Berättigat intresse (artikel 6.1 f): en tjänst där varje konto tillhör en identifierad vuxen person |
-| Att förebygga missbruk och moderera innehåll: kontrollen av bilder, anmälningar, begränsningar av användningen, loggar och felrapporter | Berättigat intresse: användarnas och tjänstens säkerhet |
+| Att förebygga missbruk och moderera innehåll: kontrollen av bilder och röstsvar, anmälningar, begränsningar av användningen, loggar och felrapporter | Berättigat intresse: användarnas och tjänstens säkerhet |
 | Statistik om användningen av tjänsten | Berättigat intresse: att upprätthålla och utveckla tjänsten |
 | Meddelanden om tjänsten, i Kumpa, som avisering och per e-post | Berättigat intresse: att informera användarna om tjänsten |
 | Att skicka en frivillig påminnelse per e-post efter en tids inaktivitet | Ditt samtycke (artikel 6.1 a) |
@@ -57,13 +57,15 @@ Efter ett permanent leveransfel eller ett klagomål stoppar Kumpa all e-post til
 
 **Automatiserade beslut.** En profilbild avvisas automatiskt om en automatisk bildanalys med hög säkerhet hittar nakenhet, våld eller annat förbjudet innehåll i den, inget ansikte eller fler än ett ansikte. I osäkra fall avgör en moderator, och en bild som har väntat 14 dagar på det beslutet avvisas. Du får se orsaken till ett avvisande och kan be en moderator att granska ett automatiskt avvisande, utom när nakenhet har hittats med mycket hög säkerhet. En bild som skickas i en konversation levereras inte om analysen med hög säkerhet hittar förbjudet innehåll i den.
 
+Ett röstsvar omvandlas automatiskt till text för kontrollen. Det godkänns utan att någon lyssnar på det endast om talet känns igen tillräckligt tydligt och texten inte innehåller kontaktuppgifter eller ord som tyder på förbjudet innehåll. Annars lyssnar en moderator på svaret och avgör, och ett röstsvar som har väntat 14 dagar på det beslutet avvisas. Du får se orsaken till ett avvisande och kan spela in ett nytt svar. Texten lagras inte.
+
 Vad andra användare ser av ett konto begränsas automatiskt, utan förvarning till kontots användare, om flera användare anmäler kontot inom en kort tid, eller om kontot skickar meddelanden eller begär bilder eller profiler i en takt som tyder på missbruk. Begränsningen gäller tills en moderator har granskat kontot.
 
 ## 4. Mottagare
 
 Följande behandlar personuppgifter för föreningens räkning:
 
-- Amazon Web Services EMEA SARL: servrarna, databasen, lagringen och leveransen av bilder, den automatiska bildanalysen, loggar, e-post samt driften av den här webbplatsen;
+- Amazon Web Services EMEA SARL: servrarna, databasen, lagringen och leveransen av bilder och röstsvar, den automatiska bildanalysen, omvandlingen av röstsvar till text (Amazon Transcribe), loggar, e-post samt driften av den här webbplatsen;
 - Functional Software, Inc. (Sentry): felrapporter;
 - 650 Industries, Inc. (Expo): leveransen av appuppdateringar och aviseringar.
 
@@ -72,13 +74,13 @@ Följande tar emot personuppgifter som egna personuppgiftsansvariga:
 - Telia Finland Oyj och leverantören av det identifieringsverktyg som du använder, för din identifiering;
 - Apple och Google, för distributionen av appen och leveransen av aviseringar till din enhet.
 
-Andra användare ser din profil, din ålder, dina bilder och de beskrivningar som har skapats utifrån dem, namnet på ditt område, ditt ungefärliga avstånd från dem samt de meddelanden och kontaktuppgifter som du skickar till dem.
+Andra användare ser din profil, din ålder, dina bilder och de beskrivningar som har skapats utifrån dem, namnet på ditt område, ditt ungefärliga avstånd från dem samt de meddelanden och kontaktuppgifter som du skickar till dem. De kan lyssna på ditt röstsvar när det har godkänts.
 
 Personuppgifter lämnas ut till polisen eller till någon annan myndighet när lagen kräver det.
 
 ## 5. Överföringar utanför Europeiska unionen och Europeiska ekonomiska samarbetsområdet
 
-Föreningens servrar, databas och bildlagring finns i Tyskland, och felrapporter lagras i Tyskland. Personuppgifter överförs utanför Europeiska unionen och Europeiska ekonomiska samarbetsområdet enligt följande:
+Föreningens servrar, databas och lagring av bilder och röstsvar finns i Tyskland. Röstsvar omvandlas till text i Tyskland, och felrapporter lagras i Tyskland. Personuppgifter överförs utanför Europeiska unionen och Europeiska ekonomiska samarbetsområdet enligt följande:
 
 - appuppdateringar och aviseringar levereras via tjänster som tillhandahålls av 650 Industries, Inc., Apple och Google i USA;
 - trafiken mellan din enhet och Kumpa går via Amazon Web Services nätverk för innehållsleverans, vid den nod som ligger närmast dig, och den noden ligger utanför Europeiska ekonomiska samarbetsområdet om du befinner dig utanför det.
@@ -89,11 +91,11 @@ Föreningens servrar, databas och bildlagring finns i Tyskland, och felrapporter
 
 | Uppgifter | Lagringstid |
 |---|---|
-| Svar och bilder som du lämnar innan du identifierar dig, lagrade på din enhet och inte skickade till föreningen | Tills du identifierar dig och de flyttas till ditt konto, eller tills du börjar om. Om du inte lämnar något nytt svar på 30 dagar raderar Kumpa dem nästa gång du öppnar appen |
-| Konto, profil, preferenser, bilder och resultaten av deras kontroll, sparade kontaktuppgifter, e-postadressen på kontot, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
+| Svar, bilder och det röstsvar som du lämnar innan du identifierar dig, lagrade på din enhet och inte skickade till föreningen | Tills du identifierar dig och de flyttas till ditt konto, eller tills du börjar om. Om du inte lämnar något nytt svar på 30 dagar raderar Kumpa dem nästa gång du öppnar appen |
+| Konto, profil, preferenser, bilder, röstsvar och resultaten av kontrollen av dem, sparade kontaktuppgifter, e-postadressen på kontot, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
 | Meddelanden | Tills båda deltagarnas konton har tagits bort |
 | Uppgifter om de användare som har visats för dig och om dina beslut om dem | 1 år |
-| Uppgifter om de bilder som har levererats till din enhet | 1 år |
+| Uppgifter om de bilder och röstsvar som har levererats till din enhet | 1 år |
 | Uppgifter om de profiler som har visats för dig | Tills ditt konto eller den visade bilden tas bort |
 | Anmälningar, med en kopia av de anmälda meddelandena och bilderna | 1 år från anmälan, även efter att något av kontona har tagits bort |
 | Uppgifter om automatiskt avvisade bilder | 1 år |
