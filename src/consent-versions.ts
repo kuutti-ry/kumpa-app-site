@@ -24,7 +24,11 @@ import type { Pinned } from "./lib/consent.ts";
  * (docs/decisions.md, 31; kuutti-ry/kumpa-app#208).
  */
 export const PINNED: Pinned = {
-  terms: { "2026-09-draft-1": "65b7fa7d00ed9290", "2026-11-1": "13f1db8e5c4d2762" },
+  terms: {
+    "2026-09-draft-1": "65b7fa7d00ed9290",
+    "2026-11-1": "13f1db8e5c4d2762",
+    "2026-12-1": "920494be6ddaa3a7",
+  },
   privacy: {
     "2026-09-draft-1": "422ac16a1df3d859",
     "2026-10-draft-2": "9231ba2d5b6e0f69",
@@ -33,6 +37,7 @@ export const PINNED: Pinned = {
     "2026-11-2": "c7647047e8a2542b",
     "2026-12-1": "6d04b16295528429",
     "2026-12-2": "10015678cdcb26e1",
+    "2026-12-3": "9d75bfaedd19625b",
   },
   special_category: {
     "2026-10-draft-2": "bb0b1aa5f3054f7e",

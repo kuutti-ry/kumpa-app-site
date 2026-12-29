@@ -3,8 +3,8 @@ title: Användarvillkor
 description: Avtalet mellan Kuutti ry och den som använder appen Kumpa.
 order: 2
 status: in_force
-consent_version: "2026-11-1"
-dated: 2026-11-16
+consent_version: "2026-12-1"
+dated: 2026-12-29
 binding: false
 machine: true
 ---
@@ -27,23 +27,26 @@ Du ska:
 
 - lämna sanningsenliga uppgifter om dig själv;
 - ladda upp endast bilder som föreställer dig och som du har rätt att använda;
+- spela in endast din egen röst;
 - använda Kumpa endast via appen, inte med automatiserade metoder och inte i kommersiellt syfte.
 
 Du får inte:
 
 - hota, trakassera eller utöva påtryckningar på någon, eller be någon om pengar;
 - skriva en adress, ett telefonnummer eller ett användarnamn i en annan tjänst i din profil;
-- kopiera, spara eller vidarebefordra en annan användares bilder eller profil, genom skärmdump eller på något annat sätt;
+- kopiera, spara eller vidarebefordra en annan användares bilder, inspelningar eller profil, genom skärmdump eller på något annat sätt;
 - söka kontakt med någon som är under 18 år;
 - publicera eller skicka innehåll som är olagligt eller som kränker någon annans rättigheter.
 
 ## 5. Ditt innehåll
 
-Du behåller rättigheterna till de texter och bilder som du lägger in i Kumpa. Du ger föreningen rätt att lagra dem och att visa dem för andra användare, enbart för att tillhandahålla tjänsten och så länge de finns i Kumpa.
+Du behåller rättigheterna till de texter, bilder och inspelningar som du lägger in i Kumpa. Du ger föreningen rätt att lagra dem och att visa eller spela upp dem för andra användare, enbart för att tillhandahålla tjänsten och så länge de finns i Kumpa.
 
 ## 6. Moderering
 
 Bilder kontrolleras automatiskt innan de visas för andra användare och när de skickas i en konversation. En profilbild kan avvisas automatiskt eller av en moderator, och du får se orsaken. Du kan be en moderator att granska ett automatiskt avvisande, utom när nakenhet har identifierats med mycket hög säkerhet. En bild som skickas i en konversation levereras inte om kontrollen avvisar den.
+
+En inspelning i en profil kontrolleras automatiskt innan andra användare kan lyssna på den. Om kontrollen inte godkänner den avgör en moderator, och du får se orsaken till ett avvisande.
 
 Automatiska regler kan utan förvarning begränsa vad andra användare ser av ett konto tills en moderator har granskat det.
 

@@ -3,8 +3,8 @@ title: Terms of use
 description: The agreement between Kuutti ry and a person who uses the Kumpa app.
 order: 2
 status: in_force
-consent_version: "2026-11-1"
-dated: 2026-11-16
+consent_version: "2026-12-1"
+dated: 2026-12-29
 binding: true
 ---
 
@@ -26,23 +26,26 @@ You must:
 
 - give true information about yourself;
 - upload only photos that show you and that you have the right to use;
+- record only your own voice;
 - use Kumpa only through the app, not by automated means and not for a commercial purpose.
 
 You must not:
 
 - threaten, harass or pressure anyone, or ask anyone for money;
 - put an address, a telephone number or a user name of another service in your profile;
-- copy, store or pass on another user's photos or profile, by screenshot or by any other means;
+- copy, store or pass on another user's photos, recordings or profile, by screenshot or by any other means;
 - seek contact with anyone under 18;
 - publish or send content that is unlawful or infringes another person's rights.
 
 ## 5. Your content
 
-You keep the rights to the texts and photos you put in Kumpa. You grant the association the right to store them and to show them to other users, solely to provide the service and for as long as they are in Kumpa.
+You keep the rights to the texts, photos and recordings you put in Kumpa. You grant the association the right to store them and to show or play them to other users, solely to provide the service and for as long as they are in Kumpa.
 
 ## 6. Moderation
 
 Photos are checked by automated means before they are shown to other users and when they are sent in a conversation. A profile photo can be rejected automatically or by a moderator, and you are shown the reason. You can ask a moderator to review an automatic rejection, except where nudity has been identified with very high confidence. A photo sent in a conversation is not delivered if the check rejects it.
+
+A recording on a profile is checked by automated means before other users can listen to it. If the check does not approve it, a moderator decides, and you are shown the reason for a rejection.
 
 Automated rules can limit, without notice, what other users see of an account until a moderator has reviewed it.
 
