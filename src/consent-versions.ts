@@ -14,9 +14,14 @@ import type { Pinned } from "./lib/consent.ts";
  * version, and a new version asks everybody again in the app, so a typo fix is
  * a new version too, or no change. A row is added at the end and never
  * changed or removed (`pnpm check:pinned`, against main's), and every row's
- * version keeps its anchor on its page (`pnpm check:site`). The app follows: its CI holds its CONSENT_VERSIONS to the newest
- * rows through /legal/versions.json, and the site's CI lets the app be at an
- * earlier row only while it follows (scripts/check-app-versions.ts).
+ * version keeps its anchor on its page (`pnpm check:site`).
+ *
+ * A new row of the terms or the privacy policy asks everybody again within
+ * minutes of its deploy, with no change of the app: its API reads
+ * /legal/versions.json (docs/decisions.md, 70). The sensitive answers' wording
+ * is in the app, which follows: its CI holds its version to the newest row
+ * here, and the site's CI lets the app be at an earlier row only while it
+ * follows (scripts/check-app-versions.ts).
  *
  * The first rows are the app's versions of 17/10/2026, when the pin began.
  * The research opt-in's one row, a draft that only the association's testers

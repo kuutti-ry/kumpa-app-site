@@ -22,7 +22,7 @@ pnpm dev          # http://127.0.0.1:4321
 | `pnpm lint` | Biome, then what the content must hold (`scripts/check-content.ts`) |
 | `pnpm test` | the tests of the site's own code |
 | `pnpm check:site` | checks static output, language markup, local assets, links, version anchors and sitemap |
-| `pnpm check:app-versions` | the app's consent versions on `main`, read from GitHub, against the site's (`scripts/check-app-versions.ts`; `-- --app <file>` reads a local one) |
+| `pnpm check:app-versions` | the version of the sensitive answers' wording in the app on `main`, read from GitHub, against the site's (`scripts/check-app-versions.ts`; `-- --app <file>` reads a local one) |
 | `pnpm check:pinned -- --base origin/main` | every row of the base's `src/consent-versions.ts` is still there, unchanged, in its place (`scripts/check-pinned.ts`) |
 | `pnpm format` | Biome writes |
 

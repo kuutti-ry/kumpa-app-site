@@ -5,9 +5,10 @@
  *
  * Reads the app's generated CONSENT_VERSIONS on main from GitHub, or from a
  * file with `--app <path>` (an app branch not merged yet, or a fixture), and
- * holds it to src/consent-versions.ts: each kind at the site's newest row, or
- * at an earlier one while the app's pull request follows a new text. Fails on
- * a version the site never published and on a kind either side lacks.
+ * holds it to src/consent-versions.ts: each kind whose wording the app carries
+ * (KINDS_IN_THE_APP) at the site's newest row, or at an earlier one while the
+ * app's pull request follows a new text. Fails on a version the site never
+ * published and on a kind either side lacks.
  */
 import { readFileSync } from "node:fs";
 import { parseArgs } from "node:util";
