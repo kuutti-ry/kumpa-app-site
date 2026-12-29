@@ -658,3 +658,13 @@ The maintainer's word of 29/12/2026: do this change (kuutti-ry/kumpa-app#911). I
 - **How.** The terms' and the privacy policy's pages name their earlier versions in `data-earlier`, the sensitive answers' among the privacy policy's. `public/language.js` leads a link that names one of them to the same anchor on `/legal/earlier/`, in place of the page in the browser's history, so Back does not come round to it. Any other name stays where it was, as before.
 - **What it looks like.** As a link straight to the earlier page always has: the version that counted is open, under the Finnish page's headings, and the language chosen in the tab is kept for the rest of the site. Without scripts the link lands at the top of the text in force, as before.
 - **Held by** `scripts/language.test.ts`, which runs the script, and `pnpm check:site`, which wants every version but the newest named on its text's page. No text, version or `versions.json` changes.
+
+## 69. Photos and the voice answer, in plain words (2026-12-29)
+
+The maintainer's word of 29/12/2026: `/app/how-it-works/` says who checks a photo, and who listens to a voice answer, which comes to the app the same day (kuutti-ry/kumpa-app#910).
+
+- **What is new.** Two questions, so the page has eleven. The answer on deleting an account names the voice answer.
+- **What was wrong.** The page said that moderators see photos as other users do. They also see the ones waiting for a decision and the ones their owner has hidden, so it says so now.
+- **Checked against** the app's ADR-006 (the photo check, §8 on hidden photos), ADR-031 §10 (a photo in a conversation) and ADR-086 (the voice answer), and its `docs/flows/photos.md` and `docs/flows/voice.md`.
+- **The order.** The privacy policy has to name voice recordings and the speech recognition before this page does, since the page explains the policy.
+- **Machine-written.** The Finnish and the Swedish are an agent's words (rule 4).
