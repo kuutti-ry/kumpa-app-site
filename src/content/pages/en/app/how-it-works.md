@@ -19,7 +19,19 @@ The fingerprint can’t be turned back into your identity code without the key, 
 
 No. Kumpa doesn’t have your name, your identity code or your date of birth. It has what you put into the app, and your age.
 
-Moderators see your profile and photos as other users do, and each time one opens your page it is logged.
+Moderators can see your profile and all your photos, including the ones you have hidden, and each time one opens your page it is logged.
+
+## Who checks my photos?
+
+Every profile photo is checked automatically before anyone else sees it. Amazon’s image recognition looks for things like nudity and violence, and checks that the photo shows exactly one face. If it isn’t sure, a moderator looks at the photo. If the automatic check rejects a photo, you see why, and you can usually ask a moderator to look again. The check can’t tell whether the person in the photo is you. It also makes a short description of the photo for people who can’t see it.
+
+A photo you send in a conversation is checked automatically too, but moderators see it only if the conversation is reported.
+
+Kumpa doesn’t keep the original file, only copies without the location and camera details.
+
+## Who listens to my voice answer?
+
+Others can hear your voice answer only once it has been approved. Amazon’s speech recognition turns it into text, and Kumpa checks the text for things like contact details and threats. If the check isn’t sure, a moderator listens and decides. The text is never saved. The recording stays until you remove it or delete your account.
 
 ## Can Kumpa read my messages?
 
@@ -31,7 +43,7 @@ Yes, if the law gives them the right to. Kumpa doesn’t have your name, but it 
 
 ## What stays when I delete my account?
 
-Your profile, photos and preferences are removed. Messages stay until the other person deletes their account too, and reports stay for one year. The fingerprint of your identity code stays, so that bans and blocks keep working and so that Kumpa can make you wait 30 days before opening a new account. [Delete your account](/delete-account/) has the details.
+Your profile, photos, voice answer and preferences are removed. Messages stay until the other person deletes their account too, and reports stay for one year. The fingerprint of your identity code stays, so that bans and blocks keep working and so that Kumpa can make you wait 30 days before opening a new account. [Delete your account](/delete-account/) has the details.
 
 ## What happens if I break the rules?
 

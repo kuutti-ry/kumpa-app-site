@@ -20,7 +20,19 @@ Tunnisteesta ei voi palauttaa henkilötunnustasi ilman avainta, ja avainta säil
 
 Ei. Kumpa ei säilytä nimeäsi, henkilötunnustasi eikä syntymäaikaasi. Se tietää sen, mitä itse kerrot sovelluksessa, ja ikäsi.
 
-Moderaattorit näkevät profiilisi ja kuvasi samalla tavalla kuin muut käyttäjät, ja jokainen kerta, kun moderaattori avaa sivusi, kirjataan lokiin.
+Moderaattorit voivat nähdä profiilisi ja kaikki kuvasi, myös piilottamasi, ja jokainen kerta, kun moderaattori avaa sivusi, kirjataan lokiin.
+
+## Kuka tarkistaa kuvani?
+
+Jokainen profiilikuva tarkistetaan automaattisesti, ennen kuin kukaan muu näkee sen. Amazonin kuvantunnistus etsii kuvasta esimerkiksi alastomuutta ja väkivaltaa ja tarkistaa, että siinä näkyvät yhdet kasvot. Jos tulos on epävarma, moderaattori katsoo kuvan. Jos automaattinen tarkistus hylkää kuvan, näet syyn ja voit yleensä pyytää moderaattoria katsomaan kuvan uudelleen. Tarkistus ei pysty kertomaan, oletko kuvassa sinä. Se tekee kuvasta myös lyhyen kuvauksen niille, jotka eivät näe kuvaa.
+
+Myös keskustelussa lähettämäsi kuva tarkistetaan automaattisesti, mutta moderaattorit näkevät sen vain, jos keskustelusta tehdään ilmoitus.
+
+Kumpa ei säilytä alkuperäistä tiedostoa, vain kopioita, joissa ei ole sijainti- eikä kameratietoja.
+
+## Kuka kuuntelee äänivastaukseni?
+
+Muut voivat kuunnella äänivastauksesi vasta, kun se on hyväksytty. Amazonin puheentunnistus muuttaa sen tekstiksi, ja Kumpa tarkistaa, onko tekstissä esimerkiksi yhteystietoja tai uhkauksia. Jos tulos on epävarma, moderaattori kuuntelee äänivastauksen ja päättää asiasta. Tekstiä ei tallenneta. Äänivastaus säilyy, kunnes poistat sen tai tilisi.
 
 ## Voiko Kumpa lukea viestini?
 
@@ -32,7 +44,7 @@ Voi, jos laki antaa siihen oikeuden. Kumpa ei tiedä nimeäsi, mutta se säilytt
 
 ## Mitä jää jäljelle, kun poistan tilini?
 
-Profiilisi, kuvasi ja hakutoiveesi poistetaan. Viestit säilyvät, kunnes myös toinen keskustelija on poistanut tilinsä, ja ilmoitukset säilyvät vuoden. Tunniste säilyy, jotta porttikiellot ja estot pysyvät voimassa ja jotta uuden tilin voi avata vasta 30 päivän kuluttua. Tarkemmat tiedot ovat sivulla [Tilin poistaminen](/delete-account/).
+Profiilisi, kuvasi, äänivastauksesi ja hakutoiveesi poistetaan. Viestit säilyvät, kunnes myös toinen keskustelija on poistanut tilinsä, ja ilmoitukset säilyvät vuoden. Tunniste säilyy, jotta porttikiellot ja estot pysyvät voimassa ja jotta uuden tilin voi avata vasta 30 päivän kuluttua. Tarkemmat tiedot ovat sivulla [Tilin poistaminen](/delete-account/).
 
 ## Mitä tapahtuu, jos rikon sääntöjä?
 
