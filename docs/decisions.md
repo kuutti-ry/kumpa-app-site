@@ -668,3 +668,13 @@ The maintainer's word of 29/12/2026: `/app/how-it-works/` says who checks a phot
 - **Checked against** the app's ADR-006 (the photo check, §8 on hidden photos), ADR-031 §10 (a photo in a conversation) and ADR-086 (the voice answer), and its `docs/flows/photos.md` and `docs/flows/voice.md`.
 - **The order.** The privacy policy has to name voice recordings and the speech recognition before this page does, since the page explains the policy.
 - **Machine-written.** The Finnish and the Swedish are an agent's words (rule 4).
+
+## 70. A new version of the terms or the privacy policy needs no change of the app (2026-12-29)
+
+The maintainer's word of 29/12/2026 (kuutti-ry/kumpa-app#911). It sets aside, for these two texts, 14's "The two repositories agree through one file" and "The site leads". For the sensitive answers both stand.
+
+- **What was wrong.** The app carried the version of each text. After a new one, an app that had not been updated could not agree to it, and the person was locked out with nothing to press.
+- **How it is now.** The app links to the newest text here. Its API reads `/legal/versions.json` every few minutes, keeps the last versions it read, and writes the version into each agreement. When the version changes, everybody is asked to agree once more, in the app they have.
+- **So the merge is the moment.** A new version of the terms or the privacy policy asks everybody again within minutes of its deploy. No pull request of the app's stands in between any more.
+- **The site's check.** `pnpm check:app-versions` holds only the sensitive answers' version, the one wording the app still carries (`KINDS_IN_THE_APP` in `src/lib/consent.ts`). It passes with the app as it is today and after the app's change, so this one goes first.
+- **What stays.** The versions, their rows and fingerprints, the kept earlier texts and their anchors, and `versions.json` itself. No text and no version changes.

@@ -72,8 +72,8 @@ jobs:
       # every page, and /legal/versions.json leads to every version it names.
       - run: pnpm check:site
       # The mirror of the app's check of /legal/versions.json
-      # (kuutti-ry/kumpa-app#208): the app's CONSENT_VERSIONS on main, read
-      # from GitHub without a token, is at the site's newest versions, or at an
+      # (kuutti-ry/kumpa-app#208): the sensitive answers' version in the app on
+      # main, read from GitHub without a token, is the site's newest, or an
       # earlier one while the app follows a new text.
       - run: pnpm check:app-versions
 

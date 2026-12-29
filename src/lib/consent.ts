@@ -2,11 +2,12 @@ import { createHash } from "node:crypto";
 import { DEFAULT_LOCALE, pathOf, TEXT_LANGUAGES, type TextLanguage } from "../i18n/locales.ts";
 
 /**
- * One version per kind, two renderings (kuutti-ry/kumpa-app#208): the app
- * shows a summary of each text a person agrees to and records its version;
- * the site holds the full text under the same version. Each repository pins
- * its own text to the version by a fingerprint, and the two agree through
- * /legal/versions.json, which the build writes from this module.
+ * The texts a person agrees to in the app, one version per kind
+ * (kuutti-ry/kumpa-app#208, #911). The terms and the privacy policy are the
+ * site's alone: the app links to them, and its API reads the version of each
+ * from /legal/versions.json, which the build writes from this module, and
+ * records it with the agreement. The sensitive answers' wording is in the app
+ * as well, so each repository pins it to the version by a fingerprint.
  *
  * Nothing here reads the content layer, so that the scripts and the tests
  * run it under plain Node.
@@ -15,6 +16,13 @@ import { DEFAULT_LOCALE, pathOf, TEXT_LANGUAGES, type TextLanguage } from "../i1
 /** The kinds of consent the app records, by the app's names (CONSENT_VERSIONS there). */
 export const CONSENT_KINDS = ["terms", "privacy", "special_category"] as const;
 export type ConsentKind = (typeof CONSENT_KINDS)[number];
+
+/**
+ * The kinds whose wording the app carries itself, with its version
+ * (docs/decisions.md, 70): the person reads the sensitive answers' consent in
+ * the app, where the terms and the privacy policy are links to the site.
+ */
+export const KINDS_IN_THE_APP: readonly ConsentKind[] = ["special_category"];
 
 export const isConsentKind = (value: string): value is ConsentKind =>
   (CONSENT_KINDS as readonly string[]).includes(value);
@@ -261,7 +269,7 @@ export function historyProblems(base: Partial<Pinned>, head: Pinned): string[] {
 
 /** What /legal/versions.json says about one kind. */
 export type PublishedVersion = {
-  /** The version a consent in the app must name, as the app's CONSENT_VERSIONS names it. */
+  /** The version an agreement in the app counts for: a new one asks everybody again. */
   version: string;
   /** The fingerprint of the text the version is pinned to (`fingerprintOf`). */
   hash: string;
@@ -374,11 +382,13 @@ export async function fetchAppVersions(
 }
 
 /**
- * The site's versions against the app's. The site leads, since its text is
- * the one that binds: the app may still be at an earlier version of
- * the site's while its pull request follows a new text (`behind`), and the
- * app's own CI fails until it does. A version the site never published, a
- * kind one side lacks, are problems.
+ * The site's versions against the app's, for the kinds the app carries
+ * (`KINDS_IN_THE_APP`). The site leads, since its text is the one that binds:
+ * the app may still be at an earlier version of the site's while its pull
+ * request follows a new text (`behind`), and the app's own CI fails until it
+ * does. A version the site never published, a kind one side lacks, are
+ * problems. What the app says of the terms and the privacy policy is not
+ * looked at: its API reads their versions here.
  */
 export function mirror(
   pinned: Pinned,
@@ -386,7 +396,7 @@ export function mirror(
 ): { problems: string[]; behind: string[] } {
   const problems: string[] = [];
   const behind: string[] = [];
-  for (const kind of CONSENT_KINDS) {
+  for (const kind of KINDS_IN_THE_APP) {
     const rows = Object.keys(pinned[kind]);
     const site = rows.at(-1);
     const theirs = app[kind];
