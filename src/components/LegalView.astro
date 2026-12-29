@@ -2,8 +2,8 @@
 import { getEntry } from "astro:content";
 import { DEFAULT_LOCALE, type Locale, pathOf } from "../i18n/locales.ts";
 import { formatDate, LANGUAGE_IN, STATUS_KEY, t } from "../i18n/ui.ts";
-import { anchorOf, EARLIER, isConsentKind, isDraftVersion } from "../lib/consent.ts";
-import { consentsOn, LEGAL, legalShelf } from "../lib/content.ts";
+import { anchorOf, EARLIER, isConsentKind, isDraftVersion, TEXT_OF } from "../lib/consent.ts";
+import { consentsOn, earlierTexts, LEGAL, legalShelf } from "../lib/content.ts";
 import { SITE } from "../site.ts";
 import LegalArchive from "./LegalArchive.astro";
 import Notice from "./Notice.astro";
@@ -29,6 +29,13 @@ const version = doc?.data.consent_version;
 // The app already links to the version on the binding text. Its address is stable.
 const anchor = version && isConsentKind(name) ? anchorOf(name, version) : undefined;
 const consents = doc ? await consentsOn(locale, name) : [];
+// The anchors this page had before its newest versions: public/language.js leads
+// a link that names one to the page of the earlier versions (docs/decisions.md, 68).
+const earlier = new Set(
+  (doc ? await earlierTexts() : [])
+    .filter((kept) => TEXT_OF[kept.kind] === name)
+    .map((kept) => anchorOf(kept.kind, kept.version)),
+);
 const prefix = doc?.data.binding ? "" : `${locale}-`;
 // Keep addresses of existing original headings. Namespace translated headings in
 // the same DOM in case their names coincide with headings in the original.
@@ -59,7 +66,7 @@ const html = doc?.rendered?.html.replace(/ id="([^"]+)"/g, ` id="${prefix}$1"`);
 {slug === EARLIER && <LegalArchive locale={locale} />}
 
 {doc && (
-  <article class="prose">
+  <article class="prose" data-earlier={earlier.size > 0 ? [...earlier].join(" ") : undefined}>
     <h1 id={doc.data.binding ? "original" : undefined}>{doc.data.title}</h1>
     {(doc.data.machine || doc.data.reviewedBy) && (
       <p class="notice" role="note">

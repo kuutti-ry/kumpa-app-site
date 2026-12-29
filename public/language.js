@@ -28,11 +28,21 @@
     }
     const target = document.getElementById(id);
     const group = target?.closest("[data-lang]");
-    if (!group) return false;
+    if (!group) return leadToEarlier(id);
     select(group.dataset.lang);
     const disclosure = target.closest("details");
     if (disclosure) disclosure.open = true;
     target.scrollIntoView();
+    return true;
+  }
+
+  // A text's page carries its newest version alone and names the earlier ones,
+  // which an app from before the newest still links: those are read on a page of
+  // their own. Any other name stays where it is.
+  function leadToEarlier(id) {
+    const earlier = document.querySelector("[data-earlier]")?.dataset.earlier.split(" ");
+    if (!earlier?.includes(id)) return false;
+    location.replace(`/legal/earlier/#${id}`);
     return true;
   }
 

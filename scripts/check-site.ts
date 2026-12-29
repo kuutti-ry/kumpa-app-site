@@ -23,7 +23,9 @@
  *   does not ask says so there, and no other does.
  * - Every version of src/consent-versions.ts, not only the newest, has its
  *   one anchor on its page: people agreed to it, and the app's builds in their
- *   hands link to it until they are updated.
+ *   hands link to it until they are updated. Those link the text's page, which
+ *   names its earlier versions for public/language.js to lead them on
+ *   (docs/decisions.md, 68).
  * - Saiga's style sheet is linked on every page of a build that has Saiga's
  *   files, and on no page of a build that has not (docs/decisions.md, 28).
  * - A link to an anchor lands where it points and stays there: no style sheet
@@ -488,7 +490,14 @@ for (const kind of CONSENT_KINDS) {
   const own = pathOf(DEFAULT_LOCALE, `legal/${TEXT_OF[kind]}`);
   const kept = pathOf(DEFAULT_LOCALE, EARLIER);
   const versions = Object.keys(PINNED[kind]);
+  const ownPage = fileOf(own);
+  const named = ownPage ? attribute(readFileSync(ownPage, "utf8"), "data-earlier") : undefined;
   for (const version of versions) {
+    if (named?.split(" ").includes(anchorOf(kind, version)) !== (version !== versions.at(-1))) {
+      problems.push(
+        `${own}: data-earlier must name every version of ${kind} but the newest, and ${version} is wrong; a link to an earlier one is led to ${kept} by it`,
+      );
+    }
     const [path, other] = version === versions.at(-1) ? [own, kept] : [kept, own];
     const anchors = anchorsIn(path, kind, version);
     if (anchors === 0) {
