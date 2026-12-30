@@ -1,4 +1,10 @@
 version: 2
+
+# A release is proposed only once it is seven days old (cooldown; GitHub's
+# default is three): most malicious releases are found and pulled within days.
+# Minor and patch updates with every check green are merged by the app
+# repository's dependabot-merge.yml, and a merge publishes the site, so nobody
+# looks in between (kuutti-ry/kumpa-app, ADR-087).
 updates:
   # Actions are pinned to commit SHAs; Dependabot bumps the SHA and the
   # version comment together.
@@ -6,6 +12,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
     groups:
       github-actions:
         patterns: ["*"]
@@ -16,6 +24,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
