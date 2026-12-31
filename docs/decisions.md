@@ -679,3 +679,13 @@ The maintainer's word of 29/12/2026 (kuutti-ry/kumpa-app#911). It sets aside, fo
 - **The site's check.** `pnpm check:app-versions` holds only the sensitive answers' version, the one wording the app still carries (`KINDS_IN_THE_APP` in `src/lib/consent.ts`). It passes with the app as it is today and after the app's change, so this one goes first.
 - **The app's short summaries are looked at by hand.** The app's Settings show a summary of each of the two texts, without a version, over the link to the full text here. Nothing compares them, so whoever writes a new version reads the summary too (`legal.terms.summary` and `legal.privacy.summary` in the app's `messages.yaml`) and asks for a change of the app if it no longer holds.
 - **What stays.** The versions, their rows and fingerprints, the kept earlier texts and their anchors, and `versions.json` itself. No text and no version changes.
+
+## 71. The consent for sensitive answers is a list, and religion is used for matching (2026-12-31)
+
+The maintainer's words of 31/12/2026 (kuutti-ry/kumpa-app#960): a deal-breaker on religion comes to the app; "religion and politics CAN be shown on the profile, if they chose so"; and the sensitive answers are listed as the designer, Gaiane, draws them.
+
+- **The consent, `2026-12-1`.** The wording before it said that the parties and the religion are shown on the profile and that whom one seeks is used for matching. Now each of the three has a line of its own that says whether the profile shows it, and the text says that religion is used for matching whether or not it is shown, that others can filter by it, and that somebody may be able to infer it.
+- **The privacy policy, `2026-12-4`.** Its row on the explicit consent and its sentence on withdrawing it say the same.
+- **Everybody is asked again**, for both, and matching waits for the answer. For the privacy policy that is within minutes of the merge (70). The app's CI holds its consent to this site's newest, so the app's change follows the merge here at once (14).
+- **The list is Markdown's own** in `src/content/consents/`, and the app draws the same characters as a list. A line reads "- name: what the profile shows".
+- **Machine-written.** The English binds; the Finnish and the policy's Swedish are an agent's translations.

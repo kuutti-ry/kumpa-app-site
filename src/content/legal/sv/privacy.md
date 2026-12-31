@@ -3,8 +3,8 @@ title: Dataskyddsbeskrivning
 description: Hur Kuutti ry behandlar personuppgifter i appen Kumpa och på den här webbplatsen.
 order: 3
 status: in_force
-consent_version: "2026-12-3"
-dated: 2026-12-29
+consent_version: "2026-12-4"
+dated: 2026-12-31
 binding: false
 machine: true
 ---
@@ -32,7 +32,7 @@ För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, di
 | Ändamål | Rättslig grund |
 |---|---|
 | Att tillhandahålla tjänsten: kontot och profilen, att visa användare för varandra, konversationer och aviseringar | Fullgörande av avtalet mellan dig och föreningen (artikel 6.1 b i den allmänna dataskyddsförordningen) |
-| Att använda vem du söker för matchning och för statistik som visas i Kumpa och där ingen person kan identifieras; att visa partierna och religionen i din profil | Ditt uttryckliga samtycke (artiklarna 6.1 a och 9.2 a) |
+| Att använda vem du söker för matchning och för statistik som visas i Kumpa och där ingen person kan identifieras; att använda din religion för matchning, oavsett om den visas i din profil; att visa partierna och religionen i din profil om du väljer det | Ditt uttryckliga samtycke (artiklarna 6.1 a och 9.2 a) |
 | Att säkerställa att varje användare är en enda vuxen person; att verkställa tidsbegränsade och permanenta avstängningar samt väntetiden efter borttagning | Berättigat intresse (artikel 6.1 f): en tjänst där varje konto tillhör en identifierad vuxen person |
 | Att förebygga missbruk och moderera innehåll: kontrollen av bilder och röstsvar, anmälningar, begränsningar av användningen, loggar och felrapporter | Berättigat intresse: användarnas och tjänstens säkerhet |
 | Statistik om användningen av tjänsten | Berättigat intresse: att upprätthålla och utveckla tjänsten |
@@ -114,7 +114,7 @@ Föreningens servrar, databas och lagring av bilder och röstsvar finns i Tyskla
 
 ## 7. Dina rättigheter
 
-Du har rätt att få tillgång till dina personuppgifter och att få en kopia av dem; att få dem rättade eller raderade; att få behandlingen av dem begränsad; att invända mot behandling som grundar sig på ett berättigat intresse; och att få de uppgifter som du har lämnat i ett maskinläsbart format. Du kan när som helst återkalla ett samtycke. Återkallandet påverkar inte lagligheten av behandling som har skett före det. Om du återkallar samtycket till känsliga svar raderas de svaren och du kan inte matchas med andra användare förrän du samtycker igen.
+Du har rätt att få tillgång till dina personuppgifter och att få en kopia av dem; att få dem rättade eller raderade; att få behandlingen av dem begränsad; att invända mot behandling som grundar sig på ett berättigat intresse; och att få de uppgifter som du har lämnat i ett maskinläsbart format. Du kan när som helst återkalla ett samtycke. Återkallandet påverkar inte lagligheten av behandling som har skett före det. Om du återkallar samtycket till känsliga svar raderas de svaren och ditt filter för religion, och du kan inte matchas med andra användare förrän du samtycker igen.
 
 Du kan utöva dessa rättigheter i Kumpa eller genom att skriva till föreningen. Föreningen kan be dig att styrka din identitet.
 
