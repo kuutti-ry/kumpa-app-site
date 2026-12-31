@@ -1,7 +1,15 @@
 ---
 title: Arkaluonteiset tiedot
-consent_version: "2026-11-1"
-dated: 2026-11-16
+consent_version: "2026-12-1"
+dated: 2026-12-31
 ---
 
-Se, kenen seuraa etsit, puolueet, joita voisit äänestää, ja uskontosi kuuluvat erityisiin henkilötietoryhmiin. Suostumuksellasi Kuutti ry saa käsitellä vastauksia, jotka annat näihin kysymyksiin Kumpa-sovelluksessa. Sitä, kenen seuraa etsit, käytetään yhdistämiseen ja sovelluksessa näytettäviin tilastoihin, joista ketään ei voi tunnistaa; sitä ei näytetä muille käyttäjille. Puolueet ja uskonto näytetään profiilissasi. Voit perua suostumuksen milloin tahansa sovelluksessa; peruminen poistaa vastaukset. Ilman suostumusta vastauksia ei voida tallentaa, eikä yhdistäminen voi alkaa ilman vastausta siihen, kenen seuraa etsit.
+Nämä vastaukset kuuluvat erityisiin henkilötietoryhmiin. Suostumuksellasi Kuutti ry saa käsitellä niitä Kumpa-sovelluksessa.
+
+- Kenen seuraa etsit: Ei koskaan näy profiilissasi
+- Puolueet, joita voisit äänestää: Sinä päätät, näkyvätkö ne
+- Uskonto: Sinä päätät, näkyykö se
+
+Sitä, kenen seuraa etsit, käytetään yhdistämiseen ja sovelluksessa näytettäviin tilastoihin, joista ketään ei voi tunnistaa. Uskontoa käytetään yhdistämiseen, näkyi se profiilissasi tai ei: muut käyttäjät voivat rajata hakuaan uskonnon mukaan, ja niin voit sinäkin. Toinen käyttäjä voi siksi pystyä päättelemään uskontosi.
+
+Voit perua suostumuksen milloin tahansa sovelluksessa; peruminen poistaa vastaukset ja uskontoa koskevan rajauksesi. Ilman suostumusta vastauksia ei voida tallentaa, eikä yhdistäminen voi alkaa ilman vastausta siihen, kenen seuraa etsit.

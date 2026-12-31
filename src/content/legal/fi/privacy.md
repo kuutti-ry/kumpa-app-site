@@ -3,8 +3,8 @@ title: Tietosuojaseloste
 description: Miten Kuutti ry käsittelee henkilötietoja Kumpa-sovelluksessa ja tällä verkkosivustolla.
 order: 3
 status: in_force
-consent_version: "2026-12-3"
-dated: 2026-12-29
+consent_version: "2026-12-4"
+dated: 2026-12-31
 binding: false
 machine: true
 ---
@@ -32,7 +32,7 @@ Kumpa-sovelluksen käyttö edellyttää, että tunnistaudut ja kerrot näyttöni
 | Käyttötarkoitus | Oikeusperuste |
 |---|---|
 | Palvelun tarjoaminen, johon kuuluvat tili ja profiili, käyttäjien esitteleminen toisilleen, keskustelut ja ilmoitukset | Sinun ja yhdistyksen välisen sopimuksen täytäntöönpano (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta) |
-| Sen käyttäminen, kenen seuraa etsit, sopivien käyttäjien etsimiseen ja sovelluksessa näytettäviin tilastoihin, joista ketään ei voi tunnistaa. Puolueiden ja uskonnon näyttäminen profiilissasi | Nimenomainen suostumuksesi (6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta) |
+| Sen käyttäminen, kenen seuraa etsit, sopivien käyttäjien etsimiseen ja sovelluksessa näytettäviin tilastoihin, joista ketään ei voi tunnistaa. Uskontosi käyttäminen sopivien käyttäjien etsimiseen riippumatta siitä, näkyykö se profiilissasi. Puolueiden ja uskonnon näyttäminen profiilissasi, jos valitset niin | Nimenomainen suostumuksesi (6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta) |
 | Sen varmistaminen, että jokainen käyttäjä on yksi täysi-ikäinen henkilö. Määräaikaisten ja pysyvien tilisulkujen sekä tilin poistamisen jälkeisen odotusajan toteuttaminen | Oikeutettu etu (6 artiklan 1 kohdan f alakohta), jotta jokainen palvelun tili kuuluu yhdelle tunnistetulle täysi-ikäiselle |
 | Väärinkäytön estäminen ja sisällön moderointi, mukaan lukien kuvien ja äänivastausten tarkastus, käyttäjien tekemät ilmoitukset, käyttörajoitukset, lokit ja virheraportit | Oikeutettu etu, joka on käyttäjien ja palvelun turvallisuus |
 | Tilastot palvelun käytöstä | Oikeutettu etu ylläpitää ja kehittää palvelua |
@@ -114,7 +114,7 @@ Siirrot perustuvat Euroopan komission päätökseen tietosuojan riittävyydestä
 
 ## 7. Oikeutesi
 
-Sinulla on oikeus tutustua henkilötietoihisi ja saada niistä jäljennös, saada tietosi oikaistuiksi tai poistetuiksi, saada niiden käsittelyä rajoitetuksi, vastustaa oikeutettuun etuun perustuvaa käsittelyä ja saada itse antamasi tiedot koneluettavassa muodossa. Voit peruuttaa suostumuksesi milloin tahansa. Peruuttaminen ei vaikuta ennen sitä tapahtuneen käsittelyn lainmukaisuuteen. Jos peruutat suostumuksesi arkaluonteisten vastausten käsittelyyn, vastaukset poistetaan eikä sinulle voida etsiä osumia ennen kuin annat suostumuksesi uudelleen.
+Sinulla on oikeus tutustua henkilötietoihisi ja saada niistä jäljennös, saada tietosi oikaistuiksi tai poistetuiksi, saada niiden käsittelyä rajoitetuksi, vastustaa oikeutettuun etuun perustuvaa käsittelyä ja saada itse antamasi tiedot koneluettavassa muodossa. Voit peruuttaa suostumuksesi milloin tahansa. Peruuttaminen ei vaikuta ennen sitä tapahtuneen käsittelyn lainmukaisuuteen. Jos peruutat suostumuksesi arkaluonteisten vastausten käsittelyyn, vastaukset ja uskontoa koskeva rajauksesi poistetaan eikä sinulle voida etsiä osumia ennen kuin annat suostumuksesi uudelleen.
 
 Voit käyttää näitä oikeuksia sovelluksessa tai kirjoittamalla yhdistykselle. Yhdistys voi pyytää sinua todistamaan henkilöllisyytesi.
 

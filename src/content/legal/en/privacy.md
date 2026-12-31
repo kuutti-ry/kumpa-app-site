@@ -3,8 +3,8 @@ title: Privacy policy
 description: How Kuutti ry processes personal data in the Kumpa app and on this website.
 order: 3
 status: in_force
-consent_version: "2026-12-3"
-dated: 2026-12-29
+consent_version: "2026-12-4"
+dated: 2026-12-31
 binding: true
 ---
 
@@ -31,7 +31,7 @@ To use Kumpa, you must identify yourself and give a display name, your gender, y
 | Purpose | Legal basis |
 |---|---|
 | Providing the service: the account and the profile, presenting users to each other, conversations and notifications | Performance of the contract between you and the association (Article 6(1)(b) of the General Data Protection Regulation) |
-| Using whom you seek for matching and for statistics shown in Kumpa in which no person can be identified; showing the parties and the religion on your profile | Your explicit consent (Articles 6(1)(a) and 9(2)(a)) |
+| Using whom you seek for matching and for statistics shown in Kumpa in which no person can be identified; using your religion for matching, whether or not it is shown on your profile; showing the parties and the religion on your profile if you choose to | Your explicit consent (Articles 6(1)(a) and 9(2)(a)) |
 | Ensuring that each user is one adult person; enforcing suspensions, permanent closures and the waiting period after deletion | Legitimate interest (Article 6(1)(f)): a service in which every account belongs to one identified adult |
 | Preventing misuse and moderating content: the check of photos and voice answers, reports, limits on use, logs and error reports | Legitimate interest: the safety of the users and of the service |
 | Statistics on the use of the service | Legitimate interest: maintaining and developing the service |
@@ -113,7 +113,7 @@ The transfers are based on an adequacy decision of the European Commission, whic
 
 ## 7. Your rights
 
-You have the right to access your personal data and to receive a copy of it; to have it rectified or erased; to have its processing restricted; to object to processing that is based on a legitimate interest; and to receive the data you have provided in a machine-readable format. You can withdraw a consent at any time. Withdrawal does not affect the lawfulness of processing carried out before it. If you withdraw the consent to sensitive answers, those answers are erased and you cannot be matched with other users until you consent again.
+You have the right to access your personal data and to receive a copy of it; to have it rectified or erased; to have its processing restricted; to object to processing that is based on a legitimate interest; and to receive the data you have provided in a machine-readable format. You can withdraw a consent at any time. Withdrawal does not affect the lawfulness of processing carried out before it. If you withdraw the consent to sensitive answers, those answers and your filter by religion are erased and you cannot be matched with other users until you consent again.
 
 You can exercise these rights in Kumpa or by writing to the association. The association may ask you to prove your identity.
 
