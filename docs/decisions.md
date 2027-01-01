@@ -692,8 +692,8 @@ The maintainer's words of 31/12/2026 (kuutti-ry/kumpa-app#960): a deal-breaker o
 
 ## 72. Diana on the team, as Graphic Designer (2027-01-01)
 
-The maintainer's word of 1/1/2027: Diana joins the team as Graphic Designer, with her face in focus as the others' are, her LinkedIn, her GitHub and `diana@kumpa.fi`.
+The maintainer's word of 1/1/2027: Diana joins the team as Graphic Designer, with the face in focus as the others' are, a LinkedIn, a GitHub and `diana@kumpa.fi`.
 
-- **Diana.** Sixteen people now. By name she comes after Denis and before Egor. Her role is "Graafinen suunnittelija" in Finnish and "Grafisk formgivare" in Swedish, an agent's words. Her face is cut as 25 says, at 1.85 times her face's height, from a studio portrait of 853 × 1,280 px.
+- **Diana.** Sixteen people now. By name Diana comes after Denis and before Egor. The role is "Graafinen suunnittelija" in Finnish and "Grafisk formgivare" in Swedish, an agent's words. The photo is cut as 25 says, at 1.85 times the face's height, from a studio portrait of 853 × 1,280 px.
 - **The rows of faces.** Sixteen fill every row of two and of four, and leave one face on the last row of three and four on the last row of six. The counts stay.
 - **"Nearly twenty"** still holds by 65's rule: sixteen faces and three more are nineteen.
