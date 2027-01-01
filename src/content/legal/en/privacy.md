@@ -3,8 +3,8 @@ title: Privacy policy
 description: How Kuutti ry processes personal data in the Kumpa app and on this website.
 order: 3
 status: in_force
-consent_version: "2026-12-4"
-dated: 2026-12-31
+consent_version: "2027-01-1"
+dated: 2027-01-01
 binding: true
 ---
 
@@ -16,7 +16,7 @@ The controller is Kuutti ry (business ID 3659478-7), Tontunmäentie 22 E, 02200 
 
 **From the identification service.** When you identify yourself, the identification broker service of Telia Finland Oyj sends the association your personal identity code, your name and your date of birth, and the time, method, assurance level and reference identifiers of the identification. The association stores an identifier computed from the identity code with a secret key, from which the code cannot be recovered without that key; the year and month of your birth; and the time, method, assurance level and reference identifiers of your latest identification. It does not store the identity code, the name or the date of birth.
 
-**From you.** Your gender; your place of residence, as a postal code area or a municipality; whom you seek, the ages you seek and your other preferences; your display name and the texts and answers of your profile, which can include the political parties you could vote for and your religion; your photos and their captions; your voice answer, a recording of up to 30 seconds, if you make one; the messages and photos you send; contact details that you store in order to share them; your e-mail address, if you give one; and the reports and feedback you send.
+**From you.** Your gender, and the words you choose for it in more detail if you give them; your place of residence, as a postal code area or a municipality; whom you seek, the ages you seek and your other preferences; your display name and the texts and answers of your profile, which can include the political parties you could vote for and your religion; your photos and their captions; your voice answer, a recording of up to 30 seconds, if you make one; the messages and photos you send; contact details that you store in order to share them; your e-mail address, if you give one; and the reports and feedback you send.
 
 **From your use of Kumpa.** The users presented to you and your decisions on them; your matches; the marks you put on other users; invitations and the rewards from them; records of the profiles shown to you and of the photos and voice answers delivered to your device; your sessions and devices, including a notification token and, on an iPhone, a key that identifies the installation of the app; your consents and settings; the result of the automated check of your photos and a description of each photo generated from it; the result of the automated check of your voice answer; reports about you, blocks, warnings and restrictions; entries in the server log; error reports; and your network address.
 
@@ -24,14 +24,14 @@ The controller is Kuutti ry (business ID 3659478-7), Tontunmäentie 22 E, 02200 
 
 **From your use of this website.** Your network address and the pages you request.
 
-To use Kumpa, you must identify yourself and give a display name, your gender, your height, your place of residence, your education level, the languages you speak, whom you seek, the ages you seek and what you are looking for on Kumpa. You must also add photos and answer a few questions of your choice. All other data is optional.
+To use Kumpa, you must identify yourself and give a display name, your gender, your height, your place of residence, your education level, the languages you speak, whom you seek and what you are looking for on Kumpa. You must also add photos and answer a few questions of your choice. When you join, the app also asks whether you have children, whether you want them and whether you smoke. You can answer that you prefer not to say whether you have children or smoke. All other data is optional.
 
 ## 3. Purposes and legal bases
 
 | Purpose | Legal basis |
 |---|---|
 | Providing the service: the account and the profile, presenting users to each other, conversations and notifications | Performance of the contract between you and the association (Article 6(1)(b) of the General Data Protection Regulation) |
-| Using whom you seek for matching and for statistics shown in Kumpa in which no person can be identified; using your religion for matching, whether or not it is shown on your profile; showing the parties and the religion on your profile if you choose to | Your explicit consent (Articles 6(1)(a) and 9(2)(a)) |
+| Using whom you seek for matching and for statistics shown in Kumpa in which no person can be identified; using the parties you could vote for and your religion for matching, whether or not they are shown on your profile; showing the parties and the religion on your profile if you choose to | Your explicit consent (Articles 6(1)(a) and 9(2)(a)) |
 | Ensuring that each user is one adult person; enforcing suspensions, permanent closures and the waiting period after deletion | Legitimate interest (Article 6(1)(f)): a service in which every account belongs to one identified adult |
 | Preventing misuse and moderating content: the check of photos and voice answers, reports, limits on use, logs and error reports | Legitimate interest: the safety of the users and of the service |
 | Statistics on the use of the service | Legitimate interest: maintaining and developing the service |
@@ -41,6 +41,8 @@ To use Kumpa, you must identify yourself and give a display name, your gender, y
 | Keeping the reference identifiers of your latest identification, so that an authority with a legal right to the information can identify a user | Legitimate interest: making the investigation of offences committed through the service possible |
 | Disclosing data to an authority | Legal obligation (Article 6(1)(c)) |
 | Delivering this website | Legitimate interest: publishing information about the association and Kumpa |
+
+Some of your other answers can also be used for matching while they are hidden from your profile. Other users can filter by some of them, and may be able to infer them.
 
 The personal identity code is processed to identify you unambiguously, as section 29 of the Data Protection Act (1050/2018) permits.
 
@@ -55,6 +57,8 @@ You can also unsubscribe from announcements or the reminder in your mail app. Th
 After a permanent delivery failure or a complaint, Kumpa stops all e-mail to that address, including confirmation codes you request. Before sending, Kumpa calculates the address fingerprint and checks it against its list. This works even if someone adds the same address to another account.
 
 **Automated decisions.** A profile photo is rejected automatically if an automated image analysis finds in it, with high confidence, nudity, violence or other prohibited content, no face, or more than one face. In uncertain cases a moderator decides, and a photo that has waited 14 days for that decision is rejected. You are shown the reason for a rejection and can ask a moderator to review an automatic one, except where nudity has been found with very high confidence. A photo sent in a conversation is not delivered if the analysis finds prohibited content in it with high confidence.
+
+A photo you add before you identify yourself is sent to the association and checked at once. It is not stored. If the check rejects it, you cannot use it, and no moderator can review it at that stage. Photos are checked again after you have identified yourself.
 
 A voice answer is converted to text automatically for its check. It is approved without a person listening to it only if the speech is recognised clearly enough and the text contains no contact details and no words that suggest prohibited content. Otherwise a moderator listens to it and decides, and a voice answer that has waited 14 days for that decision is rejected. You are shown the reason for a rejection and can record a new answer. The text is not stored.
 
@@ -90,7 +94,7 @@ The transfers are based on an adequacy decision of the European Commission, whic
 
 | Data | Retention period |
 |---|---|
-| Answers, photos and the voice answer that you give before you identify yourself, stored on your device and not sent to the association | Until you identify yourself and they are moved to your account, or until you start over. After 30 days without a new answer, Kumpa deletes them the next time you open it |
+| Answers, photos and the voice answer that you give before you identify yourself, stored on your device. Only the photos are sent to the association before that, to be checked, and it does not keep them | Until you identify yourself and they are moved to your account, or until you start over. After 30 days without a new answer, Kumpa deletes them the next time you open it |
 | Account, profile, preferences, photos, voice answer and the results of their check, stored contact details, e-mail address in your account, consents, marks, invitations, feedback, and warnings and restrictions that have ended | Until you delete your account, or earlier where you delete the data yourself |
 | Messages | Until the accounts of both participants have been deleted |
 | Records of the users presented to you and of your decisions on them | 1 year |
@@ -113,7 +117,7 @@ The transfers are based on an adequacy decision of the European Commission, whic
 
 ## 7. Your rights
 
-You have the right to access your personal data and to receive a copy of it; to have it rectified or erased; to have its processing restricted; to object to processing that is based on a legitimate interest; and to receive the data you have provided in a machine-readable format. You can withdraw a consent at any time. Withdrawal does not affect the lawfulness of processing carried out before it. If you withdraw the consent to sensitive answers, those answers and your filter by religion are erased and you cannot be matched with other users until you consent again.
+You have the right to access your personal data and to receive a copy of it; to have it rectified or erased; to have its processing restricted; to object to processing that is based on a legitimate interest; and to receive the data you have provided in a machine-readable format. You can withdraw a consent at any time. Withdrawal does not affect the lawfulness of processing carried out before it. If you withdraw the consent to sensitive answers, those answers and your filters by party and religion are erased and you cannot be matched with other users until you consent again.
 
 You can exercise these rights in Kumpa or by writing to the association. The association may ask you to prove your identity.
 

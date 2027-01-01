@@ -697,3 +697,16 @@ The maintainer's word of 1/1/2027: Diana joins the team as Graphic Designer, wit
 - **Diana.** Sixteen people now. By name Diana comes after Denis and before Egor. The role is "Graafinen suunnittelija" in Finnish and "Grafisk formgivare" in Swedish, an agent's words. The photo is cut as 25 says, at 1.85 times the face's height, from a studio portrait of 853 × 1,280 px.
 - **The rows of faces.** Sixteen fill every row of two and of four, and leave one face on the last row of three and four on the last row of six. The counts stay.
 - **"Nearly twenty"** still holds by 65's rule: sixteen faces and three more are nineteen.
+
+## 73. The parties are used for matching, and the policy follows the new onboarding (2027-01-01)
+
+The maintainer's words of 31/12/2026 and 01/01/2027 (kuutti-ry/kumpa-app#958): people can filter by the parties one could vote for, which needs a new consent first, here and in the app, with everybody asked again, and the wording says that a hidden party still counts.
+
+- **The consent, `2027-01-1`.** The parties stand beside the religion: both are used for matching, whether or not they are shown, others can filter by them, and somebody may be able to infer a hidden one. Withdrawing erases the filters on both.
+- **The privacy policy, `2027-01-1`,** says the same in its row on the explicit consent and in its sentence on withdrawing it. Since every version asks everybody, the rest of what the app changed goes into this one:
+  - What has to be answered: the ages one seeks leave the list. Whether one has children, whether one wants them and whether one smokes are asked of everybody who joins, and are said apart from it: nobody who was there before is asked, and nobody is kept out for want of them. The first and the last can be answered with "Prefer not to say".
+  - The words a person chooses for their gender in more detail are named among what they give. Nothing in matching reads them and nobody can filter by them: somebody could change their gender to find trans people that way, or to leave them out (the maintainer, 01/01/2027).
+  - Some of the other answers count in matching while they are hidden, and others can filter by some of them and may be able to infer them. The policy said so of none.
+  - A photo picked before the identification is sent to the association, checked and not kept (kuutti-ry/kumpa-app#959). The policy said that nothing was sent before it. The app keeps this check switched off until the policy says so.
+- **Everybody is asked again**, for both, and matching waits for the answer to the consent. For the privacy policy that is within minutes of the merge (70), before the app that asks the new questions is out, so the two go out close together. The app's change follows the merge here at once (14).
+- **Machine-written.** The English binds; the Finnish and the policy's Swedish are an agent's translations.

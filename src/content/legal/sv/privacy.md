@@ -3,8 +3,8 @@ title: Dataskyddsbeskrivning
 description: Hur Kuutti ry behandlar personuppgifter i appen Kumpa och på den här webbplatsen.
 order: 3
 status: in_force
-consent_version: "2026-12-4"
-dated: 2026-12-31
+consent_version: "2027-01-1"
+dated: 2027-01-01
 binding: false
 machine: true
 ---
@@ -17,7 +17,7 @@ Personuppgiftsansvarig är Kuutti ry (FO-nummer 3659478-7), Tontunmäentie 22 E,
 
 **Från identifieringstjänsten.** När du identifierar dig skickar Telia Finland Oyj:s förmedlingstjänst för identifiering din personbeteckning, ditt namn och ditt födelsedatum till föreningen, samt tidpunkten, metoden, tillitsnivån och referensidentifierarna för identifieringen. Föreningen lagrar en identifierare som har beräknats utifrån personbeteckningen med en hemlig nyckel och från vilken beteckningen inte kan återställas utan den nyckeln; ditt födelseår och din födelsemånad; samt tidpunkten, metoden, tillitsnivån och referensidentifierarna för din senaste identifiering. Den lagrar inte personbeteckningen, namnet eller födelsedatumet.
 
-**Från dig.** Ditt kön; din bostadsort, som ett postnummerområde eller en kommun; vem du söker, de åldrar du söker och dina övriga preferenser; ditt visningsnamn samt texterna och svaren i din profil, som kan omfatta de politiska partier som du skulle kunna rösta på och din religion; dina bilder och deras bildtexter; ditt röstsvar, en inspelning på högst 30 sekunder, om du gör en; de meddelanden och bilder som du skickar; kontaktuppgifter som du sparar för att dela dem; din e-postadress, om du uppger en; samt de anmälningar och den respons som du skickar.
+**Från dig.** Ditt kön och de ord som du väljer för att beskriva det närmare, om du anger sådana; din bostadsort, som ett postnummerområde eller en kommun; vem du söker, de åldrar du söker och dina övriga preferenser; ditt visningsnamn samt texterna och svaren i din profil, som kan omfatta de politiska partier som du skulle kunna rösta på och din religion; dina bilder och deras bildtexter; ditt röstsvar, en inspelning på högst 30 sekunder, om du gör en; de meddelanden och bilder som du skickar; kontaktuppgifter som du sparar för att dela dem; din e-postadress, om du uppger en; samt de anmälningar och den respons som du skickar.
 
 **Från din användning av Kumpa.** De användare som visas för dig och dina beslut om dem; dina matchningar; de markeringar som du sätter på andra användare; inbjudningar och belöningarna för dem; uppgifter om de profiler som har visats för dig och om de bilder och röstsvar som har levererats till din enhet; dina sessioner och enheter, inklusive en aviseringstoken och, på en iPhone, en nyckel som identifierar installationen av appen; dina samtycken och inställningar; resultatet av den automatiska kontrollen av dina bilder och en beskrivning av varje bild som har skapats utifrån resultatet; resultatet av den automatiska kontrollen av ditt röstsvar; anmälningar om dig, blockeringar, varningar och begränsningar; poster i serverloggen; felrapporter; samt din nätverksadress.
 
@@ -25,14 +25,14 @@ Personuppgiftsansvarig är Kuutti ry (FO-nummer 3659478-7), Tontunmäentie 22 E,
 
 **Från din användning av den här webbplatsen.** Din nätverksadress och de sidor som du hämtar.
 
-För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, ditt kön, din längd, din bostadsort, din utbildningsnivå, de språk du talar, vem du söker, de åldrar du söker och vad du söker i Kumpa. Du måste också lägga till bilder och svara på några frågor som du själv väljer. Alla andra uppgifter är frivilliga.
+För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, ditt kön, din längd, din bostadsort, din utbildningsnivå, de språk du talar, vem du söker och vad du söker i Kumpa. Du måste också lägga till bilder och svara på några frågor som du själv väljer. När du går med frågar appen också om du har barn, om du vill ha barn och om du röker. På frågorna om du har barn och om du röker kan du svara att du inte vill berätta. Alla andra uppgifter är frivilliga.
 
 ## 3. Ändamål och rättsliga grunder
 
 | Ändamål | Rättslig grund |
 |---|---|
 | Att tillhandahålla tjänsten: kontot och profilen, att visa användare för varandra, konversationer och aviseringar | Fullgörande av avtalet mellan dig och föreningen (artikel 6.1 b i den allmänna dataskyddsförordningen) |
-| Att använda vem du söker för matchning och för statistik som visas i Kumpa och där ingen person kan identifieras; att använda din religion för matchning, oavsett om den visas i din profil; att visa partierna och religionen i din profil om du väljer det | Ditt uttryckliga samtycke (artiklarna 6.1 a och 9.2 a) |
+| Att använda vem du söker för matchning och för statistik som visas i Kumpa och där ingen person kan identifieras; att använda de partier som du skulle kunna rösta på och din religion för matchning, oavsett om de visas i din profil; att visa partierna och religionen i din profil om du väljer det | Ditt uttryckliga samtycke (artiklarna 6.1 a och 9.2 a) |
 | Att säkerställa att varje användare är en enda vuxen person; att verkställa tidsbegränsade och permanenta avstängningar samt väntetiden efter borttagning | Berättigat intresse (artikel 6.1 f): en tjänst där varje konto tillhör en identifierad vuxen person |
 | Att förebygga missbruk och moderera innehåll: kontrollen av bilder och röstsvar, anmälningar, begränsningar av användningen, loggar och felrapporter | Berättigat intresse: användarnas och tjänstens säkerhet |
 | Statistik om användningen av tjänsten | Berättigat intresse: att upprätthålla och utveckla tjänsten |
@@ -42,6 +42,8 @@ För att använda Kumpa måste du identifiera dig och uppge ett visningsnamn, di
 | Att spara referensidentifierarna för din senaste identifiering, så att en myndighet med lagstadgad rätt till uppgifterna kan identifiera en användare | Berättigat intresse: att möjliggöra utredning av brott som har begåtts via tjänsten |
 | Att lämna ut uppgifter till en myndighet | Rättslig förpliktelse (artikel 6.1 c) |
 | Att tillhandahålla den här webbplatsen | Berättigat intresse: att publicera information om föreningen och Kumpa |
+
+Även en del av dina andra svar kan användas för matchning medan de är dolda i din profil. Andra användare kan filtrera på en del av dem och kan eventuellt dra slutsatser om dem.
 
 Personbeteckningen behandlas för att entydigt identifiera dig, så som 29 § i dataskyddslagen (1050/2018) tillåter.
 
@@ -56,6 +58,8 @@ Du kan också avbeställa meddelanden från Kumpa eller påminnelsen i din e-pos
 Efter ett permanent leveransfel eller ett klagomål stoppar Kumpa all e-post till adressen, även bekräftelsekoder som du begär. Innan Kumpa skickar e-post beräknar appen adressens hashvärde och jämför det med spärrlistan. Spärren gäller även om någon lägger till samma adress på ett annat konto.
 
 **Automatiserade beslut.** En profilbild avvisas automatiskt om en automatisk bildanalys med hög säkerhet hittar nakenhet, våld eller annat förbjudet innehåll i den, inget ansikte eller fler än ett ansikte. I osäkra fall avgör en moderator, och en bild som har väntat 14 dagar på det beslutet avvisas. Du får se orsaken till ett avvisande och kan be en moderator att granska ett automatiskt avvisande, utom när nakenhet har hittats med mycket hög säkerhet. En bild som skickas i en konversation levereras inte om analysen med hög säkerhet hittar förbjudet innehåll i den.
+
+En bild som du lägger till innan du identifierar dig skickas till föreningen och kontrolleras genast. Den lagras inte. Om kontrollen avvisar bilden kan du inte använda den, och ingen moderator kan granska den i det skedet. Bilderna kontrolleras på nytt när du har identifierat dig.
 
 Ett röstsvar omvandlas automatiskt till text för kontrollen. Det godkänns utan att någon lyssnar på det endast om talet känns igen tillräckligt tydligt och texten inte innehåller kontaktuppgifter eller ord som tyder på förbjudet innehåll. Annars lyssnar en moderator på svaret och avgör, och ett röstsvar som har väntat 14 dagar på det beslutet avvisas. Du får se orsaken till ett avvisande och kan spela in ett nytt svar. Texten lagras inte.
 
@@ -91,7 +95,7 @@ Föreningens servrar, databas och lagring av bilder och röstsvar finns i Tyskla
 
 | Uppgifter | Lagringstid |
 |---|---|
-| Svar, bilder och det röstsvar som du lämnar innan du identifierar dig, lagrade på din enhet och inte skickade till föreningen | Tills du identifierar dig och de flyttas till ditt konto, eller tills du börjar om. Om du inte lämnar något nytt svar på 30 dagar raderar Kumpa dem nästa gång du öppnar appen |
+| Svar, bilder och det röstsvar som du lämnar innan du identifierar dig, lagrade på din enhet. Av dem skickas bara bilderna till föreningen innan dess, för kontroll, och föreningen sparar dem inte | Tills du identifierar dig och de flyttas till ditt konto, eller tills du börjar om. Om du inte lämnar något nytt svar på 30 dagar raderar Kumpa dem nästa gång du öppnar appen |
 | Konto, profil, preferenser, bilder, röstsvar och resultaten av kontrollen av dem, sparade kontaktuppgifter, e-postadressen på kontot, samtycken, markeringar, inbjudningar, respons samt varningar och begränsningar som har upphört | Tills du tar bort ditt konto, eller tidigare om du själv tar bort uppgifterna |
 | Meddelanden | Tills båda deltagarnas konton har tagits bort |
 | Uppgifter om de användare som har visats för dig och om dina beslut om dem | 1 år |
@@ -114,7 +118,7 @@ Föreningens servrar, databas och lagring av bilder och röstsvar finns i Tyskla
 
 ## 7. Dina rättigheter
 
-Du har rätt att få tillgång till dina personuppgifter och att få en kopia av dem; att få dem rättade eller raderade; att få behandlingen av dem begränsad; att invända mot behandling som grundar sig på ett berättigat intresse; och att få de uppgifter som du har lämnat i ett maskinläsbart format. Du kan när som helst återkalla ett samtycke. Återkallandet påverkar inte lagligheten av behandling som har skett före det. Om du återkallar samtycket till känsliga svar raderas de svaren och ditt filter för religion, och du kan inte matchas med andra användare förrän du samtycker igen.
+Du har rätt att få tillgång till dina personuppgifter och att få en kopia av dem; att få dem rättade eller raderade; att få behandlingen av dem begränsad; att invända mot behandling som grundar sig på ett berättigat intresse; och att få de uppgifter som du har lämnat i ett maskinläsbart format. Du kan när som helst återkalla ett samtycke. Återkallandet påverkar inte lagligheten av behandling som har skett före det. Om du återkallar samtycket till känsliga svar raderas de svaren och dina filter för partier och religion, och du kan inte matchas med andra användare förrän du samtycker igen.
 
 Du kan utöva dessa rättigheter i Kumpa eller genom att skriva till föreningen. Föreningen kan be dig att styrka din identitet.
 

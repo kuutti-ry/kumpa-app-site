@@ -69,8 +69,8 @@ const appModule = (versions: Record<string, string>) =>
   'export const CONSENT_TEXT_HASHES: Readonly<Record<string, string>> = {\n  "terms": "a947eb54ce1338cd",\n};\n';
 
 const APP_TODAY = {
-  privacy: "2026-12-4",
-  special_category: "2026-12-1",
+  privacy: "2027-01-1",
+  special_category: "2027-01-1",
   terms: "2026-12-1",
 };
 
@@ -522,34 +522,34 @@ test("the app at the site's newest versions agrees", () => {
 test("the app at an earlier version of the site's is following, not wrong", () => {
   const pinned: Pinned = {
     ...PINNED,
-    special_category: { ...PINNED.special_category, "2027-01-1": "0123456789abcdef" },
+    special_category: { ...PINNED.special_category, "2099-01-1": "0123456789abcdef" },
   };
   const { problems, behind } = mirror(pinned, APP_TODAY);
   assert.deepEqual(problems, []);
   assert.deepEqual(behind, [
-    "special_category: the app is at 2026-12-1, an earlier version of the site's; it follows with 2027-01-1",
+    "special_category: the app is at 2027-01-1, an earlier version of the site's; it follows with 2099-01-1",
   ]);
 });
 
 test("a new version of the terms or the privacy policy waits for nothing in the app", () => {
   const pinned: Pinned = {
     ...PINNED,
-    terms: { ...PINNED.terms, "2027-01-1": "0123456789abcdef" },
-    privacy: { ...PINNED.privacy, "2027-01-1": "0123456789abcdef" },
+    terms: { ...PINNED.terms, "2099-01-1": "0123456789abcdef" },
+    privacy: { ...PINNED.privacy, "2099-01-1": "0123456789abcdef" },
   };
   const agrees = { problems: [], behind: [] };
   const { special_category } = APP_TODAY;
   // An app that carries no version of the two, one that still does, and one ahead of the site.
   assert.deepEqual(mirror(pinned, { special_category }), agrees);
   assert.deepEqual(mirror(pinned, APP_TODAY), agrees);
-  assert.deepEqual(mirror(PINNED, { ...APP_TODAY, privacy: "2099-01-1" }), agrees);
+  assert.deepEqual(mirror(PINNED, { ...APP_TODAY, privacy: "2099-02-1" }), agrees);
 });
 
 test("the app ahead of the site, without a kind, or with a kind of its own, disagrees", () => {
-  const ahead = mirror(PINNED, { ...APP_TODAY, special_category: "2027-01-1" });
+  const ahead = mirror(PINNED, { ...APP_TODAY, special_category: "2099-01-1" });
   assert.deepEqual(ahead.behind, []);
   assert.deepEqual(ahead.problems, [
-    `special_category: the app is at 2027-01-1, a version the site never published (the site is at ${Object.keys(PINNED.special_category).at(-1)}). The site's text and its version come first; the app follows`,
+    `special_category: the app is at 2099-01-1, a version the site never published (the site is at ${Object.keys(PINNED.special_category).at(-1)}). The site's text and its version come first; the app follows`,
   ]);
   const { special_category: _, ...withoutSensitive } = APP_TODAY;
   assert.deepEqual(mirror(PINNED, withoutSensitive).problems, [
