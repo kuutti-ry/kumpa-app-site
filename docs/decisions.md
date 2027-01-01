@@ -689,3 +689,11 @@ The maintainer's words of 31/12/2026 (kuutti-ry/kumpa-app#960): a deal-breaker o
 - **Everybody is asked again**, for both, and matching waits for the answer. For the privacy policy that is within minutes of the merge (70). The app's CI holds its consent to this site's newest, so the app's change follows the merge here at once (14).
 - **The list is Markdown's own** in `src/content/consents/`, and the app draws the same characters as a list. A line reads "- name: what the profile shows".
 - **Machine-written.** The English binds; the Finnish and the policy's Swedish are an agent's translations.
+
+## 72. Diana on the team, as Graphic Designer (2027-01-01)
+
+The maintainer's word of 1/1/2027: Diana joins the team as Graphic Designer, with the face in focus as the others' are, a LinkedIn, a GitHub and `diana@kumpa.fi`.
+
+- **Diana.** Sixteen people now. By name Diana comes after Denis and before Egor. The role is "Graafinen suunnittelija" in Finnish and "Grafisk formgivare" in Swedish, an agent's words. The photo is cut as 25 says, at 1.85 times the face's height, from a studio portrait of 853 × 1,280 px.
+- **The rows of faces.** Sixteen fill every row of two and of four, and leave one face on the last row of three and four on the last row of six. The counts stay.
+- **"Nearly twenty"** still holds by 65's rule: sixteen faces and three more are nineteen.
