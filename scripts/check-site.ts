@@ -66,6 +66,7 @@ import {
   waitlistIntegrity,
 } from "../src/lib/script-integrity.ts";
 import { LOOK } from "../src/lib/si.ts";
+import { hasAnchor } from "./anchors.ts";
 import { landingProblems } from "./landing.ts";
 import { sidewaysProblems } from "./sideways.ts";
 
@@ -309,8 +310,7 @@ for (const path of pages) {
       }
     }
     if (anchor && file.endsWith(".html")) {
-      const there = readFileSync(file, "utf8");
-      if (!new RegExp(`\\sid="${anchor.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`).test(there)) {
+      if (!hasAnchor(readFileSync(file, "utf8"), anchor)) {
         problems.push(`${page}: ${href} names an anchor that is not there`);
       }
     }

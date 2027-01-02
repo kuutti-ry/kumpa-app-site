@@ -710,3 +710,16 @@ The maintainer's words of 31/12/2026 and 01/01/2027 (kuutti-ry/kumpa-app#958): p
   - A photo picked before the identification is sent to the association, checked and not kept (kuutti-ry/kumpa-app#959). The policy said that nothing was sent before it. The app keeps this check switched off until the policy says so.
 - **Everybody is asked again**, for both, and matching waits for the answer to the consent. For the privacy policy that is within minutes of the merge (70), before the app that asks the new questions is out, so the two go out close together. The app's change follows the merge here at once (14).
 - **Machine-written.** The English binds; the Finnish and the policy's Swedish are an agent's translations.
+
+## 74. How Kumpa works, on the page that said what it knows (2027-01-02)
+
+The maintainer's word of 2/1/2027: `/app/how-it-works/` also explains how the app works: how many likes and shooting stars there are, when somebody comes back, what one can filter by, why a filter asks for one's own answer, and how matching works. The maintainer settled the questions and read the text before its pull request was opened.
+
+- **What is new.** Eighteen questions under four headings: who you see, likes and shooting stars, filters, and when you match. The eleven of 66 and 69 stand below them under two headings of their own, each with the address it had. With twenty-nine questions the page opens with links to its six parts.
+- **The name.** The page is "How Kumpa works", "Näin Kumpa toimii" and "Så fungerar Kumpa" in place of "What Kumpa knows about you", which is now one of its parts. Help links to it by the new name, and still nothing else does.
+- **What it may say.** What the app does, by its own register of decisions (`docs/decisions.md` in kuutti-ry/kumpa-app), checked against its code on the day. Every number here is one of the app's values, which its panel can change, so a change there changes this page: 10 likes a day, a star a week from Monday, 14 days a like waits, 30 people on the Later list, 30 unanswered likes, 30 days and a year after a pass, 90 days after a like or a conversation, 7 deal-breakers, 5, 15 and 50 kilometres, 14 quiet days and 10 waiting conversations.
+- **When it goes out.** With the app's next update in production. The shooting star and "Your choices" are not in the one before it, and the 14 quiet days and the 10 waiting conversations are kuutti-ry/kumpa-app#856.
+- **The 30 unanswered likes.** The app tells nobody that somebody is held back by them. The page says that the rule exists, since "everyone who fits" would not be true without it.
+- **Telia.** The answer about the police says what Telia is: the company that provides the identification service.
+- **The check of links.** `pnpm check:site` refused a link to a heading with an ä, an ö or an å, which Markdown writes encoded in the link and plain in the id. It reads the two as a browser does (`scripts/anchors.ts`).
+- **Machine-written.** The Finnish and the Swedish are an agent's words (rule 4).
