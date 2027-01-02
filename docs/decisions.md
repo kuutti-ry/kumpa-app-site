@@ -623,6 +623,8 @@ The maintainer's word of 21/12/2026, on the People page's "about fifteen volunte
 - **The words.** People and For the media say "nearly twenty" where they said "about fifteen": "lähes kaksikymmentä", "nästan tjugo". The Finnish and the Swedish are an agent's words, so the Swedish People page, read by a native speaker on 22/11/2026, says `machine: true` again (rule 4).
 - **When the faces change**, the number is looked at again by the same rule.
 
+Set aside in part by 75 (02/01/2027): with seventeen faces the words are "about twenty".
+
 ## 66. What Kumpa knows about you, in plain words (2026-12-26)
 
 The maintainer's word of 26/12/2026: what the app does with a person's identity, and what happens when the rules are broken, is explained on the website in plain words, beside the terms and the privacy policy. He chose questions and answers, the address `/app/how-it-works/`, a shorter text than the first draft, and one line on Help leading to it.
@@ -724,3 +726,12 @@ The maintainer's word of 2/1/2027: `/app/how-it-works/` also explains how the ap
 - **Photos before the identification.** The answer about photos says that one picked before the identification is checked and not kept, and that no moderator looks at it then. It said that one can usually ask for that, which is so only afterwards.
 - **The check of links.** `pnpm check:site` refused a link to a heading with an ä, an ö or an å, which Markdown writes encoded in the link and plain in the id. It reads the two as a browser does (`scripts/anchors.ts`).
 - **Machine-written.** The Finnish and the Swedish are an agent's words (rule 4).
+
+## 75. Josefiina on the team, in Marketing, and about twenty volunteers (2027-01-02)
+
+The maintainer's word of 2/1/2027: Josefiina joins the team in Marketing, with a photo, a LinkedIn and `josefiina@kumpa.fi`. There is no GitHub.
+
+- **Josefiina.** Seventeen people now. By name Josefiina comes after Jaakko and before Laura E. The role is "Markkinointi" in Finnish and "Marknadsföring" in Swedish, an agent's words.
+- **The face.** The photo is a close portrait of 960 × 1,280 px with the face left of its middle, so a crop of 1.85 times the face's height (25) would leave the face at the side of its circle. It is cut at 1.6 times instead, from the photo's left edge: the face is nearly in the middle and a little larger, as Laura P's and Laura E's are.
+- **About twenty.** By 65's rule, the faces and three more, the team is at least twenty, so "nearly twenty" no longer holds. People and For the media say "about twenty", "noin kaksikymmentä" and "ungefär tjugo"; the Finnish and the Swedish are an agent's words, and the pages say `machine: true` already.
+- **The rows of faces.** Seventeen leave one face on the last row of two or four, two on the last row of three and five on the last row of six. The counts stay.

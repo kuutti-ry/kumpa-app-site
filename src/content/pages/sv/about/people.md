@@ -4,7 +4,7 @@ description: "Möt de frivilliga som bygger Kumpa och formgivarna bakom appens u
 machine: true
 ---
 
-Nästan tjugo frivilliga arbetar med Kumpa. Många av oss träffades vid Aalto-universitetet, och vi driver projektet självständigt.
+Ungefär tjugo frivilliga arbetar med Kumpa. Många av oss träffades vid Aalto-universitetet, och vi driver projektet självständigt.
 
 @team
 
