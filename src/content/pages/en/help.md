@@ -21,4 +21,4 @@ Open **Settings**, choose **Your account**, then **Download my data**. You can a
 
 ## I want to know how it works
 
-[What Kumpa knows about you](/app/how-it-works/) explains how identification works and what happens if someone breaks the rules.
+[How Kumpa works](/app/how-it-works/) explains who you see, how likes and filters work, what Kumpa knows about you and what happens if someone breaks the rules.

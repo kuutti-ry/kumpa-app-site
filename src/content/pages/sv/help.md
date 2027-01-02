@@ -22,4 +22,4 @@ Du kan anmäla en profil, en bild eller en konversation i appen. Moderatorerna g
 
 ## Jag vill veta hur det fungerar
 
-På sidan [Vad Kumpa vet om dig](/app/how-it-works/) står hur identifieringen fungerar och vad som händer om någon bryter mot reglerna.
+På sidan [Så fungerar Kumpa](/app/how-it-works/) står vilka du ser, hur gillningar och filter fungerar, vad Kumpa vet om dig och vad som händer om någon bryter mot reglerna.

@@ -22,4 +22,4 @@ Avaa **Asetukset**, valitse **Tilisi** ja sitten **Lataa tietoni**. Voit myös [
 
 ## Haluan tietää, miten sovellus toimii
 
-Sivulla [Mitä Kumpa tietää sinusta](/app/how-it-works/) kerrotaan, miten tunnistautuminen toimii ja mitä tapahtuu, jos joku rikkoo sääntöjä.
+Sivulla [Näin Kumpa toimii](/app/how-it-works/) kerrotaan, keitä näet, miten tykkäykset ja suodattimet toimivat, mitä Kumpa tietää sinusta ja mitä tapahtuu, jos joku rikkoo sääntöjä.
