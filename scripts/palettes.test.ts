@@ -14,14 +14,14 @@ import {
   paletteProperties,
 } from "../src/lib/palettes.ts";
 
-// The site in other colours, under /a/, /b/ and /c/ (docs/decisions.md, 76).
+// The site in other colours, under /a/ to /e/ (docs/decisions.md, 76 and 77).
 
 const root = join(import.meta.dirname, "..");
 
 test("a build is of the site itself, or of a palette there is", () => {
   assert.equal(chosen(""), undefined);
   for (const copy of COPIES) assert.equal(chosen(copy), copy);
-  for (const other of ["d", "A", "ab", "toString"]) assert.throws(() => chosen(other), /PALETTE/);
+  for (const other of ["f", "A", "ab", "toString"]) assert.throws(() => chosen(other), /PALETTE/);
 });
 
 test("an address is of a copy only under its folder", () => {
@@ -102,6 +102,71 @@ test("what is read is read in every palette, at 4.5 to 1 or more", () => {
         contrast(words, ground) >= 4.5,
         `${copy}: ${words} on ${ground} is ${contrast(words, ground).toFixed(2)}`,
       );
+    }
+  }
+});
+
+/** A colour as somebody without red, green or blue cones sees it (Machado et al., 2009). */
+const SEEN: Record<string, number[][]> = {
+  protanopia: [
+    [0.152286, 1.052583, -0.204868],
+    [0.114503, 0.786281, 0.099216],
+    [-0.003882, -0.048116, 1.051998],
+  ],
+  deuteranopia: [
+    [0.367322, 0.860646, -0.227968],
+    [0.280085, 0.672501, 0.047413],
+    [-0.01182, 0.04294, 0.968881],
+  ],
+  tritanopia: [
+    [1.255528, -0.076749, -0.178779],
+    [-0.078411, 0.930809, 0.147602],
+    [0.004733, 0.691367, 0.3039],
+  ],
+};
+const seen = (hex: string, sight: number[][]) => {
+  const light = [1, 3, 5].map((at) => {
+    const value = Number.parseInt(hex.slice(at, at + 2), 16) / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  });
+  return `#${sight
+    .map((row) => {
+      const value = Math.min(
+        1,
+        Math.max(
+          0,
+          row.reduce((sum, w, at) => sum + w * (light[at] ?? 0), 0),
+        ),
+      );
+      const shown = value <= 0.0031308 ? 12.92 * value : 1.055 * value ** (1 / 2.4) - 0.055;
+      return Math.round(shown * 255)
+        .toString(16)
+        .padStart(2, "0");
+    })
+    .join("")}`;
+};
+
+test("words and the button to the app are read by people who are colour blind", () => {
+  // Navy on the brighter pink holds 4.5 to 1, and 3.1 to an eye without red cones.
+  assert.ok(
+    contrast(seen("#140d40", SEEN.protanopia ?? []), seen("#f02283", SEEN.protanopia ?? [])) < 3.2,
+  );
+  for (const copy of COPIES) {
+    const p = PALETTES[copy];
+    const read: [string, string][] = [
+      [p.onWay, p.way],
+      [p.on, p.lime],
+      [p.ink, p.ground],
+      [p.link, p.ground],
+      [p.quiet, p.ground],
+      ["#ffffff", p.action],
+    ];
+    for (const [words, ground] of read) {
+      assert.ok(contrast(words, ground) >= 4.5, `${copy}: ${words} on ${ground}`);
+      for (const [name, sight] of Object.entries(SEEN)) {
+        const held = contrast(seen(words, sight), seen(ground, sight));
+        assert.ok(held >= 4.5, `${copy}: ${words} on ${ground} is ${held.toFixed(2)} with ${name}`);
+      }
     }
   }
 });

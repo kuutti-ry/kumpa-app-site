@@ -29,7 +29,7 @@ function drawn(file: string, svg: string, p: Palette): string {
     // the same palette, its like button as the screens draw it.
     const trailed = replaceLast(svg, INK, p.ink);
     const like = trailed
-      .replace("#567EDB", dark ? p.lime : p.coral)
+      .replace("#567EDB", p.like ?? (dark ? p.lime : p.coral))
       .replace(`stroke="${CREAM}" stroke-width="8.18"`, `stroke="${p.on}" stroke-width="8.18"`);
     if (!dark) return like;
     const screen = like.indexOf('<g clip-path="url(#si-phone-screen)">');
@@ -47,15 +47,15 @@ function drawn(file: string, svg: string, p: Palette): string {
 
 /** One of the site's drawings (public/si-art/) in a palette's colours. */
 export function redraw(file: string, svg: string, p: Palette): string {
-  const { lime, lavender, sky, orange } = { ...p, ...p.art };
+  const { lime, lavender, sky, orange, coral, shape } = { ...p, ...p.art };
   const shared: Record<string, string> = {
     [INK]: p.on,
     // What is cream in a drawing is paper: the page's own on a light page.
     [CREAM]: p.scheme === "dark" ? p.ink : p.ground,
     "#E1FE22": lime,
     "#E4FE22": lime,
-    "#804DFD": p.shape,
-    "#A684CB": "#9c7fd1",
+    "#804DFD": shape,
+    "#A684CB": p.art?.bar ?? "#9c7fd1",
     "#D6ACFD": lavender,
     "#D8AEFD": lavender,
     "#D9AEFD": lavender,
@@ -68,7 +68,8 @@ export function redraw(file: string, svg: string, p: Palette): string {
     "#92D0F0": sky,
     "#8ECEEF": sky,
   };
-  let out = drawn(file, svg, p);
+  // A shape in coral may be calmer than the point colour; a stroke in it is that colour.
+  let out = drawn(file, svg, p).replaceAll('fill="#FF8469"', `fill="${coral}"`);
   for (const [from, to] of Object.entries(shared)) out = out.replaceAll(from, to);
   return out;
 }
