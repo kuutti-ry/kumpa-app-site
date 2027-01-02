@@ -36,6 +36,10 @@
  * - A page is painted once, as it stays (docs/decisions.md, 44): it asks in
  *   its head for the fonts its first screen draws and no other, and the
  *   waiting list's script holds the first paint until it has run.
+ * - The site once more in other colours, under /a/, /b/ and /c/ (76), is every
+ *   page of the site and word for word the same but for its colours. Its links
+ *   stay inside the copy, search engines leave it alone, and no page of the
+ *   site links to it.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -58,6 +62,7 @@ import {
   TEXT_OF,
 } from "../src/lib/consent.ts";
 import { fingerprinted } from "../src/lib/fingerprint.ts";
+import { COPIES, copyOf } from "../src/lib/palettes.ts";
 import { redirects } from "../src/lib/redirects.ts";
 import { fontsAskedFirst, SAIGA_DIR, SAIGA_FILES } from "../src/lib/saiga.ts";
 import {
@@ -95,6 +100,15 @@ const fileOf = (address: string): string | null => {
   return existsSync(file) && !statSync(file).isDirectory() ? file : null;
 };
 
+/** What a page in other colours may differ in from the site's own, taken out of both. */
+const withoutColours = (html: string, copy: string) =>
+  html
+    .replace(` data-palette="${copy}"`, "")
+    .replace(/<meta name="(?:robots|theme-color)"[^>]*>/g, "")
+    .replace(`<link rel="stylesheet" href="/${copy}/palette.css">`, "")
+    .replaceAll(`"/${copy}/`, '"/')
+    .replace(/>\s+</g, "><");
+
 const attribute = (tag: string, name: string) =>
   new RegExp(`\\s${name}="([^"]*)"`, "i").exec(tag)?.[1];
 
@@ -123,6 +137,25 @@ for (const path of pages) {
     if (/<script\b/i.test(html) || !html.includes(`url=${destination}"`) || !fileOf(destination))
       problems.push(`${page}: expected a static redirect to ${destination}`);
     continue;
+  }
+  // A page of the site in other colours is that page but for them (76), so
+  // what is asked of the site's own by its address is asked of it too.
+  const copy = copyOf(here);
+  const own = copy ? here.slice(copy.length + 1) : here;
+  const palette = attribute(/<html\b[^>]*>/.exec(html)?.[0] ?? "", "data-palette");
+  if (palette !== copy) problems.push(`${page}: in the colours of ${palette ?? "the site"}`);
+  if (copy) {
+    const twin = fileOf(own);
+    if (!html.includes(`<link rel="stylesheet" href="/${copy}/palette.css">`))
+      problems.push(`${page}: without its palette`);
+    if (!/<meta name="robots" content="noindex"/.test(html))
+      problems.push(`${page}: a copy of the site that does not say noindex`);
+    if (!twin || withoutColours(readFileSync(twin, "utf8"), copy) !== withoutColours(html, copy))
+      problems.push(`${page}: differs from ${own} in more than its colours`);
+  } else if (page !== "/404.html") {
+    for (const each of COPIES) {
+      if (!fileOf(`/${each}${here}`)) problems.push(`${page}: not in the copy under /${each}/`);
+    }
   }
   // Every page wears the site's look (docs/decisions.md, 52).
   if (/<html\b[^>]*\sclass="([^"]*)"/.exec(html)?.[1] !== LOOK) {
@@ -156,7 +189,7 @@ for (const path of pages) {
     if (order.join(" ") !== every.join(" "))
       problems.push(`${page}: the app page's parts come as ${order.join(" ")}`);
   }
-  const hasWaitlist = here === "/" || here === "/app/";
+  const hasWaitlist = own === "/" || own === "/app/";
   const forms = [...html.matchAll(/<form\b[^>]*>/gi)];
   if (
     forms.length !== (hasWaitlist ? LOCALES.length : 0) ||
@@ -194,7 +227,7 @@ for (const path of pages) {
   }
 
   const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
-  const hasStatus = here === "/about/" || here === "/about/details/";
+  const hasStatus = own === "/about/" || own === "/about/details/";
   const expected = [{ file: "language.js", integrity: languageIntegrity }];
   if (hasStatus) expected.push({ file: "status.js", integrity: statusIntegrity });
   if (hasWaitlist) expected.push({ file: "waitlist.js", integrity: waitlistIntegrity });
@@ -301,8 +334,13 @@ for (const path of pages) {
       }
       file = target.endsWith("/") ? join(dist, target, "index.html") : join(dist, target);
       // No page links to one that is reached by its address only (docs/decisions.md, 63).
-      if (ADDRESS_ONLY.some((slug) => target === `/${slug}/`)) {
+      if (ADDRESS_ONLY.some((slug) => target === `/${slug}/` || target === `/${copy}/${slug}/`)) {
         problems.push(`${page}: a link to ${target}, which is reached by its address only`);
+      }
+      if (target.endsWith("/") && copyOf(target) !== copy) {
+        problems.push(
+          `${page}: a link to ${target}, ${copy ? `out of the copy under /${copy}/` : "a copy of the site"}`,
+        );
       }
       if (!existsSync(file) || statSync(file).isDirectory()) {
         problems.push(`${page}: ${href} leads nowhere`);

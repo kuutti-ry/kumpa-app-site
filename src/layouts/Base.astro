@@ -7,6 +7,7 @@ import { DEFAULT_LOCALE, HIDDEN_LOCALES, LOCALES, type Locale, pathOf } from "..
 import { LANGUAGE_NAME, t } from "../i18n/ui.ts";
 import { fingerprinted } from "../lib/fingerprint.ts";
 import { LINKS } from "../lib/links.ts";
+import { chosen, PALETTES } from "../lib/palettes.ts";
 import { fontsAskedFirst, hasSaiga } from "../lib/saiga.ts";
 import { languageIntegrity, statusIntegrity, waitlistIntegrity } from "../lib/script-integrity.ts";
 import { LOOK } from "../lib/si.ts";
@@ -17,6 +18,8 @@ interface Props {
   noindex?: boolean | undefined;
 }
 const { slug, head, noindex } = Astro.props;
+// The site in other colours, under an address of its own (docs/decisions.md, 76).
+const palette = chosen();
 const title = (locale: Locale) => (slug ? `${head[locale].title} · Kumpa` : head[locale].title);
 const site = Astro.site ?? new URL("https://kumpa.fi");
 const hasWaitlist = slug === "" || slug === "app";
@@ -29,20 +32,21 @@ const each = (value: (locale: Locale) => string) =>
 ---
 
 <!doctype html>
-<html lang="fi" class={LOOK} data-page={slug || "home"}>
+<html lang="fi" class={LOOK} data-page={slug || "home"} data-palette={palette}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {fontsAskedFirst(true).map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />)}
     <title {...each(title)}>{title(DEFAULT_LOCALE)}</title>
     <meta name="description" content={head[DEFAULT_LOCALE].description} {...each((locale) => head[locale].description)} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {(noindex || palette) && <meta name="robots" content="noindex" />}
     {slug !== "404" && <link rel="canonical" href={new URL(pathOf("fi", slug), site).href} />}
     {hasSaiga() && <link rel="stylesheet" href="/fonts/saiga.css" />}
     <link rel="icon" type="image/png" sizes="48x48" href={fingerprinted("/favicon.png")} />
     <link rel="icon" type="image/svg+xml" href={fingerprinted("/favicon.svg")} />
     <link rel="apple-touch-icon" href={fingerprinted("/apple-touch-icon.png")} />
-    <meta name="theme-color" content="#fff6f0" />
+    <meta name="theme-color" content={palette ? PALETTES[palette].ground : "#fff6f0"} />
+    {palette && <link rel="stylesheet" href={`/${palette}/palette.css`} />}
     <meta property="og:title" content={title("fi")} />
     <meta property="og:description" content={head.fi.description} />
     <meta property="og:type" content="website" />

@@ -735,3 +735,16 @@ The maintainer's word of 2/1/2027: Josefiina joins the team in Marketing, with a
 - **The face.** The photo is a close portrait of 960 × 1,280 px with the face left of its middle, so a crop of 1.85 times the face's height (25) would leave the face at the side of its circle. It is cut at 1.6 times instead, from the photo's left edge: the face is nearly in the middle and a little larger, as Laura P's and Laura E's are.
 - **About twenty.** By 65's rule, the faces and three more, the team is at least twenty, so "nearly twenty" no longer holds. People and For the media say "about twenty", "noin kaksikymmentä" and "ungefär tjugo"; the Finnish and the Swedish are an agent's words, and the pages say `machine: true` already.
 - **The rows of faces.** Seventeen leave one face on the last row of two or four, two on the last row of three and five on the last row of six. The counts stay.
+
+## 76. The whole site in three other palettes, to compare (2027-01-02)
+
+The maintainer's word of 2/1/2027: the site goes up in three other palettes, at `/a/`, `/b/` and `/c/` after its own address, so that the team compares them as pages and not as swatches.
+
+- **The three.** A is light: cream, purple, lime and coral. B is the same family on dark indigo. C is white with navy, blue, cream and pink. The colours and where each goes are `src/lib/palettes.ts` and `src/styles/palette.css`.
+- **The site itself does not change.** Its pages, its style sheet and its pictures are the same files as before.
+- **Every page is there**, in every language, word for word the same. `pnpm check:site` compares each page of a copy with the site's own and refuses a difference other than the colours. Links stay inside the copy.
+- **Found by address only.** No page links to a copy, the sitemap names none, every page of one says `noindex` and names the site's own page as its canonical.
+- **The forms and the status panel are the real ones.** An address given to the waiting list on a copy is on the waiting list.
+- **The build.** `pnpm build` makes the copies after the site (`scripts/build-palettes.ts`). A style sheet cannot recolour a drawing that is a file, so each copy has its drawings made in its own colours (`src/lib/palette-art.ts`). The flat shapes behind the woman in the home page's photo are part of the photo: C has its own file of it (`src/palette-art/c/`), with the shapes recoloured and the person untouched. A and B have the site's.
+- **Contrast.** Words hold 4.5 to 1 in all three, and a test counts it. In C neither white nor navy does on the blue, so nothing small is written on it. Who asks their system for more contrast gets the site's own high-contrast colours.
+- **Until a palette is chosen.** Then the copies go, with this build step, and the chosen one becomes the site's look.
