@@ -1,6 +1,6 @@
 /*
  * Where a palette of src/lib/palettes.ts puts its colours, on the copies of the
- * site under /a/, /b/ and /c/ (docs/decisions.md, 76). Each copy links it as
+ * site under /a/ to /e/ (docs/decisions.md, 76 and 77). Each copy links it as
  * its own palette.css, after the palette's colours; the site itself has nothing
  * of it.
  *
@@ -24,7 +24,6 @@ html.si[data-palette]
   :is(
     .waitlist,
     .notice,
-    .explore-app,
     .tag,
     .about-jumps a,
     .calm-contact .calm-card,
@@ -51,6 +50,19 @@ html.si[data-palette] body:has(#lang-en:checked) label[for="lang-en"] {
   box-shadow: inset 0 0 0 2px var(--p-on);
 }
 
+/* On light beige, beige says too little of what is chosen: navy says it. */
+html.si[data-palette][data-palette="d"] :is(.site-nav a[aria-current], .site-menu[open] > summary) {
+  background: var(--p-ink);
+  color: var(--p-ground);
+}
+
+html.si[data-palette="d"] body:has(#lang-fi:checked) label[for="lang-fi"],
+html.si[data-palette="d"] body:has(#lang-sv:checked) label[for="lang-sv"],
+html.si[data-palette="d"] body:has(#lang-en:checked) label[for="lang-en"] {
+  background: var(--p-ink);
+  color: var(--p-ground);
+}
+
 /* --- The point colour ------------------------------------------------------ */
 
 /* The strokes are a mask, so they take a colour where they stand. */
@@ -68,12 +80,22 @@ html.si[data-palette]:not([data-page^="legal"])
 }
 
 html.si[data-palette] .explore-app {
-  background: var(--p-coral);
+  --si-ink: var(--p-onWay);
+  --si-line: 3px solid var(--p-on);
+  background: var(--p-way);
+  color: var(--p-onWay);
   box-shadow: 0 5px 0 var(--p-drop);
 }
 
 html.si[data-palette] .explore-app:hover {
+  --si-ink: var(--p-on);
   background: var(--p-lime);
+  color: var(--p-on);
+}
+
+/* A strip with words on it is not in the point colour, which not everybody reads on. */
+html.si[data-palette] .service-status[data-state="degraded"] {
+  --status-tint: var(--p-orange);
 }
 
 /* --- The waiting list ------------------------------------------------------ */
@@ -86,9 +108,9 @@ html.si[data-palette] .waitlist-fields :is(input, button) {
   box-shadow: 0 5px 0 var(--p-actionHover);
 }
 
-/* Where there is no purple, an example in the field is not purple either. */
-html.si[data-palette="c"] .waitlist-fields input::placeholder {
-  color: var(--p-quiet);
+/* Where there is no purple, an example in the field, which is white in both themes, is grey. */
+html.si:not([data-palette="a"], [data-palette="b"]) .waitlist-fields input::placeholder {
+  color: #5a5670;
 }
 
 html.si[data-palette] .waitlist-fields button:hover:enabled {
@@ -146,23 +168,23 @@ html.si[data-palette] .team-face {
 /* --- On a dark page -------------------------------------------------------- */
 
 /* The picture was cut out for a light page: its pale edge is trimmed. */
-html.si[data-palette="b"] .si-man {
+html.si:is([data-palette="b"], [data-palette="e"]) .si-man {
   mask: url("/si-art/man.webp") center / 95% 95% no-repeat;
 }
 
 /* The badge is a thin blue drawing, not ours to recolour. */
-html.si[data-palette="b"] .member-badge img {
+html.si:is([data-palette="b"], [data-palette="e"]) .member-badge img {
   border-radius: 50%;
   background: var(--p-ink);
 }
 
 /* A code is read dark on light, by every reader. */
-html.si[data-palette="b"] .links-qr img {
+html.si:is([data-palette="b"], [data-palette="e"]) .links-qr img {
   padding: 0.6rem;
   border-radius: 0.75rem;
   background: var(--p-ink);
 }
 
-html.si[data-palette="b"] .links-home:hover {
+html.si:is([data-palette="b"], [data-palette="e"]) .links-home:hover {
   background: var(--p-lime);
 }

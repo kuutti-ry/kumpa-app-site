@@ -36,7 +36,7 @@
  * - A page is painted once, as it stays (docs/decisions.md, 44): it asks in
  *   its head for the fonts its first screen draws and no other, and the
  *   waiting list's script holds the first paint until it has run.
- * - The site once more in other colours, under /a/, /b/ and /c/ (76), is every
+ * - The site once more in other colours, under /a/ to /e/ (76, 77), is every
  *   page of the site and word for word the same but for its colours. Its links
  *   stay inside the copy, search engines leave it alone, and no page of the
  *   site links to it.

@@ -1,9 +1,10 @@
 /**
- * The whole site once more in other colours, to look at side by side: /a/, a
- * light palette, /b/, a dark one, and /c/, a light one in navy, blue, cream
- * and pink (docs/decisions.md, 76). Every page, text and script is the site's
- * own; only colours differ. A colour is changed here and nowhere else: each
- * copy's style sheet and drawings are made from it (scripts/build-palettes.ts).
+ * The whole site once more in other colours, to look at side by side (docs/
+ * decisions.md, 76 and 77): /a/, light, /b/, dark, /c/, light in navy, blue,
+ * cream and pink, and that palette calmer, as a light theme, /d/, and a dark
+ * one, /e/. Every page, text and script is the site's own; only colours
+ * differ. A colour is changed here and nowhere else: each copy's style sheet
+ * and drawings are made from it (scripts/build-palettes.ts).
  */
 export interface Palette {
   name: string;
@@ -27,6 +28,9 @@ export interface Palette {
   lime: string;
   /** The point colour. */
   coral: string;
+  /** The button to the app, and its words: read by everybody, however they see red and green. */
+  way: string;
+  onWay: string;
   /** Extras: one place each, never a main colour. */
   lavender: string;
   sky: string;
@@ -38,11 +42,16 @@ export interface Palette {
   /** The large shape behind the picture, and the footer's left wave. */
   shape: string;
   wave: string;
-  /** What a drawing has in place of a colour above, where a shape may be louder than a ground for words. */
-  art?: Partial<Record<"lime" | "lavender" | "sky" | "orange", string>>;
+  /**
+   * What a drawing has in place of a colour above, where a shape may be louder
+   * than a ground for words, or calmer than the point colour.
+   */
+  art?: Partial<Record<"lime" | "lavender" | "sky" | "orange" | "coral" | "shape" | "bar", string>>;
+  /** The like button on the drawn phone, where it is not what the scheme gives it. */
+  like?: string;
 }
 
-export const COPIES = ["a", "b", "c"] as const;
+export const COPIES = ["a", "b", "c", "d", "e"] as const;
 export type Copy = (typeof COPIES)[number];
 
 export const PALETTES: Record<Copy, Palette> = {
@@ -62,6 +71,8 @@ export const PALETTES: Record<Copy, Palette> = {
     actionHover: "#241050",
     lime: "#edf262",
     coral: "#ed8867",
+    way: "#ed8867",
+    onWay: "#241050",
     lavender: "#cf9bfa",
     sky: "#bfe6fa",
     orange: "#fc9331",
@@ -87,6 +98,8 @@ export const PALETTES: Record<Copy, Palette> = {
     actionHover: "#221250",
     lime: "#e3f15c",
     coral: "#ff8469",
+    way: "#ff8469",
+    onWay: "#221250",
     lavender: "#cf9bfa",
     sky: "#bfe6fa",
     orange: "#fc9331",
@@ -111,7 +124,9 @@ export const PALETTES: Record<Copy, Palette> = {
     action: "#140d40",
     actionHover: "#0d0a26",
     lime: "#f2ead0",
-    coral: "#f02b92",
+    coral: "#f02283",
+    way: "#c81068",
+    onWay: "#ffffff",
     lavender: "#c9d8f5",
     sky: "#c9d8f5",
     orange: "#fbcfe4",
@@ -122,11 +137,81 @@ export const PALETTES: Record<Copy, Palette> = {
     wave: "#4174d9",
     // Neither white nor navy is read on the blue in small print (4.4 and 4.1
     // to 1), so it is drawn with and never written on.
-    art: { lavender: "#4174d9", orange: "#f02b92" },
+    art: { lavender: "#4174d9", orange: "#f02283", bar: "#8ba9e8" },
+  },
+  // D and E are one palette in a light theme and a dark one: beige, navy, and
+  // pink for the point colour alone, so no large shape is pink.
+  d: {
+    name: "D",
+    scheme: "light",
+    ground: "#faf5e6",
+    card: "#ffffff",
+    ink: "#140d40",
+    quiet: "#5a5670",
+    line: "#140d40",
+    hairline: "#ddd0a8",
+    drop: "#140d40",
+    on: "#140d40",
+    link: "#2b5cbf",
+    action: "#140d40",
+    actionHover: "#2b5cbf",
+    lime: "#f2ead0",
+    coral: "#f02283",
+    way: "#c81068",
+    onWay: "#ffffff",
+    lavender: "#c9d8f5",
+    sky: "#c9d8f5",
+    orange: "#e8dbb3",
+    lavenderSoft: "#e4ecfa",
+    skySoft: "#e4ecfa",
+    orangeSoft: "#f2ead0",
+    shape: "#4174d9",
+    wave: "#4174d9",
+    art: {
+      lavender: "#4174d9",
+      orange: "#c9d8f5",
+      coral: "#c9d8f5",
+      shape: "#140d40",
+      bar: "#8ba9e8",
+    },
+  },
+  e: {
+    name: "E",
+    scheme: "dark",
+    ground: "#140d40",
+    card: "#241b5e",
+    ink: "#f2ead0",
+    quiet: "#b9b4d6",
+    line: "#7f9be6",
+    hairline: "#3a3180",
+    drop: "#2b5cbf",
+    on: "#140d40",
+    link: "#96bbfe",
+    action: "#140d40",
+    actionHover: "#2b5cbf",
+    lime: "#f2ead0",
+    coral: "#f02283",
+    way: "#c81068",
+    onWay: "#ffffff",
+    lavender: "#c9d8f5",
+    sky: "#c9d8f5",
+    orange: "#e8dbb3",
+    lavenderSoft: "#2c2370",
+    skySoft: "#263a7a",
+    orangeSoft: "#2c2370",
+    shape: "#2b5cbf",
+    wave: "#4174d9",
+    art: {
+      lavender: "#4174d9",
+      orange: "#4174d9",
+      coral: "#96bbfe",
+      bar: "#8ba9e8",
+    },
+    like: "#f02283",
   },
 };
 
-/** The copy this build is of: PALETTE=a, b or c; none is the site itself. */
+/** The copy this build is of: PALETTE=a to e; none is the site itself. */
 export function chosen(name = process.env.PALETTE): Copy | undefined {
   if (!name) return undefined;
   const copy = COPIES.find((one) => one === name);

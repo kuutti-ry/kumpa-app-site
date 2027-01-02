@@ -748,3 +748,14 @@ The maintainer's word of 2/1/2027: the site goes up in three other palettes, at 
 - **The build.** `pnpm build` makes the copies after the site (`scripts/build-palettes.ts`). A style sheet cannot recolour a drawing that is a file, so each copy has its drawings made in its own colours (`src/lib/palette-art.ts`). The flat shapes behind the woman in the home page's photo are part of the photo: C has its own file of it (`src/palette-art/c/`), with the shapes recoloured and the person untouched. A and B have the site's.
 - **Contrast.** Words hold 4.5 to 1 in all three, and a test counts it. In C neither white nor navy does on the blue, so nothing small is written on it. Who asks their system for more contrast gets the site's own high-contrast colours.
 - **Until a palette is chosen.** Then the copies go, with this build step, and the chosen one becomes the site's look.
+
+## 77. Two more palettes: one in a light theme and a dark one (2027-01-02)
+
+The maintainer's word of 2/1/2027, after the team had looked at the three of 76: `/d/` and `/e/` are one palette in its two themes. Beige is the light ground, navy the dark one, and pink is the point colour in both.
+
+- **Pink is small.** In C it was also the largest shapes: behind the woman, under that picture and on the drawn phone. In D and E those are blue, navy and beige, and pink is the way to the app, the like, and the strokes beside a headline.
+- **What is chosen** is navy on the light theme and beige on the dark one, where A and B use lime.
+- **The ground of D** is a lighter beige than the palette's own, so that a card and a panel show on it.
+- **The pink is `#f02283`**, the designer's newest, in C too, which had `#f02b92`. C's drawn phone lost the few purple bars that were left in it.
+- **The button to the app is read by everybody.** Navy on the pink falls to 3.1 to 1 for an eye without red cones, and white on it is 3.3 for one without green. So in C, D and E the button is a deeper pink, `#c81068`, with white words: 4.75 or more in every case. A's button has a darker purple for its words. A test counts this for the button, the ordinary words and the fills in lime's place, in every palette and for three kinds of colour blindness. The brighter pink carries no words.
+- **The rest is as 76 says**: the same pages and words, found by address only, gone when a palette is chosen.

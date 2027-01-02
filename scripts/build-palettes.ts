@@ -1,6 +1,6 @@
 /**
- * The site once more in each palette of src/lib/palettes.ts, under /a/, /b/
- * and /c/ (docs/decisions.md, 76). `pnpm build` runs it after the site is
+ * The site once more in each palette of src/lib/palettes.ts, under /a/ to
+ * /e/ (docs/decisions.md, 76 and 77). `pnpm build` runs it after the site is
  * built: each copy is built apart and only what differs from the site is put
  * into dist/, its pages with their links kept inside the copy, its style sheets
  * and its drawings. Scripts, fonts and the rest are the site's own files, and
