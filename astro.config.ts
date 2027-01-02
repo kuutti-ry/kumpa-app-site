@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import { chosen } from "./src/lib/palettes.ts";
 import { redirects } from "./src/lib/redirects.ts";
 
 // The public API is read server-to-server. Amplify uses the same exact-path
@@ -19,6 +20,7 @@ export default defineConfig({
   output: "static",
   trailingSlash: "always",
   build: { format: "directory", inlineStylesheets: "never" },
-  redirects,
+  // An old address leads to the site, never to a copy in other colours.
+  redirects: chosen() ? {} : redirects,
   devToolbar: { enabled: false },
 });

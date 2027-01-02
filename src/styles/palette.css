@@ -1,0 +1,168 @@
+/*
+ * Where a palette of src/lib/palettes.ts puts its colours, on the copies of the
+ * site under /a/, /b/ and /c/ (docs/decisions.md, 76). Each copy links it as
+ * its own palette.css, after the palette's colours; the site itself has nothing
+ * of it.
+ *
+ * Coral is the point colour: the way to the app, and the strokes beside a
+ * headline. The extras have one place each: lavender the tags and the second
+ * step, sky the third step, the association's card and a table's head, orange
+ * a notice and the band of pictures.
+ */
+
+html.si[data-palette] {
+  --si-field: #fff;
+  --si-line: 3px solid var(--p-line);
+  --si-drop: 0 5px 0 var(--p-drop);
+}
+
+/*
+ * A bright fill carries the palette's own dark, whatever the page's words are:
+ * on a dark page the page's ink is cream, and cream on lime is not read.
+ */
+html.si[data-palette]
+  :is(
+    .waitlist,
+    .notice,
+    .explore-app,
+    .tag,
+    .about-jumps a,
+    .calm-contact .calm-card,
+    .calm-details .calm-card,
+    .site-nav a[aria-current],
+    .site-menu[open] > summary,
+    .site-menu > summary:hover,
+    .links > ul > li:first-child > a,
+    .service-status-actions button:hover:enabled,
+    .service-status:is([data-state="ok"], [data-state="degraded"]) .service-status-summary
+  ) {
+  --si-ink: var(--p-on);
+  --si-line: 3px solid var(--p-on);
+  --foreground: var(--p-on-channels);
+  --muted-foreground: var(--p-on-channels);
+  --primary: var(--p-on-channels);
+  color: var(--p-on);
+}
+
+html.si[data-palette] body:has(#lang-fi:checked) label[for="lang-fi"],
+html.si[data-palette] body:has(#lang-sv:checked) label[for="lang-sv"],
+html.si[data-palette] body:has(#lang-en:checked) label[for="lang-en"] {
+  color: var(--p-on);
+  box-shadow: inset 0 0 0 2px var(--p-on);
+}
+
+/* --- The point colour ------------------------------------------------------ */
+
+/* The strokes are a mask, so they take a colour where they stand. */
+html.si[data-palette] h1::after,
+html.si[data-palette]:not([data-page^="legal"]) :is(.prose, .hero) h2:not(.documents *)::after {
+  background: var(--p-coral);
+  mask: url("/si-art/rays.svg") center / contain no-repeat;
+}
+
+html.si[data-palette]:not([data-page^="legal"])
+  :is(.prose, .hero)
+  :is(.waitlist, .calm-card)
+  h2::after {
+  background: var(--p-on);
+}
+
+html.si[data-palette] .explore-app {
+  background: var(--p-coral);
+  box-shadow: 0 5px 0 var(--p-drop);
+}
+
+html.si[data-palette] .explore-app:hover {
+  background: var(--p-lime);
+}
+
+/* --- The waiting list ------------------------------------------------------ */
+
+html.si[data-palette] .waitlist-fields button {
+  color: #fff;
+}
+
+html.si[data-palette] .waitlist-fields :is(input, button) {
+  box-shadow: 0 5px 0 var(--p-actionHover);
+}
+
+/* Where there is no purple, an example in the field is not purple either. */
+html.si[data-palette="c"] .waitlist-fields input::placeholder {
+  color: var(--p-quiet);
+}
+
+html.si[data-palette] .waitlist-fields button:hover:enabled {
+  background: var(--p-actionHover);
+}
+
+/* --- The extras ------------------------------------------------------------ */
+
+html.si[data-palette] .calm-details .calm-card {
+  background: var(--p-sky);
+  box-shadow: 0 5px 0 var(--p-drop);
+}
+
+html.si[data-palette] .prose th {
+  background: var(--p-skySoft);
+}
+
+html.si[data-palette] .calm > section > .calm-band {
+  background: var(--p-orangeSoft);
+}
+
+html.si[data-palette] .notice {
+  background: var(--p-orange);
+}
+
+/* The ways into a page's parts, in the extras' order, as a card's interests. */
+html.si[data-palette] .about-jumps li:nth-child(3n + 2) a {
+  background: var(--p-sky);
+}
+
+html.si[data-palette] .about-jumps li:nth-child(3n) a {
+  background: var(--p-orange);
+}
+
+html.si[data-palette] .about-jumps li a:hover {
+  background: var(--p-lime);
+}
+
+html.si[data-palette] .prose blockquote {
+  border-inline-start-color: var(--p-coral);
+}
+
+html.si[data-palette] .team > li:nth-child(4n + 2) .team-face {
+  background: var(--p-skySoft);
+}
+
+html.si[data-palette] .team > li:nth-child(4n + 3) .team-face {
+  background: var(--p-orangeSoft);
+}
+
+html.si[data-palette] .team-face {
+  border-color: var(--p-line);
+}
+
+/* --- On a dark page -------------------------------------------------------- */
+
+/* The picture was cut out for a light page: its pale edge is trimmed. */
+html.si[data-palette="b"] .si-man {
+  mask: url("/si-art/man.webp") center / 95% 95% no-repeat;
+}
+
+/* The badge is a thin blue drawing, not ours to recolour. */
+html.si[data-palette="b"] .member-badge img {
+  border-radius: 50%;
+  background: var(--p-ink);
+}
+
+/* A code is read dark on light, by every reader. */
+html.si[data-palette="b"] .links-qr img {
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  background: var(--p-ink);
+}
+
+html.si[data-palette="b"] .links-home:hover {
+  background: var(--p-lime);
+}
