@@ -25,6 +25,16 @@ Poikkeuksia on yksi. Jos jollakulla on 30 tykkäystä, joihin hän ei ole vastan
 
 Ensin ne, jotka ovat lähettäneet sinulle tähdenlennon, ja sitten ne, jotka ovat tykänneet sinusta. Heidän jälkeensä tulevat uudet ihmiset, lähimmät ensin. Jos etäisyys on suunnilleen sama, ensin tulevat ne, jotka ovat koulutukseltaan, alkoholinkäytöltään ja huumeisiin suhtautumiseltaan eniten kaltaisiasi. Viimeisenä näet ne, jotka olet nähnyt jo aiemmin.
 
+### Milloin muut alkavat nähdä minut?
+
+Kun profiilissasi on perustiedot, kuten pituus, koulutus ja kielet, sekä kaksi hyväksyttyä kuvaa ja vastaukset kolmeen kysymykseen. Sitä ennen et itsekään näe ketään.
+
+### Mitä muut näkevät minusta?
+
+Nimesi, ikäsi, sukupuolesi, pituutesi, kuvasi ja suurpiirteinen asuinpaikkasi näkyvät aina kortillasi, samoin kysymykset, joihin olet vastannut. Useimmista muista asioista päätät itse. Koulutuksesi, uskontosi ja puolueet, joita voisit äänestää, eivät näy kortillasi, ennen kuin valitset niin. Kenellekään ei koskaan näytetä, mitä sukupuolta olevia ja minkä ikäisiä ihmisiä haluat tavata, kuinka paljon juot alkoholia tai miten suhtaudut huumeisiin.
+
+Jos teillä on yhteisiä kiinnostuksen kohteita tai kieliä tai sama oppilaitos tai kilta, ne on merkitty korttiin. Yhteiset kiinnostuksen kohteet näkyvät ensimmäisinä.
+
 ### Pisteyttääkö Kumpa ihmisiä?
 
 Ei. Kumpa ei arvioi kenenkään ulkonäköä tai suosiota, eikä näkyvyyttä voi ostaa.
@@ -131,6 +141,8 @@ Moderaattorit voivat nähdä profiilisi ja kaikki kuvasi, myös piilottamasi, ja
 ### Kuka tarkistaa kuvani?
 
 Jokainen profiilikuva tarkistetaan automaattisesti, ennen kuin kukaan muu näkee sen. Amazonin kuvantunnistus etsii kuvasta esimerkiksi alastomuutta ja väkivaltaa ja tarkistaa, että siinä näkyvät yhdet kasvot. Jos tulos on epävarma, moderaattori katsoo kuvan. Jos automaattinen tarkistus hylkää kuvan, näet syyn ja voit yleensä pyytää moderaattoria katsomaan kuvan uudelleen. Tarkistus ei pysty kertomaan, oletko kuvassa sinä. Se tekee kuvasta myös lyhyen kuvauksen niille, jotka eivät näe kuvaa.
+
+Myös ennen tunnistautumista lisäämäsi kuvat tarkistetaan heti, mutta niitä ei tallenneta. Jos kuva hylätään siinä vaiheessa, et voi pyytää moderaattoria katsomaan sitä.
 
 Myös keskustelussa lähettämäsi kuva tarkistetaan automaattisesti, mutta moderaattorit näkevät sen vain, jos keskustelusta tehdään ilmoitus.
 

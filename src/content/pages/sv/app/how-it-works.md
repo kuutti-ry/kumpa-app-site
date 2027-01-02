@@ -25,6 +25,16 @@ Det finns ett undantag. Den som har 30 obesvarade gillningar visas inte för fle
 
 Först de som har skickat ett stjärnfall till dig, sedan de som har gillat dig. Efter dem kommer nya personer, de närmaste först. När flera är ungefär lika långt borta kommer de först som är mest lika dig i fråga om utbildning, alkoholvanor och inställning till droger. Sist kommer de som du har sett tidigare.
 
+### När börjar andra se mig?
+
+När din profil har grunderna, till exempel längd, utbildning och språk, och dessutom två godkända bilder och tre besvarade frågor. Innan dess ser du inte heller någon annan.
+
+### Vad ser andra om mig?
+
+Ditt namn, din ålder, ditt kön, din längd, dina bilder och ungefär var du bor syns alltid på ditt kort, och det gör också frågorna du har svarat på. Det mesta andra bestämmer du själv om. Din utbildning, din religion och de partier du kan tänka dig att rösta på syns inte på kortet förrän du väljer att visa dem. Vilka kön och åldrar du vill träffa, hur mycket du dricker och hur du ser på droger visas aldrig för någon.
+
+Om ni har gemensamma intressen eller språk, eller samma skola eller gille, är det markerat på kortet. Gemensamma intressen kommer först.
+
 ### Poängsätter Kumpa människor?
 
 Nej. Kumpa bedömer inte någons utseende eller popularitet, och ingen kan betala för att synas mer.
@@ -131,6 +141,8 @@ Moderatorerna kan se din profil och alla dina bilder, även dem du har dolt, och
 ### Vem granskar mina bilder?
 
 Varje profilbild granskas automatiskt innan någon annan ser den. Amazons bildigenkänning letar efter till exempel nakenhet och våld och kontrollerar att exakt ett ansikte syns. Om resultatet är osäkert tittar en moderator på bilden. Om den automatiska granskningen avvisar en bild får du se varför, och oftast kan du be en moderator att titta på den igen. Granskningen kan inte avgöra om det är du på bilden. Den gör också en kort beskrivning av bilden för den som inte kan se den.
+
+Även bilder som du lägger till innan du identifierar dig granskas direkt, men de sparas inte. Om en bild avvisas då kan du inte be en moderator att titta på den.
 
 Även en bild som du skickar i en konversation granskas automatiskt, men moderatorerna ser den bara om konversationen anmäls.
 

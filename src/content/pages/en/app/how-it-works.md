@@ -24,6 +24,16 @@ There is one exception. Someone with 30 unanswered likes isn’t shown to more p
 
 First the people who sent you a shooting star, then the people who liked you. After them come new people, the nearest first. When several are about as far away, the ones most like you in education, drinking and views on drug use come first. Last are people you’ve seen before.
 
+### When do others start seeing me?
+
+Once your profile has the basics, such as your height, education and languages, plus two approved photos and three answered questions. Until then, you don’t see anyone either.
+
+### What do others see about me?
+
+Your name, age, gender, height, photos and roughly where you live are always on your card, and so are the questions you’ve answered. For most other things, you choose. Your education, religion and political parties stay off your card until you turn them on. The genders and ages you want to meet, how much you drink and your views on drug use are never shown.
+
+If you share interests, languages, a school or a guild with someone, they’re marked on the card, and shared interests come first.
+
 ### Does Kumpa score people?
 
 No. Kumpa doesn’t rate anyone’s looks or popularity, and nobody can pay to be seen more.
@@ -130,6 +140,8 @@ Moderators can see your profile and all your photos, including the ones you have
 ### Who checks my photos?
 
 Every profile photo is checked automatically before anyone else sees it. Amazon’s image recognition looks for things like nudity and violence, and checks that the photo shows exactly one face. If it isn’t sure, a moderator looks at the photo. If the automatic check rejects a photo, you see why, and you can usually ask a moderator to look again. The check can’t tell whether the person in the photo is you. It also makes a short description of the photo for people who can’t see it.
+
+Photos you add before identifying yourself are checked straight away too, but not saved. If one is rejected at that point, you can’t ask a moderator to look at it.
 
 A photo you send in a conversation is checked automatically too, but moderators see it only if the conversation is reported.
 
